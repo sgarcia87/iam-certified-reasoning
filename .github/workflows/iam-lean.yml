@@ -47,6 +47,7 @@ jobs:
           lean --version
           git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib"
           cd "$RUNNER_TEMP/mathlib"
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
           git rev-parse HEAD
           lake exe cache get Mathlib/Algebra/Field/Basic.lean Mathlib/Data/Finset/Card.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/FieldSimp.lean
       - name: Check field geometry and axiom dependencies
@@ -54,8 +55,9 @@ jobs:
         run: |
           set -euo pipefail
           export PATH="$RUNNER_TEMP/lean/bin:$PATH"
-          cp formal/lean/FormalCore.lean formal/lean/FieldGeometry.lean "$RUNNER_TEMP/mathlib/"
+          mkdir -p "$RUNNER_TEMP/iam-proofs"
+          cp formal/lean/FormalCore.lean formal/lean/FieldGeometry.lean "$RUNNER_TEMP/iam-proofs/"
           cd "$RUNNER_TEMP/mathlib"
-          lake env bash -c 'export LEAN_PATH="$PWD:$LEAN_PATH"; lean -o FormalCore.olean FormalCore.lean && lean FieldGeometry.lean' 2>&1 | tee "$RUNNER_TEMP/geometry-check.log"
+          lake env bash -c 'cd "$RUNNER_TEMP/iam-proofs"; export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o FormalCore.olean FormalCore.lean && lean FieldGeometry.lean' 2>&1 | tee "$RUNNER_TEMP/geometry-check.log"
           if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/geometry-check.log"; then exit 1; fi
-          sha256sum FormalCore.lean FieldGeometry.lean
+          sha256sum "$RUNNER_TEMP/iam-proofs/"*.lean
