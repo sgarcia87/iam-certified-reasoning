@@ -1,4 +1,5 @@
 import ResidualGeometry
+import Mathlib.Data.Fintype.Card
 
 /-! Exact-depth and at-most-depth observation games over labelled probes.
     Unobserved report coordinates carry no information. -/
@@ -106,7 +107,7 @@ theorem terminal_pad (s : Q → F) (allowed : Finset Q → Prop) (k : Nat) :
     refine ⟨q,hq,?_⟩
     intro z hz
     apply ih
-    · rw [Finset.card_insert_of_notMem hq]
+    · rw [Finset.card_insert_of_not_mem hq]
       omega
     · intro hcol
       exact h (collision_restrict s allowed (Finset.subset_insert q I) hz hcol)
@@ -127,7 +128,7 @@ theorem wins_iff_exact (s : Q → F) (allowed : Finset Q → Prop) (k : Nat) :
       · change q ∉ I at hq
         refine ⟨q,hq,?_⟩
         intro z hz
-        apply (ih (insert q I) z (by rw [Finset.card_insert_of_notMem hq]; omega)).1
+        apply (ih (insert q I) z (by rw [Finset.card_insert_of_not_mem hq]; omega)).1
         exact h z hz
     · exact exact_to_wins s allowed (k+1) I y
 
@@ -169,8 +170,11 @@ theorem collision_shift (s : Q → F) (allowed : Finset Q → Prop)
   constructor
   · intro h
     have hh := collision_shift_forward s allowed I (negState x) (shift s x y) h
-    have he : negState (negState x) = x := by simp [negState]
-    rw [← he,shift_inverse] at hh
+    have he : shift s (negState x) (shift s x y) = y := by
+      funext i
+      simp only [shift,negState,line]
+      ring
+    rw [he] at hh
     exact hh
   · exact collision_shift_forward s allowed I x y
 
