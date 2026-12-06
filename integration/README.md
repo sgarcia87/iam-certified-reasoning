@@ -1,4 +1,4 @@
-# IAM certified reasoning — integration v0.2.1
+# IAM certified reasoning — integration v0.2.2
 
 Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
 
@@ -19,14 +19,14 @@ Run with assertions enabled; the gateway invokes Python workers with -I, and use
 
 | Backend | Operations | What is checked |
 |---|---|---|
-| M1 | linear, lift, reflection, scalable_plan, observe_exact | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations |
+| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations |
 | M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
 | M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
 | M4 | plan | exact finite cost-sensitive Bellman certificate |
 | M5 | plan | finite robust minimax under specified faulty sources/transient errors |
 | M6 | plan | explicit report enumeration, uncertain fault topologies; worst/full/partial modes |
 | M7 | plan, homometry | tree/collision and cyclic mod-3 profile; independent optimality only for small tables |
-| M8 | prime, next | Pocklington/MR compositeness and complete preceding interval witnesses; no new primality algorithm |
+| M8 | prime, next, prime_with_hints, next_with_hints | Pocklington/MR compositeness and complete preceding interval witnesses; no new primality algorithm |
 | M9 | bounds, faults, plan | exact rational certificates for moment polytopes, unions and extra scalar measurements |
 | M10 | histograms | complete compatible target set for the stated signed histogram model and global endpoint witnesses |
 | M11 | contrast | replay of the three-contrast learner with verified prior decisions; at most one faulty contrast, not arbitrary shared sensor faults |
@@ -48,7 +48,14 @@ The gateway does not silently translate between incompatible error models. In pa
     python tests/scalable_observation/test_gateway.py | cmp - tests/scalable_observation/gateway_results.json
     python iam.py examples/m01-scalable-plan.json
 
-The new gateway uses record version 0.2.1; frozen 0.2.0 records for existing operations remain verifiable. See the separate test summaries for the new controls. No general autonomous orchestration is implied.
+The scalable observation operations were introduced in version 0.2.1; frozen 0.2.0 records remain verifiable. See the separate test summaries for the new controls. No general autonomous orchestration is implied.
+
+## v0.2.2: shared-premise certificates and matched-output benchmark
+
+[Comparison and reproduction](tests/sympy_comparison/README.md). M1 can now certify many affine conclusions with one shared reduction; an optional exact NumPy reducer is available. M8 accepts untrusted factor hints and candidate next primes, independently checking the complete interval. The 1,652-case Dot comparison was reproduced and extended with matched-output SymPy/NumPy controls, 1,200 exhaustive small claims and 1,152 batch claims. Record version 0.2.2 accepts earlier compatible records; old versions cannot claim the new operations.
+
+    python tests/sympy_comparison/benchmark.py
+    python tests/sympy_comparison/test_gateway.py
 
 ## Provenance and rights
 

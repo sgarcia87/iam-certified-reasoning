@@ -1,0 +1,189 @@
+{
+  "original_base": "c3bc05f29c0c85b6b23ac62948a1f5216490d455",
+  "base_manifest_sha256": "26dd216dd65f6170f1baf0f4056e4affbbdbb8a428123da64813742ed33ae0db",
+  "expanded": {
+    "cases": 1652,
+    "case_records_equal": true,
+    "groups": {
+      "linear": {
+        "n": 240,
+        "agree": 240,
+        "missing": 0,
+        "wrong": 0,
+        "verified": 240,
+        "expected_abstention": 0
+      },
+      "hensel": {
+        "n": 600,
+        "agree": 600,
+        "missing": 0,
+        "wrong": 0,
+        "verified": 600,
+        "expected_abstention": 0
+      },
+      "congruence": {
+        "n": 300,
+        "agree": 300,
+        "missing": 0,
+        "wrong": 0,
+        "verified": 300,
+        "expected_abstention": 0
+      },
+      "monomial": {
+        "n": 220,
+        "agree": 220,
+        "missing": 0,
+        "wrong": 0,
+        "verified": 220,
+        "expected_abstention": 0
+      },
+      "prime": {
+        "n": 196,
+        "agree": 165,
+        "missing": 31,
+        "wrong": 0,
+        "verified": 165,
+        "expected_abstention": 0
+      },
+      "prime/hasta 64 bits": {
+        "n": 112,
+        "agree": 112,
+        "missing": 0,
+        "wrong": 0,
+        "verified": 112,
+        "expected_abstention": 0
+      },
+      "prime/más de 64 bits": {
+        "n": 84,
+        "agree": 53,
+        "missing": 31,
+        "wrong": 0,
+        "verified": 53,
+        "expected_abstention": 0
+      },
+      "next": {
+        "n": 96,
+        "agree": 95,
+        "missing": 1,
+        "wrong": 0,
+        "verified": 71,
+        "expected_abstention": 24
+      }
+    },
+    "integrated_smokes_verified": 24,
+    "original_timing": {
+      "4": {
+        "ia_m_median_ms": 0.01562,
+        "sympy_median_ms": 0.09803,
+        "factor_sympy_over_ia_m": 6.28
+      },
+      "8": {
+        "ia_m_median_ms": 0.02812,
+        "sympy_median_ms": 0.19382,
+        "factor_sympy_over_ia_m": 6.89
+      },
+      "16": {
+        "ia_m_median_ms": 0.09869,
+        "sympy_median_ms": 0.60773,
+        "factor_sympy_over_ia_m": 6.16
+      },
+      "32": {
+        "ia_m_median_ms": 0.33883,
+        "sympy_median_ms": 2.01782,
+        "factor_sympy_over_ia_m": 5.96
+      },
+      "64": {
+        "ia_m_median_ms": 1.89797,
+        "sympy_median_ms": 7.6426,
+        "factor_sympy_over_ia_m": 4.03
+      }
+    },
+    "replayed_timing": {
+      "4": {
+        "ia_m_median_ms": 0.01054,
+        "sympy_median_ms": 0.05958,
+        "factor_sympy_over_ia_m": 5.65
+      },
+      "8": {
+        "ia_m_median_ms": 0.02025,
+        "sympy_median_ms": 0.12885,
+        "factor_sympy_over_ia_m": 6.36
+      },
+      "16": {
+        "ia_m_median_ms": 0.08101,
+        "sympy_median_ms": 0.44607,
+        "factor_sympy_over_ia_m": 5.51
+      },
+      "32": {
+        "ia_m_median_ms": 0.29906,
+        "sympy_median_ms": 1.57235,
+        "factor_sympy_over_ia_m": 5.26
+      },
+      "64": {
+        "ia_m_median_ms": 1.64464,
+        "sympy_median_ms": 5.95746,
+        "factor_sympy_over_ia_m": 3.62
+      }
+    },
+    "replayed_python": "3.13.5",
+    "sympy": "1.14.0",
+    "recovered_prime": 6942279637065511043,
+    "root_factor_hints": {
+      "2": 1,
+      "37001339": 1,
+      "93811194739": 1
+    },
+    "prime_certificate_verified": true
+  },
+  "initial": {
+    "direct_backend_rechecks": 240,
+    "summary": {
+      "linear": {
+        "cases": 120,
+        "agreement": 120,
+        "abstentions": 0,
+        "wrong": 0,
+        "false_accepts": 0,
+        "reference_distribution": {
+          "valido": 30,
+          "falso": 30,
+          "indeterminado": 30,
+          "inconsistente": 30
+        }
+      },
+      "prime": {
+        "cases": 120,
+        "agreement": 120,
+        "abstentions": 0,
+        "wrong": 0,
+        "false_accepts": 0,
+        "reference_distribution": {
+          "primo": 57,
+          "compuesto": 63
+        }
+      }
+    },
+    "full_cli_replay": "timeout at 150 seconds; direct backend recheck completed",
+    "composition_bytes_equal": true,
+    "stored_qwen_summary": {
+      "linear": {
+        "cases": 24,
+        "agreement": 6,
+        "abstentions": 0,
+        "wrong": 18,
+        "false_accepts": 18,
+        "reference_distribution": {
+          "valido": 6,
+          "falso": 6,
+          "indeterminado": 6,
+          "inconsistente": 6
+        }
+      }
+    },
+    "model_inference_repeated": false
+  },
+  "archives": {
+    "IA_m_contra_SymPy_prueba_ampliada.zip": "4cbd52fc33e611a744d72de49a810a2934329186c663dae22ff402074c2f6f98",
+    "IA_m_v020_comparativa.zip": "87fe99ad3774c9a4eec47fe551d912f8f6f06ff899bb5ffa40d0d1bb7c9d9c94"
+  }
+}

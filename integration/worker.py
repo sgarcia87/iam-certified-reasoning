@@ -14,6 +14,9 @@ def work(module,op,p,cert=None,checking=False):
     def result(c,ok,scope='certificate'):
         return {'certificate':c,'verified':bool(ok),'scope':scope}
     if module=='m01':
+        if op=='linear_batch':
+            import linear_batch as a
+            C=propose(lambda:a.solve(p));return result(C,a.verify(p,C),'shared-premise exact affine certificates; each target independently checked')
         if op in ('scalable_plan','observe_exact'):
             import scalable as sc
             if op=='scalable_plan':
@@ -75,6 +78,11 @@ def work(module,op,p,cert=None,checking=False):
             C=propose(form);return result(C,C=={'equal':direct(a)==direct(b),'profiles':jsonable([direct(a),direct(b)])},'cyclic mod-3 profile up to global reversal of register sign')
     elif module=='m08':
         import prime_verify as v
+        if op in ('prime_with_hints','next_with_hints'):
+            import candidate_proofs as a
+            if op=='prime_with_hints':C=propose(lambda:a.prime_candidate(p));ok=a.verify_prime_candidate(p,C)
+            else:C=propose(lambda:a.next_candidate(p));ok=a.verify_next_candidate(p,C)
+            return result(C,ok,'untrusted factor or candidate proposals; exact primality/compositeness and complete interval witnesses')
         if op=='prime':
             from prime_search import certify
             n=p['n'];v.dec(n);C=propose(lambda:certify(n));return result(C,v.verify(C,n))

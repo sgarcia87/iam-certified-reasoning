@@ -1,0 +1,14 @@
+{
+  "module": "m08",
+  "operation": "next_with_hints",
+  "problem": {
+    "start": "6942279637065511024",
+    "candidate": "6942279637065511043",
+    "max_steps": 1000,
+    "factors": {
+      "2": 1,
+      "37001339": 1,
+      "93811194739": 1
+    }
+  }
+}

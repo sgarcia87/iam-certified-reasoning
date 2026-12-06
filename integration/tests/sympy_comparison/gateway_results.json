@@ -1,0 +1,9 @@
+{
+  "new_verified_requests": 4,
+  "mutations_rejected": 12,
+  "invalid_requests_abstain": 3,
+  "legacy_v020_records": 19,
+  "v021_compatibility": true,
+  "rescued_next": "6942279637065511043",
+  "skipped_composites": 18
+}

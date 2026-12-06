@@ -1,6 +1,6 @@
 # IAM certified reasoning
 
-**Integration v0.2.1 — 6 December 2026**
+**Integration v0.2.2 — 6 December 2026**
 
 The principal capabilities of M1–M12 now share a single structured request, certificate and verification interface. See [the executable integration](integration/README.md) for installation, operations, examples and scope. The original source components are isolated to avoid conflicting imports; independently verified records remain conditional on their mathematical premises. This is not a general language-understanding or production reasoning system.
 
@@ -25,6 +25,18 @@ cd integration
 python tests/scalable_observation/test_scalable.py
 python tests/scalable_observation/test_gateway.py
 python iam.py examples/m01-scalable-plan.json
+```
+
+## Shared-premise certificates and matched-output benchmark (v0.2.2)
+
+[Reproduction, results and limits](integration/tests/sympy_comparison/README.md). The expanded 1,652-case comparison was replayed with identical decisions and 24 gateway smoke results. The exact matched-output SymPy control reproduced the speed advantage for the studied tasks; an exact NumPy control is faster at large sizes. M1 now verifies batches of claims sharing one affine system, with optional integer NumPy elimination. M8 accepts untrusted candidate primes and factor hints while verifying every interval witness; the previously pending next prime is now certified with 18 intervening composite certificates. The additional tests cover 1,200 exhaustively enumerated claims, 1,152 batch claims, record mutations and backwards compatibility. These are specialized classical algorithms, not a claim of general superiority or novelty.
+
+```sh
+cd integration
+python tests/sympy_comparison/benchmark.py
+python tests/sympy_comparison/test_gateway.py
+python iam.py examples/m01-linear-batch.json
+python iam.py examples/m08-next-hints.json
 ```
 
 Research hub: [IA_m](https://github.com/sgarcia87/IA_m).
