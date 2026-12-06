@@ -14,6 +14,14 @@ def work(module,op,p,cert=None,checking=False):
     def result(c,ok,scope='certificate'):
         return {'certificate':c,'verified':bool(ok),'scope':scope}
     if module=='m01':
+        if op in ('scalable_plan','observe_exact'):
+            import scalable as sc
+            if op=='scalable_plan':
+                C=propose(lambda:sc.plan(**p));ok=sc.verify(p,C)
+            else:
+                require(set(p)=={'problem','previous','observations'})
+                C=propose(lambda:sc.advance(**p));ok=sc.verify_advance(p['problem'],p['previous'],p['observations'],C)
+            return result(C,ok,'exact prime-field affine premises; lexicographic cardinality/cost optimum only if status optimal; bounded plans make no cost-optimality claim')
         import audit as a
         if op=='linear':
             A,b,c,v,prime=(p[k] for k in ('A','b','c','value','p'));require(a.prime(prime) and prime<=100000 and 1<=len(c)<=64 and len(A)==len(b)<=128 and all(len(r)==len(c) for r in A))

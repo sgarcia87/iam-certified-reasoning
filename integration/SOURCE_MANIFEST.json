@@ -130,5 +130,9 @@
   "modules/m12/reader.py": {
     "sha256": "e820e8d3bdeeec3672a064d9bcba16b2867dd9e635c83f98f4f9087340abcefb",
     "source": "IA_m_M12_traduccion_certificada/reader.py"
+  },
+  "modules/m01/dot_pair.py": {
+    "sha256": "412c97a45e3527c381d1b4ee65a0318e073d1dd464c0297396e798fbd77c30c2",
+    "source": "IA_m_observacion_escalable.zip/observacion_escalable.py"
   }
 }

@@ -1,4 +1,4 @@
-# IAM certified reasoning — integration v0.2.0
+# IAM certified reasoning — integration v0.2.1
 
 Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
 
@@ -19,7 +19,7 @@ Run with assertions enabled; the gateway invokes Python workers with -I, and use
 
 | Backend | Operations | What is checked |
 |---|---|---|
-| M1 | linear, lift, reflection | modular identities, witnesses and incompatible lifts; local claims only |
+| M1 | linear, lift, reflection, scalable_plan, observe_exact | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations |
 | M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
 | M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
 | M4 | plan | exact finite cost-sensitive Bellman certificate |
@@ -39,6 +39,16 @@ The gateway does not silently translate between incompatible error models. In pa
 ## Integration tests
 
 19 examples from 12 modules, 38 modified records rejected, 8 common clean tables checked across M4–M7 (32 results), and one exact certificate equality between M9 and the compiled M10 problem. Unknown prose abstains. These are development smoke and compatibility tests, not a new independent full replay of the original suites or a blind natural-language benchmark. The main M1–M12 capabilities now share the gateway; some subsidiary experiments remain separate: calibration training/monitor, large homometry censuses, theta derivations, and extended learning simulations. Theta proofs live in padic-theta-observability. No universal end-to-end automated composition is claimed.
+
+## v0.2.1: scalable exact observation loop
+
+[New theory, limitations and tests](tests/scalable_observation/README.md). Projective compression preserves the lexicographic optimum (number of readings, cost, indices); Dot's pair search extends to larger supports by exact prefix contraction. Budget exhaustion returns verified cardinality bounds and a feasible plan, not an unproved cost optimum. The new operation `observe_exact` appends caller-supplied readings, checks for contradictions and updates the plan. For exact affine states, adaptivity cannot improve the guaranteed minimum number of readings; this does not extend to other error models.
+
+    python tests/scalable_observation/test_scalable.py | cmp - tests/scalable_observation/results.json
+    python tests/scalable_observation/test_gateway.py | cmp - tests/scalable_observation/gateway_results.json
+    python iam.py examples/m01-scalable-plan.json
+
+The new gateway uses record version 0.2.1; frozen 0.2.0 records for existing operations remain verifiable. See the separate test summaries for the new controls. No general autonomous orchestration is implied.
 
 ## Provenance and rights
 

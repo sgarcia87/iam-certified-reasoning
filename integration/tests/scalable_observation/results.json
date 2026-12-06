@@ -1,0 +1,50 @@
+{
+  "budget_tests": {
+    "bounded": 18,
+    "optimal": 1275
+  },
+  "constructed_cases": 180,
+  "constructed_sizes": {
+    "3": 30,
+    "4": 30,
+    "5": 30,
+    "6": 30,
+    "7": 30,
+    "8": 30
+  },
+  "large_pair": {
+    "catalogue": 20000,
+    "directions": 20000,
+    "pairs": 199990000,
+    "plan": [
+      0,
+      19999
+    ]
+  },
+  "large_triple": {
+    "catalogue": 20000,
+    "directions": 201,
+    "plan": [
+      0,
+      19,
+      200
+    ],
+    "triple_combinations": 1333133340000,
+    "work": 20298
+  },
+  "minimum_sizes": {
+    "0": 702,
+    "1": 387,
+    "2": 167,
+    "3": 33,
+    "4": 4
+  },
+  "mutations_rejected": 1601,
+  "observation_pipeline_cases": 4,
+  "state_enumeration": 1600,
+  "states": {
+    "impossible": 173,
+    "inconsistent": 134,
+    "optimal": 1293
+  }
+}
