@@ -49,7 +49,7 @@ jobs:
           cd "$RUNNER_TEMP/mathlib"
           test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
           git rev-parse HEAD
-          lake exe cache get Mathlib/Algebra/Field/Basic.lean Mathlib/Data/Finset/Card.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/FieldSimp.lean
+          lake exe cache get Mathlib/Algebra/Field/Basic.lean Mathlib/Data/Finset/Card.lean Mathlib/Data/Fintype/Card.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/FieldSimp.lean
       - name: Check field geometry and axiom dependencies
         shell: bash
         run: |
