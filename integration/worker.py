@@ -14,6 +14,13 @@ def work(module,op,p,cert=None,checking=False):
     def result(c,ok,scope='certificate'):
         return {'certificate':c,'verified':bool(ok),'scope':scope}
     if module=='m01':
+        if op in ('robust_plan','robust_decode'):
+            import robust_observation as r
+            if op=='robust_plan':
+                C=propose(lambda:r.plan(p));ok=r.verify_plan(p,C)
+                return result(C,ok,'fixed exact prime-field plan; declared adversarial masks; lexicographic optimum or verified bounds only')
+            C=propose(lambda:r.decode(p));ok=r.verify_decode(p,C)
+            return result(C,ok,'partial exact prime-field reports with declared adversarial masks; identified value, ambiguity or incompatibility')
         if op=='linear_batch':
             import linear_batch as a
             C=propose(lambda:a.solve(p));return result(C,a.verify(p,C),'shared-premise exact affine certificates; each target independently checked')

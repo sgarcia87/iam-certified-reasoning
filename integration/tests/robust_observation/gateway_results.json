@@ -1,0 +1,10 @@
+{
+  "new_gateway_cases": 7,
+  "mutations_rejected": 21,
+  "legacy_v020_records": 19,
+  "v021_v022_examples": [
+    "m01-scalable-plan.json",
+    "m01-linear-batch.json",
+    "m08-next-hints.json"
+  ]
+}

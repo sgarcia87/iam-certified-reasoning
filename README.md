@@ -1,6 +1,6 @@
 # IAM certified reasoning
 
-**Integration v0.2.2 — 6 December 2026**
+**Integration v0.2.3 — 6 December 2026**
 
 The principal capabilities of M1–M12 now share a single structured request, certificate and verification interface. See [the executable integration](integration/README.md) for installation, operations, examples and scope. The original source components are isolated to avoid conflicting imports; independently verified records remain conditional on their mathematical premises. This is not a general language-understanding or production reasoning system.
 
@@ -37,6 +37,21 @@ python tests/sympy_comparison/benchmark.py
 python tests/sympy_comparison/test_gateway.py
 python iam.py examples/m01-linear-batch.json
 python iam.py examples/m08-next-hints.json
+```
+
+## Source-aware robust observation (v0.2.3)
+
+[Model, certificates and tests](integration/tests/robust_observation/README.md). Two new M1 operations, `robust_plan` and `robust_decode`, support explicitly declared adversarial masks for individual readings, complete sources and overlapping common causes. Projective compression preserves the survival signature; overlapping constraints use cut/exclusion certificates and disjoint survivor sets use independently replayed affine plans. The solver certifies lexicographic optimality or returns a feasible plan and verified bounds. 1,000 finite-state plan comparisons, 3,000 report comparisons, 4,002 rejected invalid mutations and seven new gateway cases passed. The 96- and 480-slot constructed redundant catalogues have certified minima of three and six. Claude's 23 previously accepted mutations were individually reexamined: 22 valid or equivalent witnesses and one non-binding diagnostic counter; no invalid mathematical witness in that list. The legacy gateway replay was split after a timeout; 19 frozen records and three representative earlier-version records verify. Fixed discrete fault models only; no continuous noise, automatic fault discovery, universal acceleration or adaptive optimality claim.
+
+```sh
+cd integration
+python tests/robust_observation/test_robust.py
+python tests/robust_observation/audit_survivors.py
+python tests/robust_observation/test_gateway.py new
+python tests/robust_observation/test_gateway.py frozen
+python tests/robust_observation/test_gateway.py legacy
+python iam.py examples/m01-robust-plan.json
+python iam.py examples/m01-robust-decode.json
 ```
 
 Research hub: [IA_m](https://github.com/sgarcia87/IA_m).

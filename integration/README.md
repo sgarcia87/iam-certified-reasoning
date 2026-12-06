@@ -1,4 +1,4 @@
-# IAM certified reasoning — integration v0.2.2
+# IAM certified reasoning — integration v0.2.3
 
 Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
 
@@ -19,7 +19,7 @@ Run with assertions enabled; the gateway invokes Python workers with -I, and use
 
 | Backend | Operations | What is checked |
 |---|---|---|
-| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations |
+| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch, robust_plan, robust_decode | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations; fixed plans and report decoding under explicit failure masks |
 | M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
 | M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
 | M4 | plan | exact finite cost-sensitive Bellman certificate |
@@ -56,6 +56,20 @@ The scalable observation operations were introduced in version 0.2.1; frozen 0.2
 
     python tests/sympy_comparison/benchmark.py
     python tests/sympy_comparison/test_gateway.py
+
+## v0.2.3: source-aware robust observation
+
+[Model, certificates and reproducible controls](tests/robust_observation/README.md). M1 now supports fixed-plan optimization and partial-report decoding for arbitrary declared families of faulty-slot masks, including independent readings, entire sources and overlapping common causes. Compression uses both the projective row direction and its failure-survival signature. The solver uses disjoint survivor subproblems or a finite cut/exclusion proof; if the search is incomplete, it returns a feasible plan and verified bounds, not a false optimum. 1,000 finite-state plan comparisons, 3,000 report comparisons, 4,002 rejected mutations, and seven gateway cases passed. All 23 accepted mutations in Claude's older audit were individually reexamined: 22 valid/equivalent witnesses and one non-binding diagnostic counter. No automatic discovery of faults, continuous noise or adaptive optimality is claimed.
+
+    python tests/robust_observation/test_robust.py | cmp - tests/robust_observation/results.json
+    python tests/robust_observation/audit_survivors.py | cmp - tests/robust_observation/audit_results.json
+    python tests/robust_observation/test_gateway.py new
+    python tests/robust_observation/test_gateway.py frozen
+    python tests/robust_observation/test_gateway.py legacy
+    python iam.py examples/m01-robust-plan.json
+    python iam.py examples/m01-robust-decode.json
+
+Records from 0.2.0–0.2.2 remain accepted for operations that existed in those versions; new operations require version 0.2.3. See the separate test summaries and source manifests. The gateway batch was split after the execution environment timed out, not counted as a single successful uninterrupted replay.
 
 ## Provenance and rights
 

@@ -1,0 +1,72 @@
+{
+  "plan_tests": 600,
+  "plans": {
+    "imposible": 161,
+    "optimo": 419,
+    "inconsistente": 20
+  },
+  "transcript_tests": 1800,
+  "transcripts": {
+    "ambiguo": 466,
+    "incompatible": 266,
+    "identificado": 1068
+  },
+  "group_reports_F19": 2166,
+  "minimum_group_plan": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "failed_four": {
+    "status": "imposible",
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "models": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "report": [
+      18,
+      0,
+      0,
+      0
+    ],
+    "allowed_masks": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "common_dependency": "imposible",
+  "example": {
+    "report": [
+      4,
+      5,
+      13,
+      5,
+      16,
+      8
+    ],
+    "value": 11
+  },
+  "large_plan": 96,
+  "large_status": "factible"
+}

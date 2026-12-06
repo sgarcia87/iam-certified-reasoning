@@ -1,0 +1,66 @@
+{
+  "independent_repeat_test": true,
+  "plan_tests": 800,
+  "plan_categories": {
+    "0/plan": 230,
+    "1/imposible": 84,
+    "2/plan": 139,
+    "0/imposible": 32,
+    "1/plan": 178,
+    "2/imposible": 123,
+    "0/inconsistente": 5,
+    "1/inconsistente": 5,
+    "2/inconsistente": 4
+  },
+  "transcript_tests": 2400,
+  "transcript_categories": {
+    "identificado": 1226,
+    "ambiguo": 557,
+    "incompatible": 617
+  },
+  "all_single_faults_F19": 25992,
+  "exact_plan": [
+    0,
+    1
+  ],
+  "robust_plan": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "example_input": [
+    9,
+    17,
+    14,
+    5
+  ],
+  "example_output": {
+    "status": "identificado",
+    "value": 11,
+    "model": [
+      2,
+      11
+    ]
+  },
+  "ambiguous_three_readings": {
+    "received": [
+      8,
+      0,
+      0
+    ],
+    "result": {
+      "status": "ambiguo",
+      "models": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          18,
+          1
+        ]
+      }
+    }
+  }
+}

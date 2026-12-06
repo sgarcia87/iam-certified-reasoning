@@ -1,0 +1,39 @@
+{
+  "plan_tests": 1000,
+  "plan_status": {
+    "inconsistent": 69,
+    "optimal": 660,
+    "impossible": 271
+  },
+  "methods": {
+    "cuts": 531,
+    "separable": 129
+  },
+  "report_tests": 3000,
+  "report_status": {
+    "incompatible": 590,
+    "identified": 1755,
+    "ambiguous": 655
+  },
+  "mutations_rejected": 4002,
+  "zero_budget_cases": {
+    "optimal": 213,
+    "bounded": 16
+  },
+  "single_fault_minimum": 4,
+  "group_fault_minimum": 6,
+  "shared_calibration_impossible": true,
+  "large_96_plan": [
+    0,
+    2,
+    4
+  ],
+  "large_480_plan": [
+    0,
+    17,
+    170,
+    187,
+    323,
+    340
+  ]
+}

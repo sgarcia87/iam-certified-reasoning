@@ -134,5 +134,9 @@
   "modules/m01/dot_pair.py": {
     "sha256": "412c97a45e3527c381d1b4ee65a0318e073d1dd464c0297396e798fbd77c30c2",
     "source": "IA_m_observacion_escalable.zip/observacion_escalable.py"
+  },
+  "modules/m01/dot_fault_linear.py": {
+    "sha256": "f1763d240bf0447344b70312545f53fb3fea8f0e7d8101689e10dff57b1a9e5f",
+    "source": "IA_m_observacion_robusta_un_fallo.zip/robusto.py (also identical in IA_m_fallos_compartidos_por_fuente.zip)"
   }
 }

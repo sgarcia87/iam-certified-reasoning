@@ -1,0 +1,14 @@
+{
+  "accepted_mutations_reexamined": 23,
+  "classifications": {
+    "same_field_element": 4,
+    "alternative_hasse_operator": 2,
+    "unbound_diagnostic_count": 1,
+    "alternative_valid_tree": 1,
+    "alternative_arithmetic_witness": 6,
+    "alternative_exact_dual": 8,
+    "alternative_lattice_basis": 1
+  },
+  "invalid_mathematical_witnesses": 0,
+  "unbound_fields": 1
+}

@@ -4,9 +4,9 @@ Not a sandbox for hostile code. Only bundled, preselected backend code executes.
 from pathlib import Path
 import hashlib,json,os,subprocess,sys,argparse
 ROOT=Path(__file__).resolve().parent
-VERSION='0.2.2'
+VERSION='0.2.3'
 OPS={
-'m01':['linear','lift','reflection','scalable_plan','observe_exact','linear_batch'],'m02':['hasse','congruence'],'m03':['lift'],'m04':['plan'],'m05':['plan'],'m06':['plan'],'m07':['plan','homometry'],'m08':['prime','next','prime_with_hints','next_with_hints'],'m09':['bounds','faults','plan'],'m10':['histograms'],'m11':['contrast'],'m12':['structured','text']}
+'m01':['linear','lift','reflection','scalable_plan','observe_exact','linear_batch','robust_plan','robust_decode'],'m02':['hasse','congruence'],'m03':['lift'],'m04':['plan'],'m05':['plan'],'m06':['plan'],'m07':['plan','homometry'],'m08':['prime','next','prime_with_hints','next_with_hints'],'m09':['bounds','faults','plan'],'m10':['histograms'],'m11':['contrast'],'m12':['structured','text']}
 def canonical(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False)
 def digest(x):return hashlib.sha256(canonical(x).encode()).hexdigest()
 def invoke(req,timeout=60):
@@ -24,7 +24,9 @@ def run(req,timeout=60):
     r=invoke(req,timeout);return {'version':VERSION,'request_hash':digest(req),'status':'verified' if r.get('verified') is True else 'abstain','result':r}
 def verify_record(req,rec,timeout=60):
     try:
-        if rec['version'] not in (VERSION,'0.2.0','0.2.1') or (rec['version']!=VERSION and req.get('operation') in ('linear_batch','prime_with_hints','next_with_hints')) or (rec['version']=='0.2.0' and req.get('operation') in ('scalable_plan','observe_exact')) or rec['request_hash']!=digest(req) or rec['status']!='verified' or rec['result']['verified'] is not True:return False
+        versions=('0.2.0','0.2.1','0.2.2',VERSION)
+        introduced={'scalable_plan':1,'observe_exact':1,'linear_batch':2,'prime_with_hints':2,'next_with_hints':2,'robust_plan':3,'robust_decode':3}
+        if rec['version'] not in versions or versions.index(rec['version'])<introduced.get(req.get('operation'),0) or rec['request_hash']!=digest(req) or rec['status']!='verified' or rec['result']['verified'] is not True:return False
         r=invoke({**req,'checking':True,'certificate':rec['result']['certificate']},timeout)
         return r.get('verified') is True and r.get('scope')==rec['result']['scope']
     except (ValueError,TypeError,KeyError):return False
