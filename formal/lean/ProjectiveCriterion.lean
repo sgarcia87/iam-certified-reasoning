@@ -100,8 +100,13 @@ theorem last_step_iff (s : Q → F) (hs : Function.Injective s)
       contradiction
     | some r =>
       have he : ¬ ∀ e, e∉I → B e r := fun h => hn ⟨r,hr,h⟩
-      push_neg at he
-      obtain ⟨e,he,hb⟩ := he
+      have hx : ∃ e, e∉I ∧ ¬ B e r := by
+        by_contra hn
+        apply he
+        intro e he
+        by_contra hb
+        exact hn ⟨e,he,hb⟩
+      obtain ⟨e,he,hb⟩ := hx
       refine ⟨e,he,?_⟩
       intro z hz hc
       obtain ⟨r',hr',hb'⟩ := (bridge e he).1 ⟨z,hz,hc⟩
@@ -130,9 +135,9 @@ theorem third_step_iff (s : Q → F) (hs : Function.Injective s)
     Exact s allowed 3 (pair a b) zeros ↔
       ∃ c, c∉pair a b ∧ GoodTriple s allowed a b c := by
   have continuation : ∀ c, c∉pair a b → ∀ t,
-      Exact s allowed 2 (triple a b c) (put zeros c t) ↔
+      (Exact s allowed 2 (triple a b c) (put zeros c t) ↔
         ∃ d, d∉triple a b c ∧ ∀ w,
-          ¬ IAMFormal.Hit 0 (fun x y : F => y/x) (Trap s allowed a b c d) t w := by
+          ¬ IAMFormal.Hit 0 (fun x y : F => y/x) (Trap s allowed a b c d) t w) := by
     intro c hc t
     rw [show (2:Nat)=1+1 by rfl,exact_succ_values]
     constructor
