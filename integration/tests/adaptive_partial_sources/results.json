@@ -1,0 +1,1956 @@
+{
+  "partial": {
+    "cases": 78,
+    "feasible": 38,
+    "impossible": 40,
+    "minimax_states": 435202,
+    "admissible_reports": 3864,
+    "prefixes": 3334,
+    "invalid_mutations_rejected": 3490,
+    "coverage_kinds": [
+      "disjoint",
+      "partial"
+    ],
+    "details": [
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "cost": [
+          4,
+          1
+        ],
+        "fixed": 15,
+        "adaptive": 13,
+        "full_reports": 28
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "cost": [
+          5,
+          2
+        ],
+        "fixed": 21,
+        "adaptive": 17,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "cost": [
+          1,
+          3
+        ],
+        "fixed": 12,
+        "adaptive": 10,
+        "full_reports": 36
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "cost": [
+          6,
+          4
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 24
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "cost": [
+          8,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [],
+          [
+            0
+          ]
+        ],
+        "cost": [
+          1,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 2
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "cost": [
+          3,
+          7,
+          1
+        ],
+        "fixed": 11,
+        "adaptive": 11,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5,
+            6
+          ]
+        ],
+        "cost": [
+          7,
+          3
+        ],
+        "fixed": 50,
+        "adaptive": 38,
+        "full_reports": 332
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "cost": [
+          7,
+          7
+        ],
+        "fixed": 70,
+        "adaptive": 56,
+        "full_reports": 224
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "cost": [
+          1,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 172
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "cost": [
+          5,
+          7
+        ],
+        "fixed": 36,
+        "adaptive": 29,
+        "full_reports": 153
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "cost": [
+          2,
+          2
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 81
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            2,
+            4,
+            8,
+            15
+          ],
+          [
+            0,
+            1,
+            3,
+            10,
+            12
+          ]
+        ],
+        "cost": [
+          2,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 172
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            2,
+            5,
+            8,
+            9,
+            12
+          ],
+          [
+            1,
+            5,
+            7,
+            11,
+            12
+          ]
+        ],
+        "cost": [
+          5,
+          8
+        ],
+        "fixed": 65,
+        "adaptive": 49,
+        "full_reports": 292
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            3
+          ]
+        ],
+        "cost": [
+          6,
+          4,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 4
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            5,
+            9,
+            10,
+            13,
+            14
+          ]
+        ],
+        "cost": [
+          3
+        ],
+        "fixed": 15,
+        "adaptive": 15,
+        "full_reports": 44
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            1,
+            3,
+            6,
+            9
+          ],
+          [
+            5,
+            7,
+            8
+          ]
+        ],
+        "cost": [
+          9,
+          8,
+          4
+        ],
+        "fixed": 63,
+        "adaptive": 46,
+        "full_reports": 104
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            7,
+            9
+          ],
+          [
+            4,
+            5,
+            8
+          ]
+        ],
+        "cost": [
+          3,
+          8
+        ],
+        "fixed": 33,
+        "adaptive": 27,
+        "full_reports": 117
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "cost": [
+          1,
+          6
+        ],
+        "fixed": 21,
+        "adaptive": 19,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            2
+          ],
+          [],
+          []
+        ],
+        "cost": [
+          2,
+          2,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 2
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            3,
+            6,
+            7,
+            15
+          ],
+          [
+            1,
+            3,
+            12,
+            15
+          ]
+        ],
+        "cost": [
+          9,
+          6
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 232
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            8
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cost": [
+          4,
+          8
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 45
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            6,
+            9
+          ],
+          [
+            2,
+            6,
+            8
+          ]
+        ],
+        "cost": [
+          2,
+          1
+        ],
+        "fixed": 9,
+        "adaptive": 7,
+        "full_reports": 32
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            1,
+            7,
+            8
+          ],
+          [
+            0,
+            6,
+            9
+          ]
+        ],
+        "cost": [
+          7,
+          9
+        ],
+        "fixed": 48,
+        "adaptive": 39,
+        "full_reports": 117
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            3,
+            6,
+            9
+          ],
+          [
+            2,
+            6,
+            7
+          ]
+        ],
+        "cost": [
+          7,
+          1
+        ],
+        "fixed": 24,
+        "adaptive": 22,
+        "full_reports": 153
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            5,
+            9
+          ],
+          [
+            2,
+            3,
+            4,
+            9
+          ],
+          [
+            0,
+            1,
+            7,
+            8
+          ]
+        ],
+        "cost": [
+          2,
+          8,
+          6
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 88
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            4,
+            8,
+            11,
+            12,
+            15
+          ]
+        ],
+        "cost": [
+          8
+        ],
+        "fixed": 40,
+        "adaptive": 40,
+        "full_reports": 32
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "cost": [
+          2,
+          9
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 135
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5,
+            7,
+            9
+          ]
+        ],
+        "cost": [
+          9,
+          4
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 135
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            6,
+            9
+          ],
+          [
+            3,
+            7,
+            8,
+            9
+          ]
+        ],
+        "cost": [
+          9,
+          1
+        ],
+        "fixed": 30,
+        "adaptive": 28,
+        "full_reports": 171
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            4,
+            5,
+            15
+          ],
+          [
+            0,
+            1,
+            7,
+            8,
+            12
+          ]
+        ],
+        "cost": [
+          2,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 200
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "cost": [
+          2,
+          1,
+          2
+        ],
+        "fixed": 5,
+        "adaptive": 5,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            2,
+            3,
+            4,
+            6,
+            9
+          ],
+          [
+            0,
+            1,
+            2,
+            11,
+            13
+          ]
+        ],
+        "cost": [
+          6,
+          7
+        ],
+        "fixed": 65,
+        "adaptive": 51,
+        "full_reports": 256
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            1,
+            10,
+            11,
+            13
+          ]
+        ],
+        "cost": [
+          4
+        ],
+        "fixed": 20,
+        "adaptive": 20,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            3,
+            4,
+            7
+          ],
+          [
+            3,
+            8,
+            9
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "cost": [
+          2,
+          4,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 80
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            3,
+            6,
+            9,
+            11,
+            12
+          ],
+          [
+            8,
+            13,
+            14,
+            15
+          ]
+        ],
+        "cost": [
+          7,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 172
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            2,
+            3,
+            8
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "cost": [
+          5,
+          2,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 72
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            2
+          ],
+          [
+            1
+          ],
+          []
+        ],
+        "cost": [
+          4,
+          4,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 4
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        "cost": [
+          6,
+          9,
+          8
+        ],
+        "fixed": 23,
+        "adaptive": 23,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            8,
+            9
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "cost": [
+          4,
+          4
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 24
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            2,
+            4,
+            6,
+            8,
+            11
+          ],
+          [
+            1,
+            2,
+            3,
+            9,
+            11
+          ]
+        ],
+        "cost": [
+          2,
+          5
+        ],
+        "fixed": 35,
+        "adaptive": 27,
+        "full_reports": 292
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            5,
+            6,
+            9
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            5,
+            6,
+            9
+          ]
+        ],
+        "cost": [
+          4,
+          3,
+          1
+        ],
+        "fixed": 24,
+        "adaptive": 18,
+        "full_reports": 112
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            3,
+            4,
+            9,
+            11,
+            14,
+            15
+          ]
+        ],
+        "cost": [
+          9
+        ],
+        "fixed": 45,
+        "adaptive": 45,
+        "full_reports": 44
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            5,
+            7
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "cost": [
+          6,
+          8
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 99
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            3,
+            4,
+            11,
+            15
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            14
+          ]
+        ],
+        "cost": [
+          4,
+          6
+        ],
+        "fixed": 50,
+        "adaptive": 38,
+        "full_reports": 292
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            5,
+            9
+          ],
+          [
+            2,
+            3,
+            9
+          ]
+        ],
+        "cost": [
+          3,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 24
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "cost": [
+          6,
+          8
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 12
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "cost": [
+          1,
+          6
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 117
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            2,
+            8
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "cost": [
+          9,
+          1,
+          1
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 32
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            8,
+            9
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "cost": [
+          1,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 99
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            2,
+            3,
+            5,
+            7,
+            12
+          ]
+        ],
+        "cost": [
+          4
+        ],
+        "fixed": 20,
+        "adaptive": 20,
+        "full_reports": 44
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "cost": [
+          7,
+          7,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 64
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            4,
+            6,
+            13
+          ]
+        ],
+        "cost": [
+          2
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 16
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "cost": [
+          1,
+          4
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 12
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            3,
+            8
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ],
+        "cost": [
+          2,
+          8
+        ],
+        "fixed": 30,
+        "adaptive": 26,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        "cost": [
+          8,
+          9,
+          9
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 40
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            1,
+            3,
+            4,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "cost": [
+          6,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 28
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            3,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            9
+          ]
+        ],
+        "cost": [
+          9,
+          4
+        ],
+        "fixed": 39,
+        "adaptive": 31,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "cost": [
+          4,
+          6,
+          3
+        ],
+        "fixed": 13,
+        "adaptive": 13,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            2,
+            5,
+            6,
+            14
+          ]
+        ],
+        "cost": [
+          7
+        ],
+        "fixed": 35,
+        "adaptive": 35,
+        "full_reports": 32
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "cost": [
+          9,
+          2
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 117
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            3
+          ],
+          [
+            2
+          ],
+          []
+        ],
+        "cost": [
+          2,
+          8,
+          6
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 4
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            0,
+            5,
+            8
+          ]
+        ],
+        "cost": [
+          5,
+          2
+        ],
+        "fixed": 21,
+        "adaptive": 17,
+        "full_reports": 189
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            1,
+            5
+          ],
+          [
+            0,
+            3,
+            6,
+            7
+          ]
+        ],
+        "cost": [
+          1,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 24
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            8
+          ]
+        ],
+        "cost": [
+          7,
+          4
+        ],
+        "fixed": 33,
+        "adaptive": 26,
+        "full_reports": 40
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            7,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            8
+          ]
+        ],
+        "cost": [
+          2,
+          9
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 99
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            2,
+            3,
+            4,
+            8,
+            10
+          ],
+          [
+            3,
+            5,
+            6,
+            14,
+            15
+          ]
+        ],
+        "cost": [
+          4,
+          3
+        ],
+        "fixed": 35,
+        "adaptive": 27,
+        "full_reports": 256
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            4,
+            6,
+            10,
+            11,
+            12
+          ]
+        ],
+        "cost": [
+          9
+        ],
+        "fixed": 45,
+        "adaptive": 45,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [],
+          [],
+          [
+            1,
+            2
+          ]
+        ],
+        "cost": [
+          3,
+          9,
+          3
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 2
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            1,
+            3,
+            4,
+            8,
+            13
+          ]
+        ],
+        "cost": [
+          3
+        ],
+        "fixed": 15,
+        "adaptive": 15,
+        "full_reports": 32
+      },
+      {
+        "p": 2,
+        "t": 2,
+        "sources": [
+          [
+            0,
+            10,
+            11,
+            15
+          ],
+          [
+            0,
+            3,
+            8,
+            12,
+            14
+          ]
+        ],
+        "cost": [
+          6,
+          5
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 200
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            4,
+            8,
+            9
+          ],
+          [
+            0,
+            5,
+            6
+          ]
+        ],
+        "cost": [
+          7,
+          8,
+          2
+        ],
+        "fixed": 51,
+        "adaptive": 39,
+        "full_reports": 104
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "cost": [
+          5,
+          5,
+          2
+        ],
+        "fixed": 12,
+        "adaptive": 12,
+        "full_reports": 8
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            4,
+            5,
+            8
+          ],
+          [
+            3,
+            5,
+            9
+          ],
+          [
+            4,
+            7,
+            8
+          ]
+        ],
+        "cost": [
+          6,
+          2,
+          8
+        ],
+        "fixed": 48,
+        "adaptive": 36,
+        "full_reports": 104
+      },
+      {
+        "p": 3,
+        "t": 1,
+        "sources": [
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ]
+        ],
+        "cost": [
+          4,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 117
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            1,
+            4,
+            9
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "cost": [
+          4,
+          8,
+          7
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 80
+      },
+      {
+        "p": 2,
+        "t": 0,
+        "sources": [
+          [],
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "cost": [
+          8,
+          2,
+          2
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 4
+      },
+      {
+        "p": 2,
+        "t": 1,
+        "sources": [
+          [
+            0,
+            6,
+            9
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "cost": [
+          4,
+          8
+        ],
+        "fixed": null,
+        "adaptive": null,
+        "full_reports": 20
+      }
+    ]
+  },
+  "mixed": {
+    "rows": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "A",
+      "B",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "target": [
+      0,
+      0,
+      1
+    ],
+    "fixed": 6,
+    "adaptive": 5,
+    "minimax_states": 1975,
+    "winning_fixed": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "full_reports": 72,
+    "explicit_policy_report_counts": {
+      "4": 24,
+      "5": 48
+    },
+    "common_cause": {
+      "affected": [
+        "A",
+        "D"
+      ],
+      "report": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "full_reports": 88,
+      "guaranteed_plan": false
+    }
+  },
+  "boundary": {
+    "unsupported_rejected": 5,
+    "incompatible_report_checked": 1
+  }
+}

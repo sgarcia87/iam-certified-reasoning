@@ -1,6 +1,6 @@
 # IAM certified reasoning
 
-**Integration v0.2.4 — 6 December 2026**
+**Integration v0.2.5 — 6 December 2026**
 
 The principal capabilities of M1–M12 now share a single structured request, certificate and verification interface. See [the executable integration](integration/README.md) for installation, operations, examples and scope. The original source components are isolated to avoid conflicting imports; independently verified records remain conditional on their mathematical premises. This is not a general language-understanding or production reasoning system.
 
@@ -69,6 +69,21 @@ python tests/recursive_hints/verify_bank_offline.py
 python tests/adaptive_repeats/test_gateway.py new
 python iam.py examples/m01-adaptive-repeats.json
 python iam.py examples/m08-next-recursive-hints.json
+```
+
+## Partial replica-source coverage and mixed catalogues (v0.2.5)
+
+[Theorem and independent checks](integration/tests/adaptive_partial_sources/README.md): the exact initial weighted minimax cost extends to arbitrary partial or disjoint source coverage of independent affine coordinates under a global budget t, provided each coordinate has at least 2t+1 distinct sources. Deficient coverage yields an explicit full-report collision. `adaptive_partial_sources` verifies the affine hypotheses and coverage, and replays the policy. Dot's new complete-grid note reproduced all 390,241 F19 scenarios and 16 minimax cases. New tests: 78 instances, 38 feasible and 40 impossible, 435,202 minimax states, 3,864 admissible reports, 3,334 prefixes and 3,490 rejected invalid mutations.
+
+A seven-slot mixed F2 catalogue has minimum fixed cost 6 and adaptive cost 5 without triple replicas of any direction. The existing M6 solver and its separate reference verifier agree with independent enumeration. Adding an allowed common cause affecting A and D makes even the full report ambiguous. This is a finite witness, not a general characterization. Five new gateway cases, 18 rejected mutations, 19 frozen records and six earlier M1 examples passed. The combined legacy replay timed out; M8 backends are unchanged and were not completely re-run. No continuous-noise or bibliographic-priority claim.
+
+```sh
+cd integration
+python tests/adaptive_partial_sources/test_partial.py
+python tests/adaptive_partial_sources/test_gateway.py new
+python iam.py examples/m01-adaptive-partial.json
+python iam.py examples/m06-mixed-sources.json
+python iam.py examples/m06-mixed-common-cause.json
 ```
 
 Research hub: [IA_m](https://github.com/sgarcia87/IA_m).

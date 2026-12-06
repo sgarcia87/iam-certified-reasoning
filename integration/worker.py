@@ -14,6 +14,9 @@ def work(module,op,p,cert=None,checking=False):
     def result(c,ok,scope='certificate'):
         return {'certificate':c,'verified':bool(ok),'scope':scope}
     if module=='m01':
+        if op=='adaptive_partial_sources':
+            import adaptive_partial as a
+            C=propose(lambda:a.plan(p));return result(C,a.verify(p,C),'independent affine coordinates; partial source coverage; equal cost per coordinate across distinct sources; initial minimax optimum or full-report collision; on-policy prefix replay')
         if op=='adaptive_repeats':
             import adaptive_repeats as a
             C=propose(lambda:a.plan(p));return result(C,a.verify(p,C),'optimal initial worst-case cost for independent affine coordinates with individual substitutions or a complete replica-source grid; prefix replay of the stated policy')

@@ -1,4 +1,4 @@
-# IAM certified reasoning — integration v0.2.4
+# IAM certified reasoning — integration v0.2.5
 
 Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
 
@@ -19,7 +19,7 @@ Run with assertions enabled; the gateway invokes Python workers with -I, and use
 
 | Backend | Operations | What is checked |
 |---|---|---|
-| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch, robust_plan, robust_decode, adaptive_repeats | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations; fixed plans and report decoding under explicit failure masks; optimal repeated-coordinate policy under either declared model |
+| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch, robust_plan, robust_decode, adaptive_repeats, adaptive_partial_sources | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations; fixed plans and report decoding under explicit failure masks; optimal repeated-coordinate policy under either declared model |
 | M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
 | M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
 | M4 | plan | exact finite cost-sensitive Bellman certificate |
@@ -88,6 +88,16 @@ Records from 0.2.0–0.2.2 remain accepted for operations that existed in those 
     python tests/adaptive_repeats/test_gateway.py legacy
 
 The four new gateway cases and 16 altered records pass their expected checks, as do the 19 frozen old records and five representative earlier-version examples. Operations introduced here require record version 0.2.4 or later. These tests are separate from a complete replay of every earlier suite.
+
+## v0.2.5: partial source coverage and mixed-source witness
+
+[Theorem, exact tests and interface](tests/adaptive_partial_sources/README.md). The optimal adaptive cost of v0.2.4 remains valid for arbitrary partial or disjoint replica-source coverage provided each independent coordinate has at least 2t+1 distinct sources under a global budget t. The new `adaptive_partial_sources` operation verifies these hypotheses, replays a certified policy or produces a full-report collision when coverage is deficient. Dot's complete-source note (390,241 F19 scenarios, 16 minimax cases) was reproduced. New controls cover 78 instances, 38 feasible and 40 impossible, 3,864 reports, 3,334 prefixes and 3,490 invalid mutations. A mixed F2 catalogue outside the replica theorem has fixed optimum 6 and adaptive optimum 5, checked independently and by M6; one extra common cause makes all seven readings insufficient. Five new gateway cases, 18 rejected mutations, 19 frozen records and six earlier M1 examples passed. The full combined compatibility replay timed out; the unchanged M8 backend was not fully re-run here. No optimum for arbitrary mixed catalogues or continuous noise is claimed.
+
+    python tests/adaptive_partial_sources/test_partial.py
+    python tests/adaptive_partial_sources/test_gateway.py new
+    python iam.py examples/m01-adaptive-partial.json
+    python iam.py examples/m06-mixed-sources.json
+    python iam.py examples/m06-mixed-common-cause.json
 
 ## Provenance and rights
 

@@ -1,0 +1,39 @@
+{
+  "module": "m01",
+  "operation": "adaptive_partial_sources",
+  "problem": {
+    "p": 19,
+    "A": [],
+    "b": [],
+    "c": [
+      0,
+      1
+    ],
+    "R": [
+      [
+        10,
+        -1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "cost": [
+      5,
+      2
+    ],
+    "errors": 1,
+    "sources": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  }
+}

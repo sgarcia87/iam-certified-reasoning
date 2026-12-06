@@ -1,0 +1,12 @@
+{
+  "new_gateway": 5,
+  "mutations_rejected": 18,
+  "unsupported_abstained": 1,
+  "summary": {
+    "m01-adaptive-partial.json": "awaiting",
+    "m01-adaptive-partial-report.json": "identified",
+    "m01-adaptive-partial-impossible.json": "impossible_partial_coverage",
+    "m06-mixed-sources.json": 5,
+    "m06-mixed-common-cause.json": null
+  }
+}
