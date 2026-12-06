@@ -1,0 +1,134 @@
+{
+  "modules/m01/audit.py": {
+    "sha256": "7cdcc4cbafa4733140207a47eb477b98c10f5fe2128a24a9da3a1f06962378eb",
+    "source": "IA_m_M1_auditoria_certificada/audit.py"
+  },
+  "modules/m02/checker.py": {
+    "sha256": "8ca5b966dd75571f3ccd165dabfa7bede15202d8c5ea8d379114f6088794bfa0",
+    "source": "m02/checker.py"
+  },
+  "modules/m02/engine.py": {
+    "sha256": "f187720a19942b163e6b521ff8274f7d40b965f128bcbe95906601b095ab382d",
+    "source": "m02/engine.py"
+  },
+  "modules/m02/proposal.py": {
+    "sha256": "4fee99a39c9d90da14bad4780747b7b00f1aab31108c86853d63f5cd6aabb9f0",
+    "source": "m02/proposal.py"
+  },
+  "modules/m02/text_audit.py": {
+    "sha256": "e243da629133bb5313da61fb9d62f17c3b80ef2bdd7218fcefe89bf4071e1b68",
+    "source": "m02/text_audit.py"
+  },
+  "modules/m03/lemniscata.py": {
+    "sha256": "9e85c0988399bf8b17e79873e4a139aab13a89cea2a5b7f68519fe61c81868af",
+    "source": "m03/lemniscata.py"
+  },
+  "modules/m03/levantamientos_r.py": {
+    "sha256": "b6e7e708dd95e01b937e4eb856a7fda1a658af86bd147ae0a97af97577427b3a",
+    "source": "m03/levantamientos_r.py"
+  },
+  "modules/m04/m4.py": {
+    "sha256": "61a2377ce4d82069b80c1c29678854c51de783e0dd63113a24ab9178a54ee3da",
+    "source": "m04/m4.py"
+  },
+  "modules/m04/verify_certificate.py": {
+    "sha256": "941cd535cda50235053d03f32ea7660a98d9c54d934656fb429245f5fd532429",
+    "source": "m04/verify_certificate.py"
+  },
+  "modules/m05/criterio_lemniscata.py": {
+    "sha256": "d32aab31d7e32ee6a81aae46c7a3ad5de0da0fe762bbe127fea1b3ce78d54dc6",
+    "source": "m05/criterio_lemniscata.py"
+  },
+  "modules/m05/m5.py": {
+    "sha256": "a2bcf89afca5902c7cc300457753b9479cd30989a0439184ee5dba558f342d4c",
+    "source": "m05/m5.py"
+  },
+  "modules/m05/verify_m5.py": {
+    "sha256": "3afe4b3f8125dd31cf4b2c83ebfd83923213811539f893813f3f15a53f29d88d",
+    "source": "m05/verify_m5.py"
+  },
+  "modules/m06/m6.py": {
+    "sha256": "74846b3201d9a6185b207d84775a57ceb886d9ab7bc460001cf774f53c692d2b",
+    "source": "m06/m6.py"
+  },
+  "modules/m06/reference.py": {
+    "sha256": "b4cbf7649b28e68845b0bd0ded434c2c443ab545ca4b63e61d67101a150bd7cf",
+    "source": "m06/reference.py"
+  },
+  "modules/m07/features.py": {
+    "sha256": "9972ac863088f8fb873a7b06c9e45b4917cd8595b52c9b36ee2796e633dc4778",
+    "source": "m07/features.py"
+  },
+  "modules/m07/m7.py": {
+    "sha256": "48c40f0915dc13734afe5f8ee4576e227628488b40424948b73d64c7c932b8f1",
+    "source": "m07/m7.py"
+  },
+  "modules/m07/reference.py": {
+    "sha256": "a27973ecce6af3585e3651112ea2a89f55890e288ceae42cc2516403d4cc24d9",
+    "source": "m07/reference.py"
+  },
+  "modules/m08/prime_search.py": {
+    "sha256": "f630dfc30948f8d6d4c0fbc1d649ff22a7659403c6e84559b3a9a009eeea50da",
+    "source": "IA_m_M8_theta_pratt/prime_search.py"
+  },
+  "modules/m08/prime_verify.py": {
+    "sha256": "381fa6d3c606b97d55439b6557a4d149e3ff4f299abb1409abe9b0aa1a8b274a",
+    "source": "IA_m_M8_theta_pratt/prime_verify.py"
+  },
+  "modules/m08/theta_all_orders.py": {
+    "sha256": "5eea1484ef1a9750770d6f61e8e51a6259c4e47e5e2afbc5acde6a07836b4774",
+    "source": "IA_m_M8_theta_pratt/theta_all_orders.py"
+  },
+  "modules/m09/certificates.py": {
+    "sha256": "f153636aca8e1cc1ddce7979f1bc21313469ad73b221ba0043a5ebc6735bbb29",
+    "source": "IA_m_M9_momentos_condicionados/certificates.py"
+  },
+  "modules/m09/faults.py": {
+    "sha256": "7d1e301452fef0b848a8db7af23ac2114036fbf6ce449af15678b03cd3293423",
+    "source": "IA_m_M9_momentos_condicionados/faults.py"
+  },
+  "modules/m09/moments.py": {
+    "sha256": "9ffefbf4ddac9e7eff7d5c52c3865f5ffdaacf89e5c1bccbd238fac38f443eb9",
+    "source": "IA_m_M9_momentos_condicionados/moments.py"
+  },
+  "modules/m10/adaptive_lower_bound.py": {
+    "sha256": "e072d5c36b5f273fcd152e34ec4cfda024b85e61b7bb5b8592939baa41b29f39",
+    "source": "IA_m_M10_diseno_observacion/adaptive_lower_bound.py"
+  },
+  "modules/m10/histogram_model.py": {
+    "sha256": "af52c53f93a293804a5e683500c4ed40a035f8ce3d619ea57da8affb20934210",
+    "source": "IA_m_M10_diseno_observacion/histogram_model.py"
+  },
+  "modules/m10/iam_m10.py": {
+    "sha256": "d605df9c9a3542a4fe6c74e15b183ec83d69b4df32a602c26ff7790d3066f07f",
+    "source": "IA_m_M10_diseno_observacion/iam_m10.py"
+  },
+  "modules/m10/m9/certificates.py": {
+    "sha256": "f153636aca8e1cc1ddce7979f1bc21313469ad73b221ba0043a5ebc6735bbb29",
+    "source": "IA_m_M10_diseno_observacion/m9/certificates.py"
+  },
+  "modules/m10/m9/faults.py": {
+    "sha256": "7d1e301452fef0b848a8db7af23ac2114036fbf6ce449af15678b03cd3293423",
+    "source": "IA_m_M10_diseno_observacion/m9/faults.py"
+  },
+  "modules/m10/m9/moments.py": {
+    "sha256": "9ffefbf4ddac9e7eff7d5c52c3865f5ffdaacf89e5c1bccbd238fac38f443eb9",
+    "source": "IA_m_M10_diseno_observacion/m9/moments.py"
+  },
+  "modules/m11/learning.js": {
+    "sha256": "94058d4014b988ef391bbd99260f5143f81e227ee74a16b191ce209b342f7a11",
+    "source": "IA_m_M11_aprendizaje/learning.js"
+  },
+  "modules/m12/engine.py": {
+    "sha256": "de3b6aa59214be72e8650750b0b4fc8e013c5a074d857cb3078d7c83213ddadb",
+    "source": "IA_m_M12_traduccion_certificada/engine.py"
+  },
+  "modules/m12/original/IA_m_verifica_traduccion/prueba.py": {
+    "sha256": "f08ad40d83728c79bc1088032f99dd3fe9b5bfca9986494efc6c6304e77c531e",
+    "source": "Dot source role grammar only (network and inference code omitted)"
+  },
+  "modules/m12/reader.py": {
+    "sha256": "e820e8d3bdeeec3672a064d9bcba16b2867dd9e635c83f98f4f9087340abcefb",
+    "source": "IA_m_M12_traduccion_certificada/reader.py"
+  }
+}

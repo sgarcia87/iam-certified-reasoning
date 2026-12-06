@@ -1,0 +1,12 @@
+{
+  "module": "m11",
+  "operation": "contrast",
+  "problem": {
+    "reports": [
+      7,
+      7,
+      -4
+    ],
+    "seed": 1
+  }
+}

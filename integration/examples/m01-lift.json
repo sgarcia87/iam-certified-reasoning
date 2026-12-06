@@ -1,0 +1,14 @@
+{
+  "module": "m01",
+  "operation": "lift",
+  "problem": {
+    "f": [
+      -2,
+      0,
+      1
+    ],
+    "a": 3,
+    "p": 7,
+    "candidate": 10
+  }
+}

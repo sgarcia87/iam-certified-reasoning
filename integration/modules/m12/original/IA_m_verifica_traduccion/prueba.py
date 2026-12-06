@@ -1,6 +1,3 @@
-"""Source-role grammar extracted from Dot's original translation benchmark.
-Only parser definitions are included; no model client or benchmark runner.
-"""
 import re
 
 C_PAT=[

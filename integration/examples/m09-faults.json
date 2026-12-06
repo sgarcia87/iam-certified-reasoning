@@ -1,0 +1,34 @@
+{
+  "module": "m09",
+  "operation": "faults",
+  "problem": {
+    "base": {
+      "target": [
+        1,
+        -1
+      ],
+      "equalities": [],
+      "intervals": []
+    },
+    "sources": {
+      "a": {
+        "equalities": [
+          {
+            "row": [
+              0,
+              1
+            ],
+            "value": "1/3"
+          }
+        ],
+        "intervals": []
+      }
+    },
+    "causes": [
+      [
+        "a"
+      ]
+    ],
+    "budget": 1
+  }
+}

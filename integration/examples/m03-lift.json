@@ -1,0 +1,20 @@
+{
+  "module": "m03",
+  "operation": "lift",
+  "problem": {
+    "p": 5,
+    "r": 3,
+    "residuos": [
+      1
+    ],
+    "ecuaciones": [
+      {
+        "id": "one",
+        "exponentes": [
+          1
+        ],
+        "rhs": 6
+      }
+    ]
+  }
+}

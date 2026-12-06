@@ -1,0 +1,30 @@
+{
+  "module": "m02",
+  "operation": "hasse",
+  "problem": {
+    "p": 3,
+    "n": 2,
+    "D": 6,
+    "g": 1,
+    "axes": [
+      0,
+      1
+    ],
+    "constant_fixed": true,
+    "derivatives": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "coefficients": [],
+    "query": [
+      3,
+      3
+    ]
+  }
+}

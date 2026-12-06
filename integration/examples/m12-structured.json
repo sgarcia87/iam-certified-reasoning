@@ -1,0 +1,17 @@
+{
+  "module": "m12",
+  "operation": "structured",
+  "problem": {
+    "kind": "T",
+    "p": 23,
+    "n": 529,
+    "order": 1,
+    "scale": 0,
+    "precision": [
+      1561,
+      1562
+    ],
+    "normalization": "theta_pi_n_minus_p_minus_1",
+    "domain": "Zp"
+  }
+}

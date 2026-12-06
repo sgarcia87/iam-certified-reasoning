@@ -1,0 +1,45 @@
+# IAM certified reasoning — integration v0.2.0
+
+Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
+
+## Run
+
+Python 3.10+ and Node.js 18+ (M11 only). NumPy/SciPy for M9–M10, SymPy for M8 proof search. Tested Python 3.13, NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Node 22.16.0.
+
+    python -m pip install -r requirements.txt
+    sha256sum -c SHA256SUMS
+    python iam.py --list
+    python iam.py examples/m01-linear.json > result.json
+    python iam.py examples/m01-linear.json --verify result.json
+    python test_integration.py
+
+Run with assertions enabled; the gateway invokes Python workers with -I, and uses a timeout per request. A failed solver, missing dependency, time limit or invalid certificate never returns a verified result. Engineering size limits do not establish mathematical impossibility. The common record hash binds the complete request, including module and operation; this is not a digital signature or a proof of the truth of the premises.
+
+## Operations and verification boundary
+
+| Backend | Operations | What is checked |
+|---|---|---|
+| M1 | linear, lift, reflection | modular identities, witnesses and incompatible lifts; local claims only |
+| M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
+| M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
+| M4 | plan | exact finite cost-sensitive Bellman certificate |
+| M5 | plan | finite robust minimax under specified faulty sources/transient errors |
+| M6 | plan | explicit report enumeration, uncertain fault topologies; worst/full/partial modes |
+| M7 | plan, homometry | tree/collision and cyclic mod-3 profile; independent optimality only for small tables |
+| M8 | prime, next | Pocklington/MR compositeness and complete preceding interval witnesses; no new primality algorithm |
+| M9 | bounds, faults, plan | exact rational certificates for moment polytopes, unions and extra scalar measurements |
+| M10 | histograms | complete compatible target set for the stated signed histogram model and global endpoint witnesses |
+| M11 | contrast | replay of the three-contrast learner with verified prior decisions; at most one faulty contrast, not arbitrary shared sensor faults |
+| M12 | structured, text | affine congruences, ramified coefficient visibility and controlled-source/attested interpretation |
+
+`examples.json` contains complete input records and output certificates. The small test runner also accepts `part START STOP`, `cross START STOP`, and `finish` for environments with short execution limits. A `verified` record means the backend checker accepts the stated scope; it does not mean every proposition is true. Refutation, inconsistency, ambiguity and impossibility are legitimate verified outcomes. A free-text M12 interpretation is not certified without controlled grammar or explicit caller attestation; a caller attestation does not prove semantic equivalence.
+
+The gateway does not silently translate between incompatible error models. In particular M11 counts faults per contrast, while M5/M6/M10 can model shared causes. M9/M10 rational certificate checking is distinct from numerical candidate generation. M7's large-table verification checks the resulting tree but does not independently prove its minimum cost.
+
+## Integration tests
+
+19 examples from 12 modules, 38 modified records rejected, 8 common clean tables checked across M4–M7 (32 results), and one exact certificate equality between M9 and the compiled M10 problem. Unknown prose abstains. These are development smoke and compatibility tests, not a new independent full replay of the original suites or a blind natural-language benchmark. The main M1–M12 capabilities now share the gateway; some subsidiary experiments remain separate: calibration training/monitor, large homometry censuses, theta derivations, and extended learning simulations. Theta proofs live in padic-theta-observability. No universal end-to-end automated composition is claimed.
+
+## Provenance and rights
+
+Source modules selected from the researcher's original M1–M12 archives (all direct manifests checked). Original research scripts are not relicensed. New code is published without a new general software license; historical IA_m license terms and other prior permissions remain unchanged. No model weights, user credentials or third-party datasets included. See source manifest for exact bytes. Copyright interests lawfully held by Sergi Garcia Mecinas; academic citation and lawful reuse welcome.

@@ -1,0 +1,13 @@
+{
+  "module": "m02",
+  "operation": "congruence",
+  "problem": {
+    "premises": [
+      [
+        7,
+        49
+      ]
+    ],
+    "target": 7
+  }
+}

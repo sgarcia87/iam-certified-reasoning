@@ -1,0 +1,25 @@
+{
+  "module": "m04",
+  "operation": "plan",
+  "problem": {
+    "problem": {
+      "target": [
+        0,
+        1
+      ],
+      "rows": [
+        [
+          0,
+          1
+        ]
+      ],
+      "costs": [
+        1
+      ],
+      "weights": [
+        1,
+        1
+      ]
+    }
+  }
+}

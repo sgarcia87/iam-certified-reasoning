@@ -1,0 +1,7 @@
+{
+  "module": "m12",
+  "operation": "text",
+  "problem": {
+    "text": "Premisa: 7*x ≡ 3*y (mod 49). Conclusión: x ≡ y (mod 7)."
+  }
+}

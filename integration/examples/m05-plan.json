@@ -1,0 +1,50 @@
+{
+  "module": "m05",
+  "operation": "plan",
+  "problem": {
+    "labels": [
+      0,
+      1
+    ],
+    "queries": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "sources": [
+      "a",
+      "b",
+      "c"
+    ],
+    "costs": [
+      1,
+      1,
+      1
+    ],
+    "alphabets": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "errors": 0,
+    "faults": 1
+  }
+}

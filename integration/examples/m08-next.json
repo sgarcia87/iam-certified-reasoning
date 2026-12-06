@@ -1,0 +1,8 @@
+{
+  "module": "m08",
+  "operation": "next",
+  "problem": {
+    "start": "1000",
+    "max_steps": 12
+  }
+}

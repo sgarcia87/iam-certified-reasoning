@@ -1,0 +1,2200 @@
+[
+  {
+    "request": {
+      "module": "m01",
+      "operation": "linear",
+      "problem": {
+        "A": [
+          [
+            1,
+            1
+          ]
+        ],
+        "b": [
+          2
+        ],
+        "c": [
+          1,
+          0
+        ],
+        "value": 1,
+        "p": 7
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "159658a02f6a58ab432f255549dade08be99842608047597e35fe9314d82921b",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "indeterminado",
+          "true_model": [
+            1,
+            1
+          ],
+          "false_model": [
+            2,
+            0
+          ],
+          "null_direction": [
+            1,
+            6
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m01",
+      "operation": "lift",
+      "problem": {
+        "f": [
+          -2,
+          0,
+          1
+        ],
+        "a": 3,
+        "p": 7,
+        "candidate": 10
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "9691d1b6b05d4edee743b64b148a1f94278fbbed1909f4fb6042523a02612cc9",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "valido",
+          "s": 1,
+          "d": 6,
+          "models": [
+            10
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m02",
+      "operation": "hasse",
+      "problem": {
+        "p": 3,
+        "n": 2,
+        "D": 6,
+        "g": 1,
+        "axes": [
+          0,
+          1
+        ],
+        "constant_fixed": true,
+        "derivatives": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coefficients": [],
+        "query": [
+          3,
+          3
+        ]
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "44db3dc82dba2621d4cf63b00a086cbce43af9bd15baab6d517a4c80c6bcadf6",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "refutado",
+          "dimension": 1,
+          "kernel_basis": [
+            [
+              3,
+              3
+            ]
+          ],
+          "witness": [
+            3,
+            3
+          ],
+          "coefficient_observations_needed": 1,
+          "repair": {
+            "operators": [
+              [
+                0,
+                3
+              ]
+            ],
+            "count": 1,
+            "constant_needed": false
+          },
+          "scope": "identifiability, not the numerical value or global proof"
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m02",
+      "operation": "congruence",
+      "problem": {
+        "premises": [
+          [
+            7,
+            49
+          ]
+        ],
+        "target": 7
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "def71f2c3f3b964708acb7fabd78984d2254c0229e0b2d9c4c9e6807d1068d49",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "paso_local_valido",
+          "divisors": [
+            7
+          ],
+          "guaranteed_modulus": 7,
+          "witness": null,
+          "target": 7
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m03",
+      "operation": "lift",
+      "problem": {
+        "p": 5,
+        "r": 3,
+        "residuos": [
+          1
+        ],
+        "ecuaciones": [
+          {
+            "id": "one",
+            "exponentes": [
+              1
+            ],
+            "rhs": 6
+          }
+        ]
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "b09a726339feb2a40f6f8f8f26ca74bc90fa377cb04b5d40be79da20be0b2e01",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "sha256_entrada": "5d875405f3d494302c52239b6df0f7c59f279b95feeb58067724d96feb6140c7",
+          "estado": "unico",
+          "solucion": [
+            6
+          ],
+          "numero_soluciones": 1,
+          "U": [
+            [
+              1
+            ]
+          ],
+          "D": [
+            [
+              1
+            ]
+          ],
+          "V": [
+            [
+              1
+            ]
+          ],
+          "c": [
+            1
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m04",
+      "operation": "plan",
+      "problem": {
+        "problem": {
+          "target": [
+            0,
+            1
+          ],
+          "rows": [
+            [
+              0,
+              1
+            ]
+          ],
+          "costs": [
+            1
+          ],
+          "weights": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "5d201429da5344e8ed6b9cfad8e5f9d5527791344a9b6b685c4a08d4d1713f96",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "problem": {
+            "target": [
+              0,
+              1
+            ],
+            "rows": [
+              [
+                0,
+                1
+              ]
+            ],
+            "costs": [
+              1
+            ],
+            "weights": [
+              1,
+              1
+            ]
+          },
+          "minimum_worst": 1,
+          "budget": 1,
+          "mass": 2,
+          "status": "solved",
+          "numerator": 2,
+          "tree": {
+            "query": 0,
+            "branches": [
+              {
+                "value": 0,
+                "child": {
+                  "label": 0
+                }
+              },
+              {
+                "value": 1,
+                "child": {
+                  "label": 1
+                }
+              }
+            ]
+          },
+          "proof": {
+            "worst": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "expected": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                2
+              ]
+            ]
+          }
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m05",
+      "operation": "plan",
+      "problem": {
+        "labels": [
+          0,
+          1
+        ],
+        "queries": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "sources": [
+          "a",
+          "b",
+          "c"
+        ],
+        "costs": [
+          1,
+          1,
+          1
+        ],
+        "alphabets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "errors": 0,
+        "faults": 1
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "c990f761e70d904d0f8d716632d4e34c4d995ea3282c18f44106d6a6ebb1844a",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "problem": {
+            "alphabets": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "costs": [
+              1,
+              1,
+              1
+            ],
+            "errors": 0,
+            "faults": 1,
+            "labels": [
+              0,
+              1
+            ],
+            "queries": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "sources": [
+              "a",
+              "b",
+              "c"
+            ]
+          },
+          "status": "resolvable",
+          "minimum_worst": 3,
+          "tree": {
+            "query": 0,
+            "branches": [
+              {
+                "answer": 0,
+                "child": {
+                  "query": 1,
+                  "branches": [
+                    {
+                      "answer": 0,
+                      "child": {
+                        "label": 0
+                      }
+                    },
+                    {
+                      "answer": 1,
+                      "child": {
+                        "query": 2,
+                        "branches": [
+                          {
+                            "answer": 0,
+                            "child": {
+                              "label": 0
+                            }
+                          },
+                          {
+                            "answer": 1,
+                            "child": {
+                              "label": 1
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "answer": 1,
+                "child": {
+                  "query": 1,
+                  "branches": [
+                    {
+                      "answer": 0,
+                      "child": {
+                        "query": 2,
+                        "branches": [
+                          {
+                            "answer": 0,
+                            "child": {
+                              "label": 0
+                            }
+                          },
+                          {
+                            "answer": 1,
+                            "child": {
+                              "label": 1
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "answer": 1,
+                      "child": {
+                        "label": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "bellman": [
+            {
+              "mask": 4,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 4,
+              "remaining": [
+                -1,
+                -1,
+                0,
+                -1,
+                -1,
+                0,
+                -1,
+                -1
+              ],
+              "value": 1
+            },
+            {
+              "mask": 2,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 2,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                0,
+                -1,
+                0,
+                -1,
+                -1
+              ],
+              "value": 1
+            },
+            {
+              "mask": 6,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                0,
+                -1,
+                -1
+              ],
+              "value": 2
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 4,
+              "remaining": [
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                -1
+              ],
+              "value": 1
+            },
+            {
+              "mask": 4,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 0
+            },
+            {
+              "mask": 0,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                0
+              ],
+              "value": 0
+            },
+            {
+              "mask": 2,
+              "remaining": [
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                0
+              ],
+              "value": 1
+            },
+            {
+              "mask": 2,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 0
+            },
+            {
+              "mask": 6,
+              "remaining": [
+                -1,
+                0,
+                -1,
+                -1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 2
+            },
+            {
+              "mask": 1,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "value": 0
+            },
+            {
+              "mask": 1,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                0,
+                -1,
+                -1,
+                0,
+                -1
+              ],
+              "value": 1
+            },
+            {
+              "mask": 5,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -1,
+                0,
+                -1
+              ],
+              "value": 2
+            },
+            {
+              "mask": 1,
+              "remaining": [
+                -1,
+                -1,
+                0,
+                -1,
+                -1,
+                -1,
+                -1,
+                0
+              ],
+              "value": 1
+            },
+            {
+              "mask": 1,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                -1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 0
+            },
+            {
+              "mask": 5,
+              "remaining": [
+                -1,
+                -1,
+                0,
+                -1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 2
+            },
+            {
+              "mask": 3,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -1,
+                -1,
+                0
+              ],
+              "value": 2
+            },
+            {
+              "mask": 3,
+              "remaining": [
+                -1,
+                -1,
+                -1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 2
+            },
+            {
+              "mask": 7,
+              "remaining": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m06",
+      "operation": "plan",
+      "problem": {
+        "problem": {
+          "labels": [
+            0,
+            1
+          ],
+          "rows": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "costs": [
+            1,
+            1,
+            1
+          ],
+          "scenarios": [
+            {
+              "name": "one",
+              "groups": [
+                {
+                  "name": "0",
+                  "slots": [
+                    0
+                  ]
+                },
+                {
+                  "name": "1",
+                  "slots": [
+                    1
+                  ]
+                },
+                {
+                  "name": "2",
+                  "slots": [
+                    2
+                  ]
+                }
+              ],
+              "F": 1,
+              "E": 0
+            }
+          ]
+        }
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "d379967b64b4ae6ab14fa94af1239917200e3845940004a5af25b04214b769ff",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "mode": "worst",
+          "budget": null,
+          "minimum_worst": 3,
+          "value": null,
+          "mass": 0,
+          "tree": {
+            "query": 0,
+            "branches": [
+              {
+                "answer": 0,
+                "child": {
+                  "query": 1,
+                  "branches": [
+                    {
+                      "answer": 0,
+                      "child": {
+                        "status": "identified",
+                        "label": 0
+                      }
+                    },
+                    {
+                      "answer": 1,
+                      "child": {
+                        "query": 2,
+                        "branches": [
+                          {
+                            "answer": 0,
+                            "child": {
+                              "status": "identified",
+                              "label": 0
+                            }
+                          },
+                          {
+                            "answer": 1,
+                            "child": {
+                              "status": "identified",
+                              "label": 1
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "answer": 1,
+                "child": {
+                  "query": 1,
+                  "branches": [
+                    {
+                      "answer": 0,
+                      "child": {
+                        "query": 2,
+                        "branches": [
+                          {
+                            "answer": 0,
+                            "child": {
+                              "status": "identified",
+                              "label": 0
+                            }
+                          },
+                          {
+                            "answer": 1,
+                            "child": {
+                              "status": "identified",
+                              "label": 1
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "answer": 1,
+                      "child": {
+                        "status": "identified",
+                        "label": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "models": {
+            "one": [
+              0,
+              1
+            ]
+          },
+          "collision": null,
+          "calls": 25
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m07",
+      "operation": "plan",
+      "problem": {
+        "labels": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "masks": [
+          0,
+          1,
+          2,
+          4
+        ]
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "1e454acde90031adaae865176cac4ae075c83536477782b3e7b1f088a24fdb1a",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "worst": 3,
+          "collision": null,
+          "tree": {
+            "query": 0,
+            "branches": [
+              [
+                0,
+                {
+                  "query": 1,
+                  "branches": [
+                    [
+                      0,
+                      {
+                        "label": 0
+                      }
+                    ],
+                    [
+                      1,
+                      {
+                        "query": 2,
+                        "branches": [
+                          [
+                            0,
+                            {
+                              "label": 0
+                            }
+                          ],
+                          [
+                            1,
+                            {
+                              "label": 1
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      2,
+                      {
+                        "label": 0
+                      }
+                    ]
+                  ]
+                }
+              ],
+              [
+                1,
+                {
+                  "query": 1,
+                  "branches": [
+                    [
+                      0,
+                      {
+                        "query": 2,
+                        "branches": [
+                          [
+                            0,
+                            {
+                              "label": 0
+                            }
+                          ],
+                          [
+                            1,
+                            {
+                              "label": 1
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      1,
+                      {
+                        "label": 1
+                      }
+                    ],
+                    [
+                      2,
+                      {
+                        "label": 1
+                      }
+                    ]
+                  ]
+                }
+              ],
+              [
+                2,
+                {
+                  "query": 1,
+                  "branches": [
+                    [
+                      0,
+                      {
+                        "label": 0
+                      }
+                    ],
+                    [
+                      1,
+                      {
+                        "label": 1
+                      }
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "verified": true,
+        "scope": "optimal plan or collision (exhaustive independent check)"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m07",
+      "operation": "homometry",
+      "problem": {
+        "words": [
+          "00001010100110110111",
+          "00001011001010111011"
+        ]
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "bcdef357e28572f4bc253c1d1c7ff76596157af9b1bc805cb94de9c262897d12",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "equal": true,
+          "profiles": [
+            [
+              [
+                0,
+                10,
+                10
+              ],
+              [
+                12,
+                4,
+                4
+              ],
+              [
+                3,
+                7,
+                10
+              ],
+              [
+                9,
+                7,
+                4
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                7,
+                8,
+                5
+              ],
+              [
+                7,
+                5,
+                8
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                7,
+                8,
+                5
+              ],
+              [
+                7,
+                5,
+                8
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                9,
+                4,
+                7
+              ],
+              [
+                3,
+                10,
+                7
+              ],
+              [
+                12,
+                4,
+                4
+              ],
+              [
+                0,
+                10,
+                10
+              ]
+            ],
+            [
+              [
+                0,
+                10,
+                10
+              ],
+              [
+                12,
+                4,
+                4
+              ],
+              [
+                3,
+                7,
+                10
+              ],
+              [
+                9,
+                7,
+                4
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                7,
+                8,
+                5
+              ],
+              [
+                7,
+                5,
+                8
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                7,
+                8,
+                5
+              ],
+              [
+                7,
+                5,
+                8
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                6,
+                7,
+                7
+              ],
+              [
+                9,
+                4,
+                7
+              ],
+              [
+                3,
+                10,
+                7
+              ],
+              [
+                12,
+                4,
+                4
+              ],
+              [
+                0,
+                10,
+                10
+              ]
+            ]
+          ]
+        },
+        "verified": true,
+        "scope": "cyclic mod-3 profile up to global reversal of register sign"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m08",
+      "operation": "prime",
+      "problem": {
+        "n": "1009"
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "2fdaf43885bd044cf57a81419fa47037baeb024c45c4256e095dd81233b3effd",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "kind": "prime",
+          "n": "1009",
+          "factors": [
+            {
+              "e": 2,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "3",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "2"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "e": 1,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "7",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "3",
+                      "factors": [
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m08",
+      "operation": "next",
+      "problem": {
+        "start": "1000",
+        "max_steps": 12
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "3cc47665676471bfb86a1396406ed09ca102405e4a4113f6998075b25515134c",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "kind": "next",
+          "start": "1000",
+          "prime": {
+            "kind": "prime",
+            "n": "1009",
+            "factors": [
+              {
+                "e": 2,
+                "a": "2",
+                "proof": {
+                  "kind": "prime",
+                  "n": "3",
+                  "factors": [
+                    {
+                      "e": 1,
+                      "a": "2",
+                      "proof": {
+                        "kind": "prime",
+                        "n": "2"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "e": 1,
+                "a": "2",
+                "proof": {
+                  "kind": "prime",
+                  "n": "7",
+                  "factors": [
+                    {
+                      "e": 1,
+                      "a": "2",
+                      "proof": {
+                        "kind": "prime",
+                        "n": "3",
+                        "factors": [
+                          {
+                            "e": 1,
+                            "a": "2",
+                            "proof": {
+                              "kind": "prime",
+                              "n": "2"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "skipped": [
+            {
+              "kind": "divisor",
+              "n": "1001",
+              "d": "7"
+            },
+            {
+              "kind": "divisor",
+              "n": "1002",
+              "d": "2"
+            },
+            {
+              "kind": "divisor",
+              "n": "1003",
+              "d": "17"
+            },
+            {
+              "kind": "divisor",
+              "n": "1004",
+              "d": "2"
+            },
+            {
+              "kind": "divisor",
+              "n": "1005",
+              "d": "3"
+            },
+            {
+              "kind": "divisor",
+              "n": "1006",
+              "d": "2"
+            },
+            {
+              "kind": "divisor",
+              "n": "1007",
+              "d": "19"
+            },
+            {
+              "kind": "divisor",
+              "n": "1008",
+              "d": "2"
+            }
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m09",
+      "operation": "bounds",
+      "problem": {
+        "target": [
+          1,
+          -1
+        ],
+        "equalities": [
+          {
+            "row": [
+              0,
+              1
+            ],
+            "value": "1/3"
+          }
+        ],
+        "intervals": []
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "7717dd5b2a60b016b587b215ccaf68f90df6ee455f9aa1090174b2fc57370b88",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "identified",
+          "lo": "1/3",
+          "hi": "1/3",
+          "minimum": {
+            "status": "optimal",
+            "digest": "7e88d8bde264a3428c7eac52f02aa6c5012bf107b257b33bf447297f3d560efb",
+            "primal": [
+              "2/3",
+              "1/3"
+            ],
+            "dual": [
+              "1",
+              "-2"
+            ],
+            "value": "1/3"
+          },
+          "maximum": {
+            "status": "optimal",
+            "digest": "017c9fca9934e602e2eedf02889fb9f54f1be07a5e3500206ebf74aae9019945",
+            "primal": [
+              "2/3",
+              "1/3"
+            ],
+            "dual": [
+              "-1",
+              "2"
+            ],
+            "value": "-1/3"
+          }
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m09",
+      "operation": "plan",
+      "problem": {
+        "problem": {
+          "target": [
+            1,
+            -1
+          ],
+          "equalities": [],
+          "intervals": []
+        },
+        "catalogue": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "c04133a690e5a1e4f69ea3e186949c9767e86c8de386bd64aedd600dad40e275",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "resolved",
+          "indices": [
+            0
+          ],
+          "support": {
+            "status": "support",
+            "indices": [
+              0,
+              1
+            ],
+            "witnesses": [
+              {
+                "status": "optimal",
+                "digest": "07fa5ab0f0d31c84432811cbf540f1634b1255041703ae62acf1bb573de4ed60",
+                "primal": [
+                  "0",
+                  "1"
+                ],
+                "dual": [
+                  "0"
+                ],
+                "value": "0"
+              },
+              {
+                "status": "optimal",
+                "digest": "022fe45405dfb2dd457d3cd97bc0cff3363d00b3509814535b749a6b802000dc",
+                "primal": [
+                  "1",
+                  "0"
+                ],
+                "dual": [
+                  "-1"
+                ],
+                "value": "-1"
+              }
+            ],
+            "zeros": {
+              "status": "optimal",
+              "digest": "07fa5ab0f0d31c84432811cbf540f1634b1255041703ae62acf1bb573de4ed60",
+              "primal": [
+                "0",
+                "1"
+              ],
+              "dual": [
+                "0"
+              ],
+              "value": "0"
+            }
+          },
+          "rejected": [
+            [
+              [],
+              1,
+              2
+            ]
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m09",
+      "operation": "faults",
+      "problem": {
+        "base": {
+          "target": [
+            1,
+            -1
+          ],
+          "equalities": [],
+          "intervals": []
+        },
+        "sources": {
+          "a": {
+            "equalities": [
+              {
+                "row": [
+                  0,
+                  1
+                ],
+                "value": "1/3"
+              }
+            ],
+            "intervals": []
+          }
+        },
+        "causes": [
+          [
+            "a"
+          ]
+        ],
+        "budget": 1
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "bb56319085f3229e586b872a5f954f6ff197e836cb1ccb71c4f452b3f03482a8",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "set",
+          "branches": [
+            {
+              "dropped": [],
+              "bounds": {
+                "status": "identified",
+                "lo": "1/3",
+                "hi": "1/3",
+                "minimum": {
+                  "status": "optimal",
+                  "digest": "7e88d8bde264a3428c7eac52f02aa6c5012bf107b257b33bf447297f3d560efb",
+                  "primal": [
+                    "2/3",
+                    "1/3"
+                  ],
+                  "dual": [
+                    "1",
+                    "-2"
+                  ],
+                  "value": "1/3"
+                },
+                "maximum": {
+                  "status": "optimal",
+                  "digest": "017c9fca9934e602e2eedf02889fb9f54f1be07a5e3500206ebf74aae9019945",
+                  "primal": [
+                    "2/3",
+                    "1/3"
+                  ],
+                  "dual": [
+                    "-1",
+                    "2"
+                  ],
+                  "value": "-1/3"
+                }
+              }
+            },
+            {
+              "dropped": [
+                "a"
+              ],
+              "bounds": {
+                "status": "interval",
+                "lo": "-1",
+                "hi": "1",
+                "minimum": {
+                  "status": "optimal",
+                  "digest": "e5b3a1e939b520c9f7010344578a99cea3a49fc545f910690f0684b9a4a932f2",
+                  "primal": [
+                    "0",
+                    "1"
+                  ],
+                  "dual": [
+                    "-1"
+                  ],
+                  "value": "-1"
+                },
+                "maximum": {
+                  "status": "optimal",
+                  "digest": "149c4aed6482005cc2938b34030b6adb78932fa5c1755912a9a8453157bf8619",
+                  "primal": [
+                    "1",
+                    "0"
+                  ],
+                  "dual": [
+                    "-1"
+                  ],
+                  "value": "-1"
+                }
+              }
+            }
+          ],
+          "ranges": [
+            [
+              "-1",
+              "1"
+            ]
+          ]
+        },
+        "verified": true,
+        "scope": "certificate"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m10",
+      "operation": "histograms",
+      "problem": {
+        "m": 1,
+        "reports": {
+          "0": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "1": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        "causes": [],
+        "budget": 0
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "ed597e297dd07efd6857a98c76017396bc49d9bfb51ecd21931df87f2e582e92",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "identified",
+          "branches": [
+            {
+              "dropped": [],
+              "bounds": {
+                "status": "identified",
+                "lo": "1",
+                "hi": "1",
+                "minimum": {
+                  "status": "optimal",
+                  "digest": "36e8e4b8aa305f011232df53b2198d7d4328c89edcb2abb3947347ede9201153",
+                  "primal": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "dual": [
+                    "0",
+                    "1",
+                    "0",
+                    "-2",
+                    "0",
+                    "0",
+                    "0",
+                    "-2",
+                    "0",
+                    "0"
+                  ],
+                  "value": "1"
+                },
+                "maximum": {
+                  "status": "optimal",
+                  "digest": "6dd51892e91e3f166e9b89bb27e7ec77604a7f7568997c830a428fdd9bd24afe",
+                  "primal": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "dual": [
+                    "0",
+                    "-1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "value": "-1"
+                }
+              }
+            }
+          ],
+          "ranges": [
+            [
+              "1",
+              "1"
+            ]
+          ]
+        },
+        "verified": true,
+        "scope": "exact compatible target set; does not certify adaptive optimality"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m11",
+      "operation": "contrast",
+      "problem": {
+        "reports": [
+          7,
+          7,
+          -4
+        ],
+        "seed": 1
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "0d03274c3df8d98b52b3186b7b5ba01f839f5a29db10a7605f53870f5e97ccd8",
+      "status": "verified",
+      "result": {
+        "verified": true,
+        "certificate": {
+          "status": "determined",
+          "value": 7,
+          "reports": [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              -4
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "first": [
+            0,
+            2
+          ],
+          "bad": 2,
+          "reads": 6,
+          "forced": false
+        },
+        "scope": "recorded contrast replay, one faulty contrast at most; no online optimality claim"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m12",
+      "operation": "text",
+      "problem": {
+        "text": "Premisa: 7*x ≡ 3*y (mod 49). Conclusión: x ≡ y (mod 7)."
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "a7f891987327327782b7f6b18dd76797129201d923fbe7d1ed90d1387cfd37a1",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "status": "CONTROLLED_SOURCE",
+          "source_hash": "bd7ec76957e5cc8e1d275366bec5f2f2a4108fec4c8482f81035715edfa7ffd9",
+          "ir": {
+            "kind": "C",
+            "premise": [
+              7,
+              -3,
+              0,
+              49
+            ],
+            "claim": [
+              1,
+              -1,
+              0,
+              7
+            ]
+          },
+          "anchors": {
+            "pl": {
+              "text": "7*x ",
+              "span": [
+                9,
+                13
+              ]
+            },
+            "pr": {
+              "text": " 3*y ",
+              "span": [
+                14,
+                19
+              ]
+            },
+            "pm": {
+              "text": "49",
+              "span": [
+                24,
+                26
+              ]
+            },
+            "cl": {
+              "text": "x ",
+              "span": [
+                41,
+                43
+              ]
+            },
+            "cr": {
+              "text": " y ",
+              "span": [
+                44,
+                47
+              ]
+            },
+            "cm": {
+              "text": "7",
+              "span": [
+                52,
+                53
+              ]
+            }
+          },
+          "parser": "compositional",
+          "proposal_disagrees": false,
+          "certificate": {
+            "verdict": "B",
+            "origin": [
+              0,
+              0
+            ],
+            "basis": [
+              [
+                7,
+                0
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "index": 49,
+            "witness": [
+              3,
+              7
+            ]
+          }
+        },
+        "verified": true,
+        "scope": "controlled grammar or explicitly attested premises; not automatic free-text equivalence"
+      }
+    }
+  },
+  {
+    "request": {
+      "module": "m12",
+      "operation": "structured",
+      "problem": {
+        "kind": "T",
+        "p": 23,
+        "n": 529,
+        "order": 1,
+        "scale": 0,
+        "precision": [
+          1561,
+          1562
+        ],
+        "normalization": "theta_pi_n_minus_p_minus_1",
+        "domain": "Zp"
+      }
+    },
+    "record": {
+      "version": "0.2.0",
+      "request_hash": "96153228a5e7353116df7b3bd09a5388f52d2e1340df56e7f77d10350202fff0",
+      "status": "verified",
+      "result": {
+        "certificate": {
+          "verdict": "U",
+          "threshold": 1562,
+          "visible": [
+            false,
+            true
+          ],
+          "collision": [
+            0,
+            1
+          ]
+        },
+        "verified": true,
+        "scope": "formal premises supplied by caller"
+      }
+    }
+  }
+]
