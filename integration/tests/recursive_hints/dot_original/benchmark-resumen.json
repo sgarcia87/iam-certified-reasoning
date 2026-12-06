@@ -1,0 +1,310 @@
+{
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "numpy": "2.3.5",
+  "ground_types": "python",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repetitions": 3,
+  "enumerated_claims": 1200,
+  "dot": {
+    "summary": {
+      "4": {
+        "iam": {
+          "generation_ms": 0.012288,
+          "combined_ms": 0.019569,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.041216,
+          "combined_ms": 0.05032,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.0749655,
+          "combined_ms": 0.083919,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 0.0578555,
+          "combined_ms": 0.068291,
+          "n": 144
+        }
+      },
+      "8": {
+        "iam": {
+          "generation_ms": 0.023119,
+          "combined_ms": 0.036264,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.0681155,
+          "combined_ms": 0.0864425,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.155855,
+          "combined_ms": 0.166891,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 0.1403425,
+          "combined_ms": 0.1682695,
+          "n": 144
+        }
+      },
+      "16": {
+        "iam": {
+          "generation_ms": 0.0863175,
+          "combined_ms": 0.1171335,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.1667265,
+          "combined_ms": 0.2021935,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.523294,
+          "combined_ms": 0.56087,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 0.665634,
+          "combined_ms": 0.710266,
+          "n": 144
+        }
+      },
+      "32": {
+        "iam": {
+          "generation_ms": 0.30787,
+          "combined_ms": 0.3710835,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.3601675,
+          "combined_ms": 0.406296,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 1.811018,
+          "combined_ms": 1.921892,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 3.0348485,
+          "combined_ms": 3.182301,
+          "n": 144
+        }
+      },
+      "64": {
+        "iam": {
+          "generation_ms": 1.6342205,
+          "combined_ms": 1.968235,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 1.075135,
+          "combined_ms": 1.2606735,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 7.024922,
+          "combined_ms": 7.4334345,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 16.575314,
+          "combined_ms": 16.9217655,
+          "n": 144
+        }
+      }
+    }
+  },
+  "fresh": {
+    "summary": {
+      "4": {
+        "iam": {
+          "generation_ms": 0.013395,
+          "combined_ms": 0.0212965,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.0354825,
+          "combined_ms": 0.046003,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.0708145,
+          "combined_ms": 0.0814305,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 0.0571445,
+          "combined_ms": 0.0682655,
+          "n": 144
+        }
+      },
+      "8": {
+        "iam": {
+          "generation_ms": 0.0308955,
+          "combined_ms": 0.0417815,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.076949,
+          "combined_ms": 0.087394,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.2085435,
+          "combined_ms": 0.222094,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 0.201182,
+          "combined_ms": 0.215073,
+          "n": 144
+        }
+      },
+      "16": {
+        "iam": {
+          "generation_ms": 0.1159015,
+          "combined_ms": 0.145125,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.168314,
+          "combined_ms": 0.1958145,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 0.7770735,
+          "combined_ms": 0.809652,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 1.0061975,
+          "combined_ms": 1.036938,
+          "n": 144
+        }
+      },
+      "32": {
+        "iam": {
+          "generation_ms": 0.5793515,
+          "combined_ms": 0.6711175,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 0.448934,
+          "combined_ms": 0.5275395,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 3.14536,
+          "combined_ms": 3.230872,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 6.802783,
+          "combined_ms": 6.8628355,
+          "n": 144
+        }
+      },
+      "64": {
+        "iam": {
+          "generation_ms": 2.21127,
+          "combined_ms": 2.378582,
+          "n": 144
+        },
+        "numpy_exact": {
+          "generation_ms": 1.209779,
+          "combined_ms": 1.426419,
+          "n": 144
+        },
+        "sympy_auto": {
+          "generation_ms": 10.382553,
+          "combined_ms": 10.73559,
+          "n": 144
+        },
+        "sympy_dense": {
+          "generation_ms": 30.1522505,
+          "combined_ms": 30.556408,
+          "n": 144
+        }
+      }
+    }
+  },
+  "batch": {
+    "groups": 36,
+    "claims": 1152,
+    "mutations_rejected": 72,
+    "summary": {
+      "16": {
+        "iam_batch": {
+          "generation_ms": 0.5719505,
+          "combined_ms": 1.191497,
+          "n": 12
+        },
+        "iam_repeat": {
+          "generation_ms": 2.7897,
+          "combined_ms": 3.5501495,
+          "n": 12
+        },
+        "numpy_batch": {
+          "generation_ms": 0.5843545,
+          "combined_ms": 1.1904755,
+          "n": 12
+        },
+        "sympy_batch": {
+          "generation_ms": 1.1974155,
+          "combined_ms": 1.850101,
+          "n": 12
+        }
+      },
+      "32": {
+        "iam_batch": {
+          "generation_ms": 1.9551265,
+          "combined_ms": 4.332478,
+          "n": 12
+        },
+        "iam_repeat": {
+          "generation_ms": 17.466247,
+          "combined_ms": 20.4316375,
+          "n": 12
+        },
+        "numpy_batch": {
+          "generation_ms": 2.127066,
+          "combined_ms": 4.4850435,
+          "n": 12
+        },
+        "sympy_batch": {
+          "generation_ms": 5.474902,
+          "combined_ms": 7.8012775,
+          "n": 12
+        }
+      },
+      "64": {
+        "iam_batch": {
+          "generation_ms": 9.156653,
+          "combined_ms": 16.541966,
+          "n": 12
+        },
+        "iam_repeat": {
+          "generation_ms": 177.3928075,
+          "combined_ms": 186.92138,
+          "n": 12
+        },
+        "numpy_batch": {
+          "generation_ms": 3.8353625,
+          "combined_ms": 10.285818,
+          "n": 12
+        },
+        "sympy_batch": {
+          "generation_ms": 19.96623,
+          "combined_ms": 29.0278415,
+          "n": 12
+        }
+      }
+    }
+  }
+}

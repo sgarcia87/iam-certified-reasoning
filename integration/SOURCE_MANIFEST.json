@@ -138,5 +138,9 @@
   "modules/m01/dot_fault_linear.py": {
     "sha256": "f1763d240bf0447344b70312545f53fb3fea8f0e7d8101689e10dff57b1a9e5f",
     "source": "IA_m_observacion_robusta_un_fallo.zip/robusto.py (also identical in IA_m_fallos_compartidos_por_fuente.zip)"
+  },
+  "modules/m08/recursivo.py": {
+    "sha256": "220190a1fbbbc41be9613c64cdcdcc0c27dffb03db8ebfc295f44d5d7933f999",
+    "source": "IA_m_M8_pistas_recursivas.zip/recursivo.py (verbatim)"
   }
 }

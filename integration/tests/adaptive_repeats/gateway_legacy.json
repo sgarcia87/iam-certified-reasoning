@@ -1,0 +1,24 @@
+{
+  "legacy_examples": [
+    [
+      "m01-scalable-plan.json",
+      "0.2.1"
+    ],
+    [
+      "m01-linear-batch.json",
+      "0.2.2"
+    ],
+    [
+      "m08-next-hints.json",
+      "0.2.2"
+    ],
+    [
+      "m01-robust-plan.json",
+      "0.2.3"
+    ],
+    [
+      "m01-robust-decode.json",
+      "0.2.3"
+    ]
+  ]
+}

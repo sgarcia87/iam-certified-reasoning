@@ -1,0 +1,20 @@
+{
+  "full_reports": 6410,
+  "verified_prefixes": 39026,
+  "mutations": 1568,
+  "worst_costs": {
+    "individual_substitutions:2:2:1": 29,
+    "individual_substitutions:3:2:1": 47,
+    "individual_substitutions:2:2:2": 46,
+    "individual_substitutions:2:3:1": 29,
+    "individual_substitutions:3:3:1": 47,
+    "individual_substitutions:2:5:1": 29,
+    "complete_sources:2:2:1": 29,
+    "complete_sources:3:2:1": 47,
+    "complete_sources:2:2:2": 46,
+    "complete_sources:2:3:1": 29,
+    "complete_sources:3:3:1": 47,
+    "complete_sources:2:5:1": 29
+  },
+  "source_exclusion_runs": 3244
+}

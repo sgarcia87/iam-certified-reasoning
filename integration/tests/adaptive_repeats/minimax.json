@@ -1,0 +1,834 @@
+{
+  "minimax_cases": 60,
+  "minimax_states": 261584,
+  "cases": [
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        3
+      ],
+      "fixed": 3,
+      "adaptive": 3,
+      "states": 3,
+      "full_reports": 2
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        9
+      ],
+      "fixed": 9,
+      "adaptive": 9,
+      "states": 3,
+      "full_reports": 2
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        3
+      ],
+      "fixed": 9,
+      "adaptive": 9,
+      "states": 25,
+      "full_reports": 8
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        9
+      ],
+      "fixed": 27,
+      "adaptive": 27,
+      "states": 25,
+      "full_reports": 8
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        8,
+        8
+      ],
+      "fixed": 16,
+      "adaptive": 16,
+      "states": 9,
+      "full_reports": 4
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        9,
+        9
+      ],
+      "fixed": 18,
+      "adaptive": 18,
+      "states": 9,
+      "full_reports": 4
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        2,
+        3
+      ],
+      "fixed": 15,
+      "adaptive": 12,
+      "states": 581,
+      "full_reports": 28
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        2,
+        2
+      ],
+      "fixed": 12,
+      "adaptive": 10,
+      "states": 581,
+      "full_reports": 28
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 3,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        10,
+        11,
+        1
+      ],
+      "fixed": 22,
+      "adaptive": 22,
+      "states": 27,
+      "full_reports": 8
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 3,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        6,
+        4,
+        11
+      ],
+      "fixed": 21,
+      "adaptive": 21,
+      "states": 27,
+      "full_reports": 8
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 3,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        3,
+        5,
+        5
+      ],
+      "fixed": 39,
+      "adaptive": 29,
+      "states": 11467,
+      "full_reports": 80
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 3,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        3,
+        2,
+        2
+      ],
+      "fixed": 21,
+      "adaptive": 16,
+      "states": 11467,
+      "full_reports": 80
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 4,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        7,
+        11,
+        9,
+        10
+      ],
+      "fixed": 37,
+      "adaptive": 37,
+      "states": 81,
+      "full_reports": 16
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 4,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        11,
+        4,
+        2,
+        9
+      ],
+      "fixed": 26,
+      "adaptive": 26,
+      "states": 81,
+      "full_reports": 16
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        10
+      ],
+      "fixed": 50,
+      "adaptive": 50,
+      "states": 221,
+      "full_reports": 32
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        10
+      ],
+      "fixed": 50,
+      "adaptive": 50,
+      "states": 221,
+      "full_reports": 32
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        2,
+        10
+      ],
+      "fixed": 60,
+      "adaptive": 52,
+      "states": 40265,
+      "full_reports": 224
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        10,
+        5
+      ],
+      "fixed": 75,
+      "adaptive": 55,
+      "states": 40265,
+      "full_reports": 224
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        4
+      ],
+      "fixed": 4,
+      "adaptive": 4,
+      "states": 4,
+      "full_reports": 3
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        2
+      ],
+      "fixed": 2,
+      "adaptive": 2,
+      "states": 4,
+      "full_reports": 3
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        7
+      ],
+      "fixed": 21,
+      "adaptive": 21,
+      "states": 55,
+      "full_reports": 21
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        9
+      ],
+      "fixed": 27,
+      "adaptive": 27,
+      "states": 55,
+      "full_reports": 21
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        1,
+        10
+      ],
+      "fixed": 11,
+      "adaptive": 11,
+      "states": 16,
+      "full_reports": 9
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        11,
+        11
+      ],
+      "fixed": 22,
+      "adaptive": 22,
+      "states": 16,
+      "full_reports": 9
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        7,
+        3
+      ],
+      "fixed": 30,
+      "adaptive": 24,
+      "states": 2059,
+      "full_reports": 117
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 2,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        3,
+        5
+      ],
+      "fixed": 24,
+      "adaptive": 19,
+      "states": 2059,
+      "full_reports": 117
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 2,
+      "costs": [
+        8
+      ],
+      "fixed": 40,
+      "adaptive": 40,
+      "states": 826,
+      "full_reports": 153
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 3,
+      "e": 2,
+      "costs": [
+        7
+      ],
+      "fixed": 35,
+      "adaptive": 35,
+      "states": 826,
+      "full_reports": 153
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 3,
+      "costs": [
+        8
+      ],
+      "fixed": 56,
+      "adaptive": 56,
+      "states": 1989,
+      "full_reports": 128
+    },
+    {
+      "model": "individual_substitutions",
+      "k": 1,
+      "p": 2,
+      "e": 3,
+      "costs": [
+        2
+      ],
+      "fixed": 14,
+      "adaptive": 14,
+      "states": 1989,
+      "full_reports": 128
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        11
+      ],
+      "fixed": 11,
+      "adaptive": 11,
+      "states": 3,
+      "full_reports": 2
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        3
+      ],
+      "fixed": 3,
+      "adaptive": 3,
+      "states": 3,
+      "full_reports": 2
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        3
+      ],
+      "fixed": 9,
+      "adaptive": 9,
+      "states": 25,
+      "full_reports": 8
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        8
+      ],
+      "fixed": 24,
+      "adaptive": 24,
+      "states": 25,
+      "full_reports": 8
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        5,
+        8
+      ],
+      "fixed": 13,
+      "adaptive": 13,
+      "states": 9,
+      "full_reports": 4
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        9,
+        1
+      ],
+      "fixed": 10,
+      "adaptive": 10,
+      "states": 9,
+      "full_reports": 4
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        1,
+        1
+      ],
+      "fixed": 6,
+      "adaptive": 5,
+      "states": 665,
+      "full_reports": 40
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        5,
+        9
+      ],
+      "fixed": 42,
+      "adaptive": 33,
+      "states": 665,
+      "full_reports": 40
+    },
+    {
+      "model": "complete_sources",
+      "k": 3,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        2,
+        4,
+        4
+      ],
+      "fixed": 10,
+      "adaptive": 10,
+      "states": 27,
+      "full_reports": 8
+    },
+    {
+      "model": "complete_sources",
+      "k": 3,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        2,
+        6,
+        2
+      ],
+      "fixed": 10,
+      "adaptive": 10,
+      "states": 27,
+      "full_reports": 8
+    },
+    {
+      "model": "complete_sources",
+      "k": 3,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        2,
+        7,
+        7
+      ],
+      "fixed": 48,
+      "adaptive": 37,
+      "states": 16243,
+      "full_reports": 176
+    },
+    {
+      "model": "complete_sources",
+      "k": 3,
+      "p": 2,
+      "e": 1,
+      "costs": [
+        2,
+        2,
+        2
+      ],
+      "fixed": 18,
+      "adaptive": 14,
+      "states": 16243,
+      "full_reports": 176
+    },
+    {
+      "model": "complete_sources",
+      "k": 4,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        4,
+        4,
+        10,
+        5
+      ],
+      "fixed": 23,
+      "adaptive": 23,
+      "states": 81,
+      "full_reports": 16
+    },
+    {
+      "model": "complete_sources",
+      "k": 4,
+      "p": 2,
+      "e": 0,
+      "costs": [
+        9,
+        4,
+        1,
+        1
+      ],
+      "fixed": 15,
+      "adaptive": 15,
+      "states": 81,
+      "full_reports": 16
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        8
+      ],
+      "fixed": 40,
+      "adaptive": 40,
+      "states": 221,
+      "full_reports": 32
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        6
+      ],
+      "fixed": 30,
+      "adaptive": 30,
+      "states": 221,
+      "full_reports": 32
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        2,
+        2
+      ],
+      "fixed": 20,
+      "adaptive": 16,
+      "states": 50185,
+      "full_reports": 424
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 2,
+      "e": 2,
+      "costs": [
+        7,
+        1
+      ],
+      "fixed": 40,
+      "adaptive": 36,
+      "states": 50185,
+      "full_reports": 424
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        6
+      ],
+      "fixed": 6,
+      "adaptive": 6,
+      "states": 4,
+      "full_reports": 3
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        4
+      ],
+      "fixed": 4,
+      "adaptive": 4,
+      "states": 4,
+      "full_reports": 3
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        8
+      ],
+      "fixed": 24,
+      "adaptive": 24,
+      "states": 55,
+      "full_reports": 21
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        6
+      ],
+      "fixed": 18,
+      "adaptive": 18,
+      "states": 55,
+      "full_reports": 21
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        4,
+        4
+      ],
+      "fixed": 8,
+      "adaptive": 8,
+      "states": 16,
+      "full_reports": 9
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 3,
+      "e": 0,
+      "costs": [
+        6,
+        4
+      ],
+      "fixed": 10,
+      "adaptive": 10,
+      "states": 16,
+      "full_reports": 9
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        10,
+        4
+      ],
+      "fixed": 42,
+      "adaptive": 34,
+      "states": 2815,
+      "full_reports": 225
+    },
+    {
+      "model": "complete_sources",
+      "k": 2,
+      "p": 3,
+      "e": 1,
+      "costs": [
+        4,
+        9
+      ],
+      "fixed": 39,
+      "adaptive": 31,
+      "states": 2815,
+      "full_reports": 225
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 2,
+      "costs": [
+        3
+      ],
+      "fixed": 15,
+      "adaptive": 15,
+      "states": 826,
+      "full_reports": 153
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 3,
+      "e": 2,
+      "costs": [
+        7
+      ],
+      "fixed": 35,
+      "adaptive": 35,
+      "states": 826,
+      "full_reports": 153
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 3,
+      "costs": [
+        11
+      ],
+      "fixed": 77,
+      "adaptive": 77,
+      "states": 1989,
+      "full_reports": 128
+    },
+    {
+      "model": "complete_sources",
+      "k": 1,
+      "p": 2,
+      "e": 3,
+      "costs": [
+        1
+      ],
+      "fixed": 7,
+      "adaptive": 7,
+      "states": 1989,
+      "full_reports": 128
+    }
+  ]
+}

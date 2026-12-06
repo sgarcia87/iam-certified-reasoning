@@ -1,0 +1,7 @@
+{
+  "frozen_offline_proofs": 2,
+  "invalid_inputs_or_certificates_rejected": 6,
+  "missing_children_abstains": true,
+  "skipping_prime_abstains": true,
+  "composite_control": true
+}

@@ -1,0 +1,583 @@
+{
+  "independent_minimax": 50,
+  "memoized_states": 204058,
+  "mod19": {
+    "costs": [
+      5,
+      2
+    ],
+    "fixed": 21,
+    "adaptive": 17,
+    "transcripts": 26353,
+    "reversed_cost_order": 19,
+    "reversed_transcripts": 26353
+  },
+  "cases": [
+    {
+      "costs": [
+        4
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 4,
+      "fixed": 4,
+      "states": 2
+    },
+    {
+      "costs": [
+        4
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 4,
+      "fixed": 4,
+      "states": 2
+    },
+    {
+      "costs": [
+        9
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 27,
+      "fixed": 27,
+      "states": 5
+    },
+    {
+      "costs": [
+        2
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 6,
+      "fixed": 6,
+      "states": 5
+    },
+    {
+      "costs": [
+        11
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 55,
+      "fixed": 55,
+      "states": 9
+    },
+    {
+      "costs": [
+        4
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 20,
+      "fixed": 20,
+      "states": 9
+    },
+    {
+      "costs": [
+        1
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 7,
+      "fixed": 7,
+      "states": 14
+    },
+    {
+      "costs": [
+        10
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 70,
+      "fixed": 70,
+      "states": 14
+    },
+    {
+      "costs": [
+        11,
+        2
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 13,
+      "fixed": 13,
+      "states": 4
+    },
+    {
+      "costs": [
+        3,
+        4
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 7,
+      "fixed": 7,
+      "states": 4
+    },
+    {
+      "costs": [
+        4,
+        6
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 24,
+      "fixed": 30,
+      "states": 34
+    },
+    {
+      "costs": [
+        11,
+        11
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 55,
+      "fixed": 66,
+      "states": 34
+    },
+    {
+      "costs": [
+        10,
+        6
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 60,
+      "fixed": 80,
+      "states": 120
+    },
+    {
+      "costs": [
+        10,
+        8
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 70,
+      "fixed": 90,
+      "states": 120
+    },
+    {
+      "costs": [
+        6,
+        9
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 78,
+      "fixed": 105,
+      "states": 301
+    },
+    {
+      "costs": [
+        11,
+        4
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 81,
+      "fixed": 105,
+      "states": 301
+    },
+    {
+      "costs": [
+        3,
+        5,
+        7
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 15,
+      "fixed": 15,
+      "states": 8
+    },
+    {
+      "costs": [
+        5,
+        5,
+        8
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 18,
+      "fixed": 18,
+      "states": 8
+    },
+    {
+      "costs": [
+        8,
+        6,
+        2
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 36,
+      "fixed": 48,
+      "states": 198
+    },
+    {
+      "costs": [
+        9,
+        4,
+        2
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 33,
+      "fixed": 45,
+      "states": 198
+    },
+    {
+      "costs": [
+        2,
+        6,
+        8
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 56,
+      "fixed": 80,
+      "states": 1304
+    },
+    {
+      "costs": [
+        5,
+        11,
+        7
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 79,
+      "fixed": 115,
+      "states": 1304
+    },
+    {
+      "costs": [
+        11,
+        2,
+        3
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 82,
+      "fixed": 112,
+      "states": 5131
+    },
+    {
+      "costs": [
+        6,
+        7,
+        4
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 80,
+      "fixed": 119,
+      "states": 5131
+    },
+    {
+      "costs": [
+        2,
+        1,
+        11,
+        3
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 17,
+      "fixed": 17,
+      "states": 16
+    },
+    {
+      "costs": [
+        3,
+        11,
+        2,
+        6
+      ],
+      "alphabet": 2,
+      "errors": 0,
+      "optimum": 22,
+      "fixed": 22,
+      "states": 16
+    },
+    {
+      "costs": [
+        8,
+        3,
+        9,
+        4
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 51,
+      "fixed": 72,
+      "states": 1097
+    },
+    {
+      "costs": [
+        8,
+        3,
+        3,
+        2
+      ],
+      "alphabet": 2,
+      "errors": 1,
+      "optimum": 34,
+      "fixed": 48,
+      "states": 1097
+    },
+    {
+      "costs": [
+        3,
+        8,
+        1,
+        4
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 52,
+      "fixed": 80,
+      "states": 12980
+    },
+    {
+      "costs": [
+        9,
+        11,
+        3,
+        11
+      ],
+      "alphabet": 2,
+      "errors": 2,
+      "optimum": 114,
+      "fixed": 170,
+      "states": 12980
+    },
+    {
+      "costs": [
+        4,
+        7,
+        9,
+        1
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 93,
+      "fixed": 147,
+      "states": 78374
+    },
+    {
+      "costs": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "alphabet": 2,
+      "errors": 3,
+      "optimum": 43,
+      "fixed": 70,
+      "states": 78374
+    },
+    {
+      "costs": [
+        9
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 9,
+      "fixed": 9,
+      "states": 2
+    },
+    {
+      "costs": [
+        1
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 1,
+      "fixed": 1,
+      "states": 2
+    },
+    {
+      "costs": [
+        7
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 21,
+      "fixed": 21,
+      "states": 6
+    },
+    {
+      "costs": [
+        7
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 21,
+      "fixed": 21,
+      "states": 6
+    },
+    {
+      "costs": [
+        5
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 25,
+      "fixed": 25,
+      "states": 12
+    },
+    {
+      "costs": [
+        11
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 55,
+      "fixed": 55,
+      "states": 12
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 4,
+      "fixed": 4,
+      "states": 4
+    },
+    {
+      "costs": [
+        1,
+        4
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 5,
+      "fixed": 5,
+      "states": 4
+    },
+    {
+      "costs": [
+        4,
+        4
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 20,
+      "fixed": 24,
+      "states": 42
+    },
+    {
+      "costs": [
+        1,
+        5
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 16,
+      "fixed": 18,
+      "states": 42
+    },
+    {
+      "costs": [
+        2,
+        4
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 22,
+      "fixed": 30,
+      "states": 172
+    },
+    {
+      "costs": [
+        7,
+        8
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 59,
+      "fixed": 75,
+      "states": 172
+    },
+    {
+      "costs": [
+        8,
+        6,
+        11
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 25,
+      "fixed": 25,
+      "states": 8
+    },
+    {
+      "costs": [
+        10,
+        7,
+        1
+      ],
+      "alphabet": 3,
+      "errors": 0,
+      "optimum": 18,
+      "fixed": 18,
+      "states": 8
+    },
+    {
+      "costs": [
+        3,
+        3,
+        8
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 31,
+      "fixed": 42,
+      "states": 246
+    },
+    {
+      "costs": [
+        4,
+        2,
+        2
+      ],
+      "alphabet": 3,
+      "errors": 1,
+      "optimum": 18,
+      "fixed": 24,
+      "states": 246
+    },
+    {
+      "costs": [
+        2,
+        3,
+        6
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 37,
+      "fixed": 55,
+      "states": 1940
+    },
+    {
+      "costs": [
+        2,
+        8,
+        2
+      ],
+      "alphabet": 3,
+      "errors": 2,
+      "optimum": 44,
+      "fixed": 60,
+      "states": 1940
+    }
+  ]
+}

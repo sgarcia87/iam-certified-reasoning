@@ -1,0 +1,6 @@
+{
+  "affine_cases": 300,
+  "affine_mutations": 1500,
+  "invalid_scope_rejected": 5,
+  "incompatible_control": true
+}

@@ -14,6 +14,9 @@ def work(module,op,p,cert=None,checking=False):
     def result(c,ok,scope='certificate'):
         return {'certificate':c,'verified':bool(ok),'scope':scope}
     if module=='m01':
+        if op=='adaptive_repeats':
+            import adaptive_repeats as a
+            C=propose(lambda:a.plan(p));return result(C,a.verify(p,C),'optimal initial worst-case cost for independent affine coordinates with individual substitutions or a complete replica-source grid; prefix replay of the stated policy')
         if op in ('robust_plan','robust_decode'):
             import robust_observation as r
             if op=='robust_plan':
@@ -85,6 +88,9 @@ def work(module,op,p,cert=None,checking=False):
             C=propose(form);return result(C,C=={'equal':direct(a)==direct(b),'profiles':jsonable([direct(a),direct(b)])},'cyclic mod-3 profile up to global reversal of register sign')
     elif module=='m08':
         import prime_verify as v
+        if op in ('prime_with_recursive_hints','next_with_recursive_hints'):
+            import recursive_hints as a
+            nxt=op=='next_with_recursive_hints';C=propose(lambda:a.solve(p,nxt));return result(C,a.verify(p,C,nxt),'untrusted recursive factor proposals; unchanged exact Pocklington/compositeness verifier and complete interval witnesses')
         if op in ('prime_with_hints','next_with_hints'):
             import candidate_proofs as a
             if op=='prime_with_hints':C=propose(lambda:a.prime_candidate(p));ok=a.verify_prime_candidate(p,C)

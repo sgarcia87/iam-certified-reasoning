@@ -1,6 +1,6 @@
 # IAM certified reasoning
 
-**Integration v0.2.3 — 6 December 2026**
+**Integration v0.2.4 — 6 December 2026**
 
 The principal capabilities of M1–M12 now share a single structured request, certificate and verification interface. See [the executable integration](integration/README.md) for installation, operations, examples and scope. The original source components are isolated to avoid conflicting imports; independently verified records remain conditional on their mathematical premises. This is not a general language-understanding or production reasoning system.
 
@@ -52,6 +52,23 @@ python tests/robust_observation/test_gateway.py frozen
 python tests/robust_observation/test_gateway.py legacy
 python iam.py examples/m01-robust-plan.json
 python iam.py examples/m01-robust-decode.json
+```
+
+## Optimal adaptive replica costs and recursive prime hints (v0.2.4)
+
+[Adaptive theorem, certificates and tests](integration/tests/adaptive_repeats/README.md): Dot's exact weighted-coordinate optimum extends to a complete grid of replica sources with at most t wholly faulty sources. The new `adaptive_repeats` operation verifies affine coordinate freedom and the target relation, returns the exact initial worst-case costs and checks policy-consistent reports. 60 independent finite minimax comparisons, 6,410 admissible complete reports, 39,026 prefixes, 300 transformed affine problems and 3,068 rejected mutations passed. This closed form is not an optimum for arbitrary mixed or incomplete catalogues, overlapping common causes, or continuous noise.
+
+[Recursive factor proposals](integration/tests/recursive_hints/README.md): `prime_with_recursive_hints` and `next_with_recursive_hints` accept descendant factor tables. With complete hints they need no SymPy import. The existing prime verifier is unchanged. All 24 directed regressions certify both the prime and the next-prime interval offline; top-only proposals abstained in all 24. This does not resolve the 31 historical larger-prime abstentions. Dot's supplied real-SymPy timing rerun and Claude's prior independent audit are distinguished from this release's tests. Four new gateway cases, 16 rejected altered records, 19 frozen old records and five earlier-version compatibility cases pass.
+
+```sh
+cd integration
+python tests/adaptive_repeats/test_adaptive.py minimax
+python tests/adaptive_repeats/test_adaptive.py replay
+python tests/adaptive_repeats/test_adaptive.py affine
+python tests/recursive_hints/verify_bank_offline.py
+python tests/adaptive_repeats/test_gateway.py new
+python iam.py examples/m01-adaptive-repeats.json
+python iam.py examples/m08-next-recursive-hints.json
 ```
 
 Research hub: [IA_m](https://github.com/sgarcia87/IA_m).

@@ -1,0 +1,46 @@
+m01 linear
+m01 lift
+m02 hasse
+m02 congruence
+m03 lift
+m04 plan
+m05 plan
+m06 plan
+m07 plan
+m07 homometry
+m08 prime
+m08 next
+m09 bounds
+m09 plan
+m09 faults
+m10 histograms
+m11 contrast
+m12 text
+m12 structured
+cross 0
+cross 1
+cross 2
+cross 3
+cross 4
+cross 5
+cross 6
+cross 7
+{
+  "modules": 12,
+  "verified_examples": 19,
+  "record_mutations_rejected": 38,
+  "cross_engine_tables": 8,
+  "cross_engine_decisions": 32,
+  "M9_M10_equal_certificates": 1,
+  "unknown_text_abstains": true,
+  "cross_optima": [
+    null,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    null
+  ]
+}

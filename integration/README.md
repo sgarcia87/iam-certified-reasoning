@@ -1,4 +1,4 @@
-# IAM certified reasoning — integration v0.2.3
+# IAM certified reasoning — integration v0.2.4
 
 Working integration of the principal capabilities of M1–M12. Research direction: Sergi Garcia Mecinas; AI-assisted implementation and checks. The original source files are preserved as isolated backends and identified in SOURCE_MANIFEST.json. The extracted M12 role grammar omits model/network code. The new gateway, workers and integration tests use structured JSON; no arbitrary import or user code execution is exposed. This is a research CLI, not a network service or a secure sandbox for hostile inputs.
 
@@ -19,14 +19,14 @@ Run with assertions enabled; the gateway invokes Python workers with -I, and use
 
 | Backend | Operations | What is checked |
 |---|---|---|
-| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch, robust_plan, robust_decode | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations; fixed plans and report decoding under explicit failure masks |
+| M1 | linear, lift, reflection, scalable_plan, observe_exact, linear_batch, robust_plan, robust_decode, adaptive_repeats | modular identities and witnesses; exact affine planning with optimality or bounds; append exact observations; fixed plans and report decoding under explicit failure masks; optimal repeated-coordinate policy under either declared model |
 | M2 | hasse, congruence | exact candidate monomials, Hasse observation kernel, minimum in specified repair catalogue |
 | M3 | lift | unit equations modulo prime powers and solution/incompatibility witnesses |
 | M4 | plan | exact finite cost-sensitive Bellman certificate |
 | M5 | plan | finite robust minimax under specified faulty sources/transient errors |
 | M6 | plan | explicit report enumeration, uncertain fault topologies; worst/full/partial modes |
 | M7 | plan, homometry | tree/collision and cyclic mod-3 profile; independent optimality only for small tables |
-| M8 | prime, next, prime_with_hints, next_with_hints | Pocklington/MR compositeness and complete preceding interval witnesses; no new primality algorithm |
+| M8 | prime, next, prime_with_hints, next_with_hints, prime_with_recursive_hints, next_with_recursive_hints | Pocklington/MR compositeness and complete preceding interval witnesses; no new primality algorithm |
 | M9 | bounds, faults, plan | exact rational certificates for moment polytopes, unions and extra scalar measurements |
 | M10 | histograms | complete compatible target set for the stated signed histogram model and global endpoint witnesses |
 | M11 | contrast | replay of the three-contrast learner with verified prior decisions; at most one faulty contrast, not arbitrary shared sensor faults |
@@ -69,7 +69,25 @@ The scalable observation operations were introduced in version 0.2.1; frozen 0.2
     python iam.py examples/m01-robust-plan.json
     python iam.py examples/m01-robust-decode.json
 
-Records from 0.2.0–0.2.2 remain accepted for operations that existed in those versions; new operations require version 0.2.3. See the separate test summaries and source manifests. The gateway batch was split after the execution environment timed out, not counted as a single successful uninterrupted replay.
+Records from 0.2.0–0.2.2 remain accepted for operations that existed in those versions; robust_plan and robust_decode require version 0.2.3 or later. See the separate test summaries and source manifests. The gateway batch was split after the execution environment timed out, not counted as a single successful uninterrupted replay.
+
+## v0.2.4: optimal adaptive replica costs and recursive prime hints
+
+[Adaptive observation theorem and tests](tests/adaptive_repeats/README.md): the exact initial worst-case weighted cost formula for independent coordinates extends to a complete grid of replica sources, with a bound on the number of entirely faulty sources. Excluding a source is justified only after a disagreement with a certified coordinate. `adaptive_repeats` checks affine coordinate freedom and the target relation; it then returns the optimal initial fixed/adaptive costs and verifies an on-policy history. New controls: 60 explicit minimax comparisons, 6,410 complete reports, 39,026 prefixes, 300 transformed affine problems and 3,068 rejected invalid mutations. This special closed form does not cover incomplete or arbitrary mixed catalogues, continuous noise or overlapping common causes.
+
+[Recursive factor proposals](tests/recursive_hints/README.md): M8 accepts descendant hints and optionally uses SymPy for missing nodes; the existing verifier is unchanged. All 24 directed chains and corresponding next primes are verified offline, and the previous top-only generator abstains in all 24. This does not resolve the 31 historical abstentions. Dot's real-SymPy timing rerun and Claude's prior independent audit are distinguished from the new computations.
+
+    python tests/adaptive_repeats/test_adaptive.py minimax
+    python tests/adaptive_repeats/test_adaptive.py replay
+    python tests/adaptive_repeats/test_adaptive.py affine
+    python tests/recursive_hints/verify_bank_offline.py
+    python tests/recursive_hints/test_recursive.py negative
+    python tests/adaptive_repeats/test_gateway.py new
+    python tests/adaptive_repeats/test_gateway.py frozen 0 10
+    python tests/adaptive_repeats/test_gateway.py frozen 10 19
+    python tests/adaptive_repeats/test_gateway.py legacy
+
+The four new gateway cases and 16 altered records pass their expected checks, as do the 19 frozen old records and five representative earlier-version examples. Operations introduced here require record version 0.2.4 or later. These tests are separate from a complete replay of every earlier suite.
 
 ## Provenance and rights
 

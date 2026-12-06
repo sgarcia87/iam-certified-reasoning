@@ -1,0 +1,7 @@
+{
+  "chains": 24,
+  "prime_offline": 24,
+  "next_prime_offline": 24,
+  "independent_reference_checks": 48,
+  "frozen_hashes_equal": true
+}
