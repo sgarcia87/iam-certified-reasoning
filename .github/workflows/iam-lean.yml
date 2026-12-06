@@ -1,0 +1,31 @@
+name: IAM Lean formal core
+on:
+  push:
+    branches: [research/lean-observability]
+    paths: ['formal/lean/**', '.github/workflows/iam-lean.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl --fail --location --retry 2 -o "$RUNNER_TEMP/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          "$RUNNER_TEMP/lean/bin/lean" --version
+      - name: Check proofs and axiom dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/lean/bin/lean" formal/lean/FormalCore.lean 2>&1 | tee "$RUNNER_TEMP/lean-check.log"
+          if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/lean-check.log"; then exit 1; fi
+          sha256sum formal/lean/FormalCore.lean
