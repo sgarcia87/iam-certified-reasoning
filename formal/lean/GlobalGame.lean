@@ -116,7 +116,7 @@ theorem terminal_pad (s : Q → F) (allowed : Finset Q → Prop) (k : Nat) :
     enough unused capacity to pad the strategy with further readings. -/
 theorem wins_iff_exact (s : Q → F) (allowed : Finset Q → Prop) (k : Nat) :
     ∀ (I : Finset Q) (y : Q → F), I.card+k ≤ Fintype.card Q →
-      IAMFormal.Wins (readingGame s allowed) k (I,y) ↔ Exact s allowed k I y := by
+      (IAMFormal.Wins (readingGame s allowed) k (I,y) ↔ Exact s allowed k I y) := by
   induction k with
   | zero => intro I y _; rfl
   | succ k ih =>
