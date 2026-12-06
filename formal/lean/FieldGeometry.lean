@@ -139,10 +139,10 @@ def Collision (s : Q → F) (allowed : Finset Q → Prop) (J : Finset Q) (y : Q 
     allowed E ∧ allowed C ∧ x.2 ≠ z.2 ∧ Matches s J E x y ∧ Matches s J C z y
 
 def Template (s : Q → F) (allowed : Finset Q → Prop) (J : Finset Q) (y : Q → F) : Prop :=
-  ∃ (g : Q) (E C : Finset Q) (x : F × F) (λ' : F),
-    λ' ≠ 0 ∧ allowed E ∧ allowed C ∧ J = insert g (E ∪ C) ∧ g ∉ E ∪ C ∧
+  ∃ (g : Q) (E C : Finset Q) (x : F × F) (k : F),
+    k ≠ 0 ∧ allowed E ∧ allowed C ∧ J = insert g (E ∪ C) ∧ g ∉ E ∪ C ∧
     E.card = 2 ∧ C.card = 2 ∧ Disjoint E C ∧
-    ∀ i ∈ J, y i = line (s i) x + λ' * unitReport s g E i
+    ∀ i ∈ J, y i = line (s i) x + k * unitReport s g E i
 
 /-- Exact, universal collision characterization used to generate the finite
     projective catalogue: every collision is a translation and nonzero scale
@@ -210,7 +210,7 @@ theorem four_restriction_not_line (s : Q → F) (hs : Function.Injective s)
       have hm := Finset.mem_sdiff.mp hi
       exact Finset.mem_filter.mpr ⟨hm.1, (hv i (hI hm.1) hm.2).symm.trans (hw i hm.1)⟩
     have h3 := Finset.card_le_card h2
-    have h5 := Finset.card_le_card_sdiff_add_card I B
+    have h5 : I.card ≤ (I \ B).card + B.card := Finset.card_le_card_sdiff_add_card
     omega
   exact hne ((helper x E hE hx).trans (helper z C hC hz).symm)
 
