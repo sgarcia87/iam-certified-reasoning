@@ -1,0 +1,33 @@
+name: RC3 retrieve pinned observability proof sources
+on:
+  push:
+    branches: [research/rc3-runtime-check]
+    paths: ['.github/workflows/rc3-observability-sources.yml']
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 107757afef7f51e2b1e03cee29f39bb1d07cf027
+          persist-credentials: false
+      - name: Verify the exact previously checked sources
+        run: |
+          set -euo pipefail
+          cd formal/lean
+          sha256sum -c - <<'SUM'
+          e288031e3ec0510a449b561fa00a7b075d156c0caf34b51465fe711f9cfc44dc  FormalCore.lean
+          154ca4da06517044be7306607b21762931fe3bf603ca6eb487435ecabef1810a  FieldGeometry.lean
+          4b6626ae0d9a6542a5d13ba219ea34ccfca1becf17ce6d0152cc7ed5d06b71e0  ResidualGeometry.lean
+          1bc1bc7adc474a703ef06b943231cb6dff6954b7ce49740ebb6ec374df9a7194  GlobalGame.lean
+          256f9fcd2409c32dcd7c5276edee35ad1e4b2a12fa950d81af0db40e249d361e  ProjectiveCriterion.lean
+          53d473854397acb8628e602656914e74a2c2e47980f0d8d283a5a46f3ff79d4c  Minimum.lean
+          SUM
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-observability-lean-sources
+          path: formal/lean/*.lean
+          retention-days: 7
