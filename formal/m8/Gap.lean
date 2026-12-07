@@ -1,7 +1,8 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.NormNum
 
 /-! M8 soundness: typed modular arithmetic, composite witnesses, and
     complete next-prime intervals. The JSON parser and Python program
