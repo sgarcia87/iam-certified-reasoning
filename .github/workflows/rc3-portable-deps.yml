@@ -1,0 +1,65 @@
+name: RC3 portable public dependencies
+on:
+  push:
+    branches: [research/rc3-runtime-check]
+    paths: ['.github/workflows/rc3-portable-deps.yml']
+permissions:
+  contents: read
+jobs:
+  public-deps:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Fetch pinned public dependencies only
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p lean public-runtime
+          curl --fail --location --retry 2 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd -xf lean.tar.zst -C lean --strip-components=1
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          lean --version
+          git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git mathlib
+          cd mathlib
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get Mathlib/Algebra/Field/ZMod.lean Mathlib/FieldTheory/Finite/Basic.lean Mathlib/Data/Nat/Prime/Basic.lean Mathlib/Data/Nat/Factorization/Basic.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/NormNum.lean Mathlib/Tactic/Linarith.lean Mathlib/AlgebraicGeometry/EllipticCurve/Group.lean Mathlib/Data/Fintype/Option.lean
+          cd "$RUNNER_TEMP"
+          find lean mathlib/.lake -type f \( -name '*.a' -o -name '*.ilean' -o -name '*.c.o' -o -name '*.c.o.export' \) -delete
+          tar -I 'zstd -3 -T0' -cf public-runtime/lean.tar.zst lean
+          tar -I 'zstd -3 -T0' -cf public-runtime/mathlib.tar.zst mathlib
+          cd public-runtime
+          sha256sum *.tar.zst > SHA256SUMS
+          du -h *
+      - name: Publish Lean toolchain dependency
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-dep-lean
+          path: ${{ runner.temp }}/public-runtime/lean.tar.zst
+          retention-days: 1
+          compression-level: 0
+      - name: Publish Mathlib dependency
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-dep-mathlib
+          path: ${{ runner.temp }}/public-runtime/mathlib.tar.zst
+          retention-days: 1
+          compression-level: 0
+      - name: Publish checksums
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-dep-sha
+          path: ${{ runner.temp }}/public-runtime/SHA256SUMS
+          retention-days: 1
+      - name: Retrieve public PARI packages
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pari-debs"
+          cd "$RUNNER_TEMP/pari-debs"
+          apt-get download pari-gp libpari-gmp-tls8 || apt-get download pari-gp
+          sha256sum *.deb
+      - name: Publish PARI packages
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-dep-pari
+          path: ${{ runner.temp }}/pari-debs/*.deb
+          retention-days: 1
