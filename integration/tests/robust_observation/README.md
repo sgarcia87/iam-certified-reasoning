@@ -1,6 +1,6 @@
 # Source-aware robust observation — v0.2.3
 
-Research direction: Sergi Garcia Mecinas. Original finite-field prototypes by Dot; integration, cut/exclusion proof, new finite-state controls and audit follow-up by ChatGPT. This is a fixed-plan model with discrete adversarial substitutions, not a general noisy-signal solver.
+Research direction: Sergi Garcia Mecinas. Original finite-field prototypes developed with AI assistance; integration, cut/exclusion proof, new finite-state controls and audit follow-up by ChatGPT. This is a fixed-plan model with discrete adversarial substitutions, not a general noisy-signal solver.
 
 ## Mathematical problem
 
@@ -38,4 +38,4 @@ The synthetic local F_19 model has target v and readings 10u-v, -u, u+v, u+2v, u
 
 The older Claude audit of v0.2.1 reported 858/881 rejected numerical mutations; a raw rejection rate is not a soundness metric because certificates need not be unique. `claude_survivors.json` is the exact list of 23 accepted modifications extracted from its reproduction log (source hash recorded). `audit_survivors.py` individually rechecks those modifications: four identical field elements modulo p, two alternate Hasse repairs, one alternate decision tree, six valid arithmetic witnesses, eight valid rational duals, one alternate lattice basis and one unbound diagnostic count (`calls`). No mathematically invalid witness in this list was found. The diagnostic count is not authenticated or a mathematical proof. This does not validate all possible mutations or the security of the gateway. Claude did not independently reproduce SymPy timings or the full large-prime and M4–M12 derivations. The supplied audit is preserved privately; this follow-up includes the exact mutation list and independent small-case checks, not a claim of external human review.
 
-Original files under `original/` are byte-identical to Dot's supplied ZIPs, including its limitations. The new core retains its finite-field solver as `modules/m01/dot_fault_linear.py`. No new general software license or claim of algorithmic priority. Prior version scopes and rights remain unchanged. Continuous noise, unknown fault topology, scalable worst-case adaptive plans, and general-purpose inference remain outside this extension.
+Original files under `original/` are byte-identical to the original ZIPs, including its limitations. The new core retains its finite-field solver as `modules/m01/dot_fault_linear.py`. No new general software license or claim of algorithmic priority. Prior version scopes and rights remain unchanged. Continuous noise, unknown fault topology, scalable worst-case adaptive plans, and general-purpose inference remain outside this extension.

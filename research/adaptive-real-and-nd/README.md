@@ -1,6 +1,6 @@
 # Adaptive observation with bounded real noise and dimension d
 
-Research direction: Sergi Garcia Mecinas. 6 December 2026. ChatGPT follow-up to Dot's discrete reassignment and continuous noise notes and the earlier projective criterion. Research branch, not an integration release. No real sensor data, human peer review or priority claim.
+Research direction: Sergi Garcia Mecinas. 6 December 2026. AI-assisted follow-up to the original discrete reassignment and continuous noise notes and the earlier projective criterion. Research branch, not an integration release. No real sensor data, human peer review or priority claim.
 
 ## 1. Six real probes
 
@@ -12,7 +12,7 @@ For any fixed subset S of arbitrary linear probes in dimension d, target row ell
                               sum_{i in H} e_i |lambda_i|,
     H = S minus (F1 union F2).
 
-The inner optimum is infinity when the row representation is absent. Two worlds can share a report iff their differences obey the overlapping healthy bands |a_i delta|<=2e_i for i in H. The formula is LP duality applied to the half-diameter, not a novelty claim for convex duality. In the slope model the six-row radius tau is max of (e_i+e_j)/|s_i-s_j| over the three source pairs; five fixed queries have unbounded error. Four adaptive queries have unbounded error by the noncollinear first-three-report adversary in Dot's note (scale the nonzero third reply, complete a secant so two different slopes explain each possible four-row prefix). Both supplied Dot manifests and JS replays passed byte for byte.
+The inner optimum is infinity when the row representation is absent. Two worlds can share a report iff their differences obey the overlapping healthy bands |a_i delta|<=2e_i for i in H. The formula is LP duality applied to the half-diameter, not a novelty claim for convex duality. In the slope model the six-row radius tau is max of (e_i+e_j)/|s_i-s_j| over the three source pairs; five fixed queries have unbounded error. Four adaptive queries have unbounded error by the noncollinear first-three-report adversary in the earlier note (scale the nonzero third reply, complete a secant so two different slopes explain each possible four-row prefix). Both supplied original manifests and JS replays passed byte for byte.
 
 ### Exact five-query decision
 
@@ -22,7 +22,7 @@ Translate the first two reports to zero by subtracting an affine state. For a tr
 
 Keep r symbolic in this exact rational Fourier-Motzkin elimination to obtain the minimum radius. The losing set is downward closed for r>=tau. Its finite supremum cannot itself be losing, because a finite adversarial tree with strictly larger gaps has a positive minimum margin. No real report discretization. The same semilinear recursion (project two-world collisions at the leaves, intersect projected losing sets over query choices) establishes decidability for general finite linear catalogues and fault families, not a demonstrated scalable implementation for them.
 
-For symmetric source pairs ±a,±b,±c with tolerances e_A,e_B,e_C constant within each source, a policy with fixed first two complete sources A,B followed by one C observation has exact radius max(tau,(e_A+e_B+2e_C)/(2c)). Dot supplies the upper bound. For the matching lower bound when rho=(e_A+e_B+2e_C)/(2c)>tau, choose centers with equal intercept and target gap 2rho; at those target values the source diamonds allow intercept differences ±(e_A+e_B). Either sign of the C query admits a common healthy reply by opposing its slope with the appropriate intercept difference, since its ideal difference is 2e_C. Minimize over last source for the best *fixed* initial two-source block order.
+For symmetric source pairs ±a,±b,±c with tolerances e_A,e_B,e_C constant within each source, a policy with fixed first two complete sources A,B followed by one C observation has exact radius max(tau,(e_A+e_B+2e_C)/(2c)). The earlier note supplies the upper bound. For the matching lower bound when rho=(e_A+e_B+2e_C)/(2c)>tau, choose centers with equal intercept and target gap 2rho; at those target values the source diamonds allow intercept differences ±(e_A+e_B). Either sign of the C query admits a common healthy reply by opposing its slope with the appropriate intercept difference, since its ideal difference is 2e_C. Minimize over last source for the best *fixed* initial two-source block order.
 
 | Symmetric source magnitudes, unit errors | Six fixed | Five adaptive | Best fixed first-two-source blocks |
 |---|---:|---:|---:|

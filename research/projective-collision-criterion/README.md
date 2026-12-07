@@ -1,6 +1,6 @@
 # Exact projective collision criterion for six probes
 
-Research note, 6 December 2026. Follow-up to the mixed-source geometry pilot and Dot's `IA_m_geometria_y_fallos_compartidos.zip`. No runtime integration; external review and priority pending.
+Research note, 6 December 2026. Follow-up to the mixed-source geometry pilot and the earlier AI-assisted study `IA_m_geometria_y_fallos_compartidos.zip`. No runtime integration; external review and priority pending.
 
 ## Model and statement
 
@@ -18,7 +18,7 @@ Let p be prime, p>=7; a state (a,b) in F_p^2 is observed by six labelled probes 
 
 There are 15 four-row sets, 2 candidate fifth rows, 5 choices of g and 3 pair partitions, so at most 450 candidate collision directions (before filtering pairs); then 20 triples with 3 possible fourth queries. Bitsets encode all 4096 fault families. The number of field operations in these loops does not grow with p, although bit complexity of modular arithmetic does. The code assumes prime p and distinct finite slopes; it is not a general certificate gateway.
 
-Dot's stronger witness uses F7 slopes (0,1,2,3,4,5) vs (0,1,2,4,3,5) and the extra pairs 03,04,12,14,25,35 (mask 2646). The criterion gives 5 vs 6. The supplied JS output reproduced byte for byte and all three hashes passed. In F19 Dot uses slopes 0..5 (3259 winning families); the earlier GPT catalogue corresponds to (17,0,1,2,3,4) after row scaling (3368 winning families). No contradiction.
+The stronger supplied witness uses F7 slopes (0,1,2,3,4,5) vs (0,1,2,4,3,5) and the extra pairs 03,04,12,14,25,35 (mask 2646). The criterion gives 5 vs 6. The supplied JS output reproduced byte for byte and all three hashes passed. The F19 comparison uses slopes 0..5 (3259 winning families); the earlier GPT catalogue corresponds to (17,0,1,2,3,4) after row scaling (3368 winning families). No contradiction.
 
 `validar.py` compares every one of the 4096 decision bits with the previous exact minimax for 11 catalogues over six prime fields (7,11,13,19,23,29): 45,056 comparisons, zero mismatches. This includes all previously studied catalogues and four additional ones. The old F19 first row (10,-1) is equivalent by nonzero scaling to (1,17), and (-1,0) to (1,0); scaling report coordinates preserves support and policies. The new criterion also evaluates p=101,1009,65537,1000000007 for slopes 0..5 and the swapped catalogue; 3388 and 3368 winning families respectively in each of these four fields. These larger cases were NOT independently checked by full minimax; the formula is the basis for the predictions. No asymptotic or stabilization claim. Local timings illustrative, not a matched-performance study.
 

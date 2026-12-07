@@ -1,6 +1,6 @@
 # Optimal adaptive observation in a complete replica catalogue (v0.2.4)
 
-6 December 2026. Research direction: Sergi Garcia Mecinas. The individual-error and weighted-coordinate theorems are due to Dot's supplied working notes; the complete-source-grid extension, affine compiler, replay verifier and new finite-state controls were developed by ChatGPT. This is a working mathematical note, not a bibliographic priority claim or peer-reviewed theorem.
+6 December 2026. Research direction: Sergi Garcia Mecinas. The individual-error and weighted-coordinate theorems are due to the original AI-assisted working notes; the complete-source-grid extension, affine compiler, replay verifier and new finite-state controls were developed by ChatGPT. This is a working mathematical note, not a bibliographic priority claim or peer-reviewed theorem.
 
 ## Model and precise theorem
 
@@ -41,7 +41,7 @@ For the lemniscatic F_19 example, R=(10u-v,-u), target v=-R_0-10R_1, costs (5,2)
 
 ## Reproduction and audit
 
-The two supplied Dot notes, scripts and frozen JSONs are preserved in `dot_original/`. Both verifiers reproduced the supplied JSON byte for byte: 24 unit-cost parameter pairs (16 explicit-state controls and 2,256 exhaustive policy runs), 50 weighted minimax instances (204,058 memoized states), and 26,353 distinct F_19 policy histories in each of the two orders. This is a replay of Dot's original tests, not independent new test counts.
+The two original AI-assisted notes, scripts and frozen JSONs are preserved in `dot_original/`. Both verifiers reproduced the supplied JSON byte for byte: 24 unit-cost parameter pairs (16 explicit-state controls and 2,256 exhaustive policy runs), 50 weighted minimax instances (204,058 memoized states), and 26,353 distinct F_19 policy histories in each of the two orders. This is a replay of the original tests, not independent new test counts.
 
 `test_adaptive.py` is a new independent finite-state route. It builds complete admissible reports by enumerating physical states and fault masks, then solves minimax over their projections and enumerates fixed observation subsets. This includes both individual and source faults; its 60 weighted comparisons explore 261,584 Bellman states. The replay enumerates 6,410 distinct admissible complete reports across the selected cases; 39,026 prefixes are checked against explicit compatible-state enumeration. There are 3,244 runs with at least one confirmed excluded source. All observed worst costs attain the exact bound. Another 300 affine cases with transformed coordinates, trusted equations, nuisance variables and nonzero target coefficients are checked. The 1,568 replay mutations and 1,500 affine mutations were rejected. Five invalid scope cases are rejected, and an incompatible ternary report is correctly diagnosed. All these counts are synthetic finite controls; the all-order claim is justified by the argument above, not by extrapolation from them.
 
