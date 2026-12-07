@@ -24,7 +24,7 @@ theorem coords_injective {K : Type*} [Field K] (a b : K) :
   cases P <;> cases Q <;> simp [coords] at h ⊢
   case some.some x y hx x' y' hx' =>
     rcases h with ⟨rfl,rfl⟩
-    rfl
+    exact ⟨rfl,rfl⟩
 
 theorem short_eq {K : Type*} [Field K] {a b x y : K}
     (h : (shortCurve a b).toAffine.Nonsingular x y) :
@@ -44,8 +44,9 @@ theorem two_roots {K : Type*} [Field K] (y z : K) (h : y^2=z^2) :
     calc y=(y+z)-z := by ring
          _= -z := by rw [hz,zero_sub]
 
-noncomputable def chosenRoot {K : Type*} [Field K] (a b x : K) : K :=
-  if h : ∃ y : K, y^2=x^3+a*x+b then Classical.choose h else 0
+noncomputable def chosenRoot {K : Type*} [Field K] (a b x : K) : K := by
+  classical
+  exact if h : ∃ y : K, y^2=x^3+a*x+b then Classical.choose h else 0
 
 theorem chosenRoot_eq {K : Type*} [Field K] (a b x y : K)
     (hy : y^2=x^3+a*x+b) : chosenRoot a b x ^ 2 = x^3+a*x+b := by
@@ -71,7 +72,9 @@ theorem pointCode_injective {K : Type*} [Field K] [DecidableEq K] (a b : K) :
     | zero => simp [pointCode,coords] at h
     | @some z w hQ =>
       simp only [pointCode,coords,Option.map_some,Option.some.injEq,Prod.mk.injEq] at h
-      obtain ⟨rfl,hcode⟩ := h
+      obtain ⟨heq,hcode⟩ := h
+      subst z
+      change decide (y=chosenRoot a b x)=decide (w=chosenRoot a b x) at hcode
       have hy := short_eq hP
       have hw := short_eq hQ
       have hc := chosenRoot_eq a b x y hy
