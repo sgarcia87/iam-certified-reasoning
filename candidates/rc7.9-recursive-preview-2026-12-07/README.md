@@ -25,13 +25,15 @@ sha256sum -c ARCHIVE_SHA256SUMS
 python3 check_integrity.py
 unzip IA_m_v0.3.0-rc7.9-recursive-preview.zip
 cd IA_m_v0.3.0-rc7.9-recursive-preview
-python3 -B verify_package.py
+python3 -B verify_rc79.py
 bash m08_dag/BUILD.sh
 python3 -B iam_m08_dag.py m08_dag/examples/large_batch.json --jobs 4 --timeout 120
 ```
 
 The mathematical evidence and limitations are those of the preserved original reports; GitHub integrity checks do not constitute a fresh mathematical regression, Lean verification, instrumental validation, or blind external audit. No claims of mathematical priority, universal speedup or general superiority. Original rights and historical limits remain unchanged. No Zenodo update.
 
+After compiling, use `python3 -B verify_rc79.py --allow-extra` to allow locally compiled files, as documented in the frozen candidate.
+
 ## Transfer checkpoints
 
-The temporary exact-delta reconstruction was performed on the research branch in commit `d27412eb6bb244b36d8cc05978638d7f3703238e`. The successful assembly commit is `b732090392454a4208c504526ef7c28ad23de67a`. All 789 files of RC6 and all 28 review files were checked against the exact reconstructed archive. The transfer parts and write-enabled assembly workflow have been removed from the current tree. The continuing integrity workflow is read-only and does not execute candidate code.
+The temporary exact-delta reconstruction was performed on the research branch in commit `d27412eb6bb244b36d8cc05978638d7f3703238e`. The successful assembly commit is `b732090392454a4208c504526ef7c28ad23de67a`. All 789 files of RC6 and all 28 review files were checked against the exact reconstructed archive. The transfer parts and write-enabled assembly workflow have been removed from the current tree. The continuing integrity workflow is read-only and does not execute candidate code. Its initial [integrity run](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47931811453) also completed successfully.
