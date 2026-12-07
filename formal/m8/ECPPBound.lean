@@ -13,7 +13,7 @@ theorem prime_order_dvd_card {G : Type*} [Group G] [Fintype G]
   letI : Fact q.Prime := ⟨hq⟩
   have he : orderOf P = q := orderOf_eq_prime_iff.mpr ⟨hpow,hne⟩
   rw [← he]
-  exact orderOf_dvd_card P
+  exact orderOf_dvd_card
 
 /-- An integer fourth-root upper bound avoids floating-point rounding.
     If n is composite, its smallest prime factor r satisfies r^2 <= n.
