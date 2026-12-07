@@ -1,0 +1,623 @@
+{
+  "pock": [
+    {
+      "version": 1,
+      "status": "verified",
+      "request": {
+        "start": "1000",
+        "max_steps": 1000
+      },
+      "method": "m8-pocklington",
+      "candidate": "1009",
+      "proof": {
+        "kind": "next",
+        "start": "1000",
+        "prime": {
+          "kind": "prime",
+          "n": "1009",
+          "factors": [
+            {
+              "e": 2,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "3",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "2"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "e": 1,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "7",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "3",
+                      "factors": [
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "skipped": [
+          {
+            "kind": "divisor",
+            "n": "1001",
+            "d": "7"
+          },
+          {
+            "kind": "divisor",
+            "n": "1002",
+            "d": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "1003",
+            "d": "17"
+          },
+          {
+            "kind": "divisor",
+            "n": "1004",
+            "d": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "1005",
+            "d": "3"
+          },
+          {
+            "kind": "divisor",
+            "n": "1006",
+            "d": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "1007",
+            "d": "19"
+          },
+          {
+            "kind": "divisor",
+            "n": "1008",
+            "d": "2"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "status": "verified",
+      "request": {
+        "start": "10000",
+        "max_steps": 1000
+      },
+      "method": "m8-pocklington",
+      "candidate": "10007",
+      "proof": {
+        "kind": "next",
+        "start": "10000",
+        "prime": {
+          "kind": "prime",
+          "n": "10007",
+          "factors": [
+            {
+              "e": 1,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "5003",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "41",
+                      "factors": [
+                        {
+                          "e": 3,
+                          "a": "3",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "2"
+                          }
+                        },
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "5",
+                            "factors": [
+                              {
+                                "e": 2,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "2"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "61",
+                      "factors": [
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "3",
+                            "factors": [
+                              {
+                                "e": 1,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "2"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "5",
+                            "factors": [
+                              {
+                                "e": 2,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "2"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "skipped": [
+          {
+            "kind": "mr_composite",
+            "n": "10001",
+            "a": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "10002",
+            "d": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "10003",
+            "d": "7"
+          },
+          {
+            "kind": "divisor",
+            "n": "10004",
+            "d": "2"
+          },
+          {
+            "kind": "divisor",
+            "n": "10005",
+            "d": "3"
+          },
+          {
+            "kind": "divisor",
+            "n": "10006",
+            "d": "2"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "status": "verified",
+      "request": {
+        "start": "1000000000000000000000000000000000000000",
+        "max_steps": 1000
+      },
+      "method": "m8-flint-pocklington",
+      "candidate": "1000000000000000000000000000000000000003",
+      "proof": {
+        "kind": "next",
+        "start": "1000000000000000000000000000000000000000",
+        "prime": {
+          "kind": "prime",
+          "n": "1000000000000000000000000000000000000003",
+          "factors": [
+            {
+              "e": 1,
+              "a": "2",
+              "proof": {
+                "kind": "prime",
+                "n": "401321030361983486780957614729",
+                "factors": [
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "15870143",
+                      "factors": [
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "7935071",
+                            "factors": [
+                              {
+                                "e": 1,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "31",
+                                  "factors": [
+                                    {
+                                      "e": 1,
+                                      "a": "3",
+                                      "proof": {
+                                        "kind": "prime",
+                                        "n": "3",
+                                        "factors": [
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "2"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "e": 1,
+                                      "a": "2",
+                                      "proof": {
+                                        "kind": "prime",
+                                        "n": "5",
+                                        "factors": [
+                                          {
+                                            "e": 2,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "2"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "e": 1,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "179",
+                                  "factors": [
+                                    {
+                                      "e": 1,
+                                      "a": "2",
+                                      "proof": {
+                                        "kind": "prime",
+                                        "n": "89",
+                                        "factors": [
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "11",
+                                              "factors": [
+                                                {
+                                                  "e": 1,
+                                                  "a": "2",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "5",
+                                                    "factors": [
+                                                      {
+                                                        "e": 2,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "2"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "e": 1,
+                    "a": "2",
+                    "proof": {
+                      "kind": "prime",
+                      "n": "104633084782859",
+                      "factors": [
+                        {
+                          "e": 1,
+                          "a": "2",
+                          "proof": {
+                            "kind": "prime",
+                            "n": "52316542391429",
+                            "factors": [
+                              {
+                                "e": 1,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "575438233",
+                                  "factors": [
+                                    {
+                                      "e": 1,
+                                      "a": "2",
+                                      "proof": {
+                                        "kind": "prime",
+                                        "n": "3011",
+                                        "factors": [
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "7",
+                                              "factors": [
+                                                {
+                                                  "e": 1,
+                                                  "a": "2",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "3",
+                                                    "factors": [
+                                                      {
+                                                        "e": 1,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "2"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "43",
+                                              "factors": [
+                                                {
+                                                  "e": 1,
+                                                  "a": "2",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "7",
+                                                    "factors": [
+                                                      {
+                                                        "e": 1,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "3",
+                                                          "factors": [
+                                                            {
+                                                              "e": 1,
+                                                              "a": "2",
+                                                              "proof": {
+                                                                "kind": "prime",
+                                                                "n": "2"
+                                                              }
+                                                            }
+                                                          ]
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "e": 1,
+                                "a": "2",
+                                "proof": {
+                                  "kind": "prime",
+                                  "n": "7963",
+                                  "factors": [
+                                    {
+                                      "e": 1,
+                                      "a": "2",
+                                      "proof": {
+                                        "kind": "prime",
+                                        "n": "1327",
+                                        "factors": [
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "13",
+                                              "factors": [
+                                                {
+                                                  "e": 2,
+                                                  "a": "2",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "2"
+                                                  }
+                                                },
+                                                {
+                                                  "e": 1,
+                                                  "a": "2",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "3",
+                                                    "factors": [
+                                                      {
+                                                        "e": 1,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "2"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "e": 1,
+                                            "a": "2",
+                                            "proof": {
+                                              "kind": "prime",
+                                              "n": "17",
+                                              "factors": [
+                                                {
+                                                  "e": 4,
+                                                  "a": "3",
+                                                  "proof": {
+                                                    "kind": "prime",
+                                                    "n": "2"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "skipped": [
+          {
+            "kind": "divisor",
+            "n": "1000000000000000000000000000000000000001",
+            "d": "7"
+          },
+          {
+            "kind": "divisor",
+            "n": "1000000000000000000000000000000000000002",
+            "d": "2"
+          }
+        ]
+      }
+    }
+  ],
+  "invalid_next": {
+    "version": 1,
+    "status": "verified",
+    "request": {
+      "start": "6",
+      "max_steps": 1000
+    },
+    "method": "pari-ecpp",
+    "candidate": "11",
+    "proof": {
+      "curve_certificate": 11,
+      "skipped": [
+        [
+          "divisor",
+          3.5
+        ],
+        [
+          "divisor",
+          2
+        ],
+        [
+          "divisor",
+          3
+        ],
+        [
+          "divisor",
+          2
+        ]
+      ]
+    }
+  }
+}
