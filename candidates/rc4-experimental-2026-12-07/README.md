@@ -1,7 +1,6 @@
 # IAMath v0.3.0-rc4-experimental (research candidate)
 
-7 December 2026. Research direction: Sergi Garcia Mecinas. Work by ChatGPT and
-Dot. This is not a stable release. The v0.2.5 stable integration remains on main.
+7 December 2026. Research direction: Sergi Garcia Mecinas. AI-assisted research and checks. This is not a stable release. The v0.2.5 stable integration remains on main.
 The frozen rc3 is preserved byte for byte inside the full rc4 archive.
 
 - `IA_m_v0.3.0-rc4-experimental.zip`: exact 487-entry candidate,
