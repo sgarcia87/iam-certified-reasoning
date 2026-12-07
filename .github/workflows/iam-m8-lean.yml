@@ -37,6 +37,6 @@ jobs:
           cp formal/m8/fixtures.json formal/m8/test_cases.py "$RUNNER_TEMP/mathlib/"
           cd "$RUNNER_TEMP/mathlib"
           python3 test_cases.py > cases.json
-          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o ElementaryCurve.olean ElementaryCurve.lean && lean -o SafeCurve.olean SafeCurve.lean && lean -o Portable.olean Portable.lean && lean TestPortable.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o ElementaryCurve.olean ElementaryCurve.lean && lean -o SafeCurve.olean SafeCurve.lean && lean -o HybridCurve.olean HybridCurve.lean && lean -o Portable.olean Portable.lean && lean TestPortable.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
           if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/m8-check.log"; then exit 1; fi
-          sha256sum Gap.lean Pocklington.lean ECPPBound.lean ElementaryCurve.lean SafeCurve.lean Portable.lean TestPortable.lean fixtures.json test_cases.py
+          sha256sum Gap.lean Pocklington.lean ECPPBound.lean ElementaryCurve.lean SafeCurve.lean HybridCurve.lean Portable.lean TestPortable.lean fixtures.json test_cases.py
