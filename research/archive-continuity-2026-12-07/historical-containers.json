@@ -1,0 +1,30 @@
+{
+  "original_rc74": {
+    "name": "IA_m_v0.3.0-rc7.4-isolation-preview.zip",
+    "sha256": "ed8698526df4849c2e82c0135307d868d314018e866d4a14066d2f5e42c417c7",
+    "size": 35058197
+  },
+  "removed_duplicate_containers": [
+    {
+      "path": "sources/IA_m_v0.3.0-rc7-consolidated-preview.zip",
+      "size": 4573187,
+      "sha256": "b3e7f1f1b27024ff524d8d30125471ef407ef84544ae2b76331602c3198aa560",
+      "local_original_verified": true,
+      "remote_exact_container": false
+    },
+    {
+      "path": "sources/IA_m_v0.3.0-rc7.1-corrective-preview.zip",
+      "size": 8897757,
+      "sha256": "8afdf17e02bebda41e7221601e89edef9cb069bae1fafdb428f751dfc5b5162e",
+      "local_original_verified": true,
+      "remote_exact_container": false
+    },
+    {
+      "path": "sources/IA_m_v0.3.0-rc7.2-interface-preview.zip",
+      "size": 17554586,
+      "sha256": "cfbe2b97b165991339ee925ae13170a9fc4bfdd3af9f3df53d5b4dd082c79d5d",
+      "local_original_verified": true,
+      "remote_exact_container": false
+    }
+  ]
+}

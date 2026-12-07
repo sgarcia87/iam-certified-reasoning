@@ -1,0 +1,122 @@
+{
+  "version": "0.3.0-rc7.4-isolation-preview",
+  "date": "2026-12-07",
+  "research_direction": "Sergi Garcia Mecinas",
+  "rc6": {
+    "tree": "IA_m_v0.3.0-rc6-continuous-preview",
+    "tree_files": 789,
+    "manifest_sha256": "3ac69249a1ae0d5c390dc9cadc936267c46d098ab710ccd8da42baef326758a6",
+    "archive_sha256": "9dde4c86baec548e04276b2d4f96806b3adc3e61ef4fe28ed720606794be1a8a",
+    "archive_bytes": 4407985,
+    "git_commit": "d0f3647a4fa50a2a499af404fba8f75fefc97f9f",
+    "git_blob": "f86addd35dd826757976836dd4cb440b723e3024",
+    "recovery": "Reconstructed from exact RC4 archive and archived RC6 transfer delta; checked against published SHA-256."
+  },
+  "shared_bias": {
+    "tree": "shared/iamath_sesgo_certificado",
+    "tree_files": 31,
+    "manifest_sha256": "c73ff1662d932e55d8374611f4ee80897cfbe22177838d0e8c9b83ffcaf47eea",
+    "archive": "sources/IAMath_sesgo_compartido_certificado.zip",
+    "archive_sha256": "ec60aa6776ba6d626dd73716e23367c59cc5f683eed037aabb5b50fe35b4c727"
+  },
+  "new_operation": "m09/affine_probe_adaptive2_shared_bias",
+  "github_modified": false,
+  "zenodo_modified": false,
+  "legacy_route": "29 unaffected historical stable operations plus RC3 research/certificate operations; legacy m01 linear and linear_batch blocked; separate non-certifying historical replay, exit 4",
+  "license_changes": false,
+  "rc7": {
+    "archive": "sources/IA_m_v0.3.0-rc7-consolidated-preview.zip",
+    "archive_sha256": "b3e7f1f1b27024ff524d8d30125471ef407ef84544ae2b76331602c3198aa560",
+    "files": 860,
+    "changed_root_files": [
+      "PROVENANCE.json",
+      "README.md",
+      "REGRESION.md",
+      "REPRODUCIR.sh",
+      "SHA256SUMS",
+      "iam.py",
+      "verify_package.py"
+    ]
+  },
+  "auditor_sources": {
+    "IAMath_RC7_revision_independiente.zip": "1258c8fe6e94adbc3c06e835ce2a3e1b6cc7118208eed170f84678d3e51905c1",
+    "IAMath_RC7_fallos_reproducibles.zip": "4403c346ad947e668a9e14583231446b99691ec86c6d0f2f42912a69495a7124",
+    "IAMath_RC7_segunda_revision.zip": "6dff07bb2ec2552a8793cbb27e4c8b4332b8a883eca645ce32db97e7a2639eba"
+  },
+  "active_shared_backend": {
+    "producer": "shared_budget/worker.py",
+    "verifier": "shared_corrected/worker.py"
+  },
+  "corrections": [
+    "exact zero/minimum-cost single probe",
+    "separate derived rational budget",
+    "NDJSON error attribution"
+  ],
+  "rc71": {
+    "archive": "sources/IA_m_v0.3.0-rc7.1-corrective-preview.zip",
+    "archive_sha256": "8afdf17e02bebda41e7221601e89edef9cb069bae1fafdb428f751dfc5b5162e",
+    "files": 926,
+    "changed_root_files": [
+      "PROVENANCE.json",
+      "README.md",
+      "REGRESION.md",
+      "REPRODUCIR.sh",
+      "SHA256SUMS",
+      "iam.py",
+      "verify_package.py"
+    ]
+  },
+  "interface_corrections": [
+    "reject incompatible actions before dispatch",
+    "tri-state protected verification before boolean collapse, no generation",
+    "exact positive integral legacy timeout validation, no truncation"
+  ],
+  "detailed_legacy": "inconclusive, no legacy invocation or research replay; boolean compatibility preserved",
+  "rc72": {
+    "archive": "sources/IA_m_v0.3.0-rc7.2-interface-preview.zip",
+    "archive_sha256": "cfbe2b97b165991339ee925ae13170a9fc4bfdd3af9f3df53d5b4dd082c79d5d",
+    "files": 978,
+    "changed_root_files": [
+      "PROVENANCE.json",
+      "README.md",
+      "REGRESION.md",
+      "REPRODUCIR.sh",
+      "SHA256SUMS",
+      "iam.py",
+      "verify_package.py"
+    ]
+  },
+  "assurance_changes": [
+    "historical M01 linear/linear_batch exact migration and protected verify",
+    "exact budget-based two-reading adaptive search; monotone fixed-plan search",
+    "recover historical partial-source bank at verified v0.2.5 commit"
+  ],
+  "recovered_partial_sources": {
+    "commit": "f94dc48b472da3502fa351fba62dd63ca9a0c46e",
+    "provenance": "audit_rc73/partial_source_recovered/PROVENANCE.json",
+    "files": 22
+  },
+  "rc73": {
+    "original_archive_sha256": "72899519b0f8e432d0471feab173997168387a536ceaf5d8199222a302d8a148",
+    "tree_files": 1081,
+    "manifest_sha256": "4fb753244504c701e833ff43f9601a701bc3cae89acbde6fe34ed47240045e1c",
+    "changed_root_files": [
+      "PROVENANCE.json",
+      "README.md",
+      "REGRESION.md",
+      "REPRODUCIR.sh",
+      "SHA256SUMS",
+      "iam.py",
+      "verify_package.py"
+    ],
+    "snapshot_root": "archive_rc73_root",
+    "original_zip_included": false,
+    "restoration": "All prior file contents preserved; unchanged files remain at original relative paths, replaced root files retained byte-for-byte in snapshot_root. Original RC7.3 ZIP remains a separate unchanged artifact."
+  },
+  "isolation_changes": [
+    "legacy M01 linear/linear_batch blocked before dispatch, both file and stdin",
+    "separate opt-in replay executable; certified=false, never returns success code",
+    "legacy inventory separates blocked operations",
+    "RC7.3 shared records accepted in protected gateway with original envelope"
+  ]
+}

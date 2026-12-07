@@ -1,0 +1,5 @@
+# Supplementary archive continuity — 7 December 2026
+
+Independent RC7 audit: exact original ZIP, SHA-256 `502f3b6df4ab62934cf10a2fa5dbb498d517bc20794a0e4b4d27b5c3e963e7d4`, 14/14 internal manifest hashes. This is the archived audit, not a new replay. The audit is restricted to the shared-bias route.
+
+The RC7.9 candidate archive remains byte-identical. A local comparison of RC7.4 against RC7.9 found 1,113 of 1,122 original file byte sequences somewhere in the operational RC7.9 archive; six old root file byte sequences and three intentionally removed historical ZIP containers were absent. This supplement supplies the six root files plus the original RC7.4 manifest; do not execute the old launcher from this partial snapshot. The exact RC7.4 archive and three nested original containers remain separately retained in the researcher's local library; they are **not** deposited here as standalone exact ZIPs. See `historical-containers.json` for their exact SHA-256 and sizes. The operational candidate and stable branch remain unchanged. No new regression or formal verification is implied.
