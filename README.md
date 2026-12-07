@@ -101,3 +101,7 @@ python iam.py examples/m06-mixed-common-cause.json
 ```
 
 Research hub: [IA_m](https://github.com/sgarcia87/IA_m).
+
+### Archive continuity supplement (7 December 2026)
+
+[Independent RC7 audit and historical archive inventory](https://github.com/sgarcia87/iam-certified-reasoning/tree/4fc0a82936b33edfa336fcfe96e9ac25401c48db/research/archive-continuity-2026-12-07): exact original audit ZIP, missing RC7.4 root snapshot files and hashes of the intentionally detached historical containers. The original operational RC7.9 ZIP is unchanged. The detached historical ZIP containers are retained separately in the researcher's library, not claimed to be standalone GitHub deposits. No new mathematical regression is implied.
