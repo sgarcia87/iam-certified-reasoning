@@ -56,10 +56,12 @@ theorem checkHybridRecord_sound (start cap n : Nat) (j : Json)
       exact nextHybridOK_sound 513 start cap r.n r.cert r.gap hc
     · simp [checkHybridRecord,hd,hc] at h
 
-def checkHybridText (start cap : Nat) (raw : String) : Except String Nat := do
-  require (decide (raw.utf8ByteSize≤4000000)) "input too large"
-  let j ← Json.parse raw
-  checkHybridRecord start cap j
+def checkHybridText (start cap : Nat) (raw : String) : Except String Nat :=
+  if raw.utf8ByteSize≤4000000 then
+    match Json.parse raw with
+    | .error e => .error e
+    | .ok j => checkHybridRecord start cap j
+  else .error "input too large"
 
 theorem checkHybridText_sound (start cap n : Nat) (raw : String)
     (h : checkHybridText start cap raw = .ok n) :
@@ -67,11 +69,11 @@ theorem checkHybridText_sound (start cap n : Nat) (raw : String)
   unfold checkHybridText at h
   by_cases hs : raw.utf8ByteSize≤4000000
   · cases hp : Json.parse raw with
-    | error e => simp [require,hs,hp] at h
+    | error e => simp [hs,hp] at h
     | ok j =>
-      have hh : checkHybridRecord start cap j=.ok n := by simpa [require,hs,hp] using h
+      have hh : checkHybridRecord start cap j=.ok n := by simpa [hs,hp] using h
       exact checkHybridRecord_sound start cap n j hh
-  · simp [require,hs] at h
+  · simp [hs] at h
 
 def runHybridEnv : IO Unit := do
   let some f ← IO.getEnv "IAMM8_RECORD" | throw (IO.userError "IAMM8_RECORD required")
