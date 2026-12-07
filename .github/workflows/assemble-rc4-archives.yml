@@ -1,0 +1,46 @@
+name: Reassemble verified IAMath candidate archives
+on:
+  push:
+    branches: [research/rc4-experimental-2026-12-07]
+    paths: ['.github/workflows/assemble-rc4-archives.yml']
+permissions:
+  contents: read
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/research/rc4-experimental-2026-12-07'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: research/rc4-experimental-2026-12-07
+      - name: Assemble and verify exact archive bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/research/rc4-experimental-2026-12-07
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cd candidates/rc4-experimental-2026-12-07
+          cat archive-parts/rc4-*.part > IA_m_v0.3.0-rc4-experimental.zip
+          cat archive-parts/rc3-*.part > IA_m_v0.3.0-rc3.zip
+          sha256sum -c - <<'SUM'
+          70ee26485523ae3787218621aca5a4685f531dfac7bd364f1c0494aa6641b664  IA_m_v0.3.0-rc4-experimental.zip
+          b9c55f6b2943a95335fb87bf0fdd1782045d005d60dd4fc4b37e13a47aaffc1f  IA_m_v0.3.0-rc3.zip
+          SUM
+          test "$(git hash-object IA_m_v0.3.0-rc4-experimental.zip)" = 32538cbae96b23c468059acd946ef8b532f71de5
+          test "$(git hash-object IA_m_v0.3.0-rc3.zip)" = cd7b10c992a76d9109df3c05fe72428e43f42660
+          python3 - <<'PY'
+          import zipfile
+          for fn, n in [('IA_m_v0.3.0-rc4-experimental.zip', 487), ('IA_m_v0.3.0-rc3.zip', 426)]:
+              with zipfile.ZipFile(fn) as z:
+                  assert len(z.namelist()) == n
+                  assert z.testzip() is None
+              print(fn, n, 'entries verified')
+          PY
+          git rm archive-parts/*.part
+          git add IA_m_v0.3.0-rc4-experimental.zip IA_m_v0.3.0-rc3.zip
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Attach exact verified RC3 and RC4 archives'
+          git push origin HEAD:refs/heads/research/rc4-experimental-2026-12-07
+          git rev-parse HEAD
