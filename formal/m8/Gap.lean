@@ -146,7 +146,7 @@ theorem compositeOK_sound (n : Nat) (w : CompositeWitness)
     simp only [compositeOK, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true] at h
     rcases h with ⟨⟨hn,ha,ha',_,_,hd⟩,hfirst,hrest⟩
     exact strong_rejection n a d s hn ha ha' hd hfirst
-      (fun j hj => of_decide_eq_true (hrest j (List.mem_range.mpr hj)))
+      (fun j hj => hrest j (List.mem_range.mpr hj))
 
 def gapOK (i : Nat) : List CompositeWitness → Bool
   | [] => true
@@ -155,7 +155,7 @@ def gapOK (i : Nat) : List CompositeWitness → Bool
 /-- The checker proves nonprimality at every integer, not just at a supplied
     subset. The list positions, rather than untrusted labels, bind witnesses. -/
 theorem gapOK_sound (ws : List CompositeWitness) :
-    ∀ i, gapOK i ws=true → ∀ j, i≤j → j<i+ws.length → ¬ j.Prime := by
+    ∀ (i : Nat), gapOK i ws = true → ∀ (j : Nat), i ≤ j → j < i + ws.length → ¬ j.Prime := by
   induction ws with
   | nil =>
     intro i _ j hi hj
@@ -173,7 +173,7 @@ theorem gapOK_sound (ws : List CompositeWitness) :
         omega
 
 def IsNextPrime (start n : Nat) : Prop :=
-  start<n ∧ n.Prime ∧ ∀ j, start<j → j<n → ¬ j.Prime
+  start < n ∧ n.Prime ∧ ∀ j, start < j → j < n → ¬ j.Prime
 
 def nextOK (primeOK : Nat → Bool) (start cap n : Nat)
     (ws : List CompositeWitness) : Bool :=
