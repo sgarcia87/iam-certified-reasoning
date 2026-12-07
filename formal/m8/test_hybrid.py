@@ -21,4 +21,5 @@ for p in ('hybrid39.json','hybrid80.json'):
     ]:
         b=copy.deepcopy(r);mutate(b);add(label,b,None)
     add('detached start',r,None,start=int(r['start'])+1)
+r=json.loads(Path('hybrid600.json').read_text());add('historical 601-digit chain',r,r['candidate'])
 print(json.dumps(cases,separators=(',',':')))
