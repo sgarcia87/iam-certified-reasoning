@@ -1,0 +1,22 @@
+name: IAMath RC6 frozen candidate integrity
+on:
+  push:
+    branches: [research/rc6-continuous-preview-2026-12-07]
+    paths: ['candidates/rc6-continuous-preview-2026-12-07/**', '.github/workflows/check-rc6-candidate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the exact archive and review bytes without executing candidate code
+        working-directory: candidates/rc6-continuous-preview-2026-12-07
+        run: |
+          set -euo pipefail
+          sha256sum -c ARCHIVE_SHA256SUMS
+          python3 check_integrity.py

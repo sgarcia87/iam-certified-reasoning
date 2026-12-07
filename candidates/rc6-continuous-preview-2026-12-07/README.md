@@ -37,3 +37,7 @@ bash REPRODUCIR.sh
 ```
 
 Python 3; SciPy for generating polytope plans. The original source archives and rights notices remain intact. No Zenodo update is part of this candidate publication.
+
+## Publication integrity
+
+The exact archive was reconstructed and checked in [successful run 47862914029](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47862914029). Its published Git blob is `f86addd35dd826757976836dd4cb440b723e3024`. The temporary write-enabled assembly workflow and delta files have been removed from the current branch; they are retained in the staging commit `cd143b3de74aff7850e32cda7b35844966e38e6a`. The ongoing integrity workflow is read-only. This checks bytes and manifests, not mathematical correctness or new regression coverage.
