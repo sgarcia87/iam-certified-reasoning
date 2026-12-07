@@ -37,7 +37,8 @@ jobs:
           cp formal/m8/*.json formal/m8/test_cases.py formal/m8/test_hybrid.py "$RUNNER_TEMP/mathlib/"
           cd "$RUNNER_TEMP/mathlib"
           python3 test_cases.py > cases.json
+          echo 'a32c572502edcbfa6df4ef35e4a39f1e9535d483fd457d39b33298038206020f  hybrid600.json' | sha256sum -c -
           python3 test_hybrid.py > hybrid_cases.json
           lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o ElementaryCurve.olean ElementaryCurve.lean && lean -o SafeCurve.olean SafeCurve.lean && lean -o HybridCurve.olean HybridCurve.lean && lean -o Portable.olean Portable.lean && lean TestPortable.lean && lean -o HybridAdapter.olean HybridAdapter.lean && lean TestHybrid.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
           if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/m8-check.log"; then exit 1; fi
-          sha256sum Gap.lean Pocklington.lean ECPPBound.lean ElementaryCurve.lean SafeCurve.lean HybridCurve.lean Portable.lean TestPortable.lean HybridAdapter.lean RunHybrid.lean TestHybrid.lean fixtures.json test_cases.py hybrid39.json hybrid80.json test_hybrid.py
+          sha256sum Gap.lean Pocklington.lean ECPPBound.lean ElementaryCurve.lean SafeCurve.lean HybridCurve.lean Portable.lean TestPortable.lean HybridAdapter.lean RunHybrid.lean TestHybrid.lean fixtures.json test_cases.py hybrid39.json hybrid80.json hybrid600.json test_hybrid.py
