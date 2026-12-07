@@ -175,7 +175,7 @@ def checkGapRecord (start cap : Nat) (j : Json) : Except String Nat :=
 
 theorem checkGapRecord_sound (start cap n : Nat) (j : Json)
     (h : checkGapRecord start cap j = .ok n) :
-    start<n ∧ n-start≤cap ∧ ∀ i, start<i → i<n → ¬ i.Prime := by
+    start<n ∧ n-start≤cap ∧ ∀ (i : Nat), start < i → i < n → ¬ i.Prime := by
   cases hd : decodeGap start cap j with
   | error e => simp [checkGapRecord,hd] at h
   | ok v =>
