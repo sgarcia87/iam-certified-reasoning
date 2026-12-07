@@ -1,0 +1,60 @@
+name: RC3 Lean runtime smoke
+on:
+  push:
+    branches: [research/rc3-runtime-check]
+    paths: ['formal/m8/rc3-runtime/**', '.github/workflows/rc3-runtime.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pinned toolchain and cache
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl --fail --location --retry 2 -o "$RUNNER_TEMP/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          lean --version
+          git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib"
+          cd "$RUNNER_TEMP/mathlib"
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get Mathlib/Algebra/Field/ZMod.lean Mathlib/FieldTheory/Finite/Basic.lean Mathlib/Data/Nat/Prime/Basic.lean Mathlib/Data/Nat/Factorization/Basic.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/NormNum.lean Mathlib/Tactic/Linarith.lean Mathlib/AlgebraicGeometry/EllipticCurve/Group.lean Mathlib/Data/Fintype/Option.lean
+      - name: Check exact RC3 adapter
+        run: |
+          set -euo pipefail
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          export IAM_M8_MATHLIB="$RUNNER_TEMP/mathlib"
+          work="$RUNNER_TEMP/rc3"
+          mkdir -p "$work/certifiers/m8/lean_sources"
+          cp formal/m8/rc3-runtime/lean_backend.py "$work/"
+          cp formal/m8/rc3-runtime/LEAN_SHA256SUMS "$work/certifiers/m8/"
+          cp formal/m8/*.lean "$work/certifiers/m8/lean_sources/"
+          cp formal/m8/hybrid39.json "$work/"
+          cd "$work"
+          echo '62f035b973fc03e063c3a10eb8b76803cd53d29326c10cda930f6f16e27a6e9f  lean_backend.py' | sha256sum -c -
+          python3 - <<'PY'
+          import json,os,copy
+          from lean_backend import verify_lean
+          r=json.load(open('hybrid39.json'))
+          s,n,cap=int(r['start']),int(r['candidate']),r['cap']
+          assert verify_lean(r,s,cap,n), 'positive adapter failed'
+          print('RC3 adapter positive: accepted exact 40-digit next prime',flush=True)
+          bad=copy.deepcopy(r);bad['skipped'].pop()
+          assert not verify_lean(bad,s,cap,n), 'bad gap accepted'
+          print('RC3 adapter negative: rejected incomplete gap',flush=True)
+          del os.environ['IAM_M8_MATHLIB']
+          assert not verify_lean(r,s,cap,n)
+          print('RC3 adapter missing backend: fail closed',flush=True)
+          PY
+      - name: Package already-public formal sources
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc3-m8-lean-sources
+          path: formal/m8/*.lean
+          retention-days: 7
