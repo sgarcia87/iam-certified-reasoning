@@ -69,8 +69,9 @@ theorem point_add_formula (a b x y z w l : K)
     coords (Affine.Point.some hp + Affine.Point.some hq) =
       some (l^2-x-z,l*(x-(l^2-x-z))-y) := by
   rw [Affine.Point.add_some hn]
-  simp [coords,hl,shortCurve,Affine.addX,Affine.addY,Affine.negY]
-  ring
+  simp only [coords]
+  rw [hl]
+  simp [shortCurve,Affine.addX,Affine.addY,Affine.negY] <;> ring
 
 theorem safeAdd_sound (a : R) (b : K) (P Q T : Raw R)
     (U V : ShortPoint (f a) b)
@@ -135,7 +136,7 @@ theorem safeAdd_sound (a : R) (b : K) (P Q T : Raw R)
                 have hl : (shortCurve (f a) b).toAffine.slope (f x) (f x) (f y) (f y)
                     = f (3*x^2+a)/f (2*y) := by
                   rw [Affine.slope_of_Y_ne rfl hneg]
-                  simp [shortCurve,Affine.negY]
+                  simp [shortCurve,Affine.negY,map_ofNat]
                   congr 1 <;> ring
                 exact (point_add_formula _ _ _ _ _ _ _ hp hq (fun he => hneg he.2) hl).trans ht.symm
               · simp [safeAdd,hz,hy] at h
@@ -188,10 +189,10 @@ theorem safeMul_sound (a : R) (b : K) (k : Nat) (P T : Raw R)
             have hk : k/2+k/2=k := by omega
             rw [← add_nsmul, hk] at hD
             exact hD
-          · have hf : safeAdd a D P=some T := by simpa [he] using h
+          · have hf : safeAdd a D P=some T := by simpa [he,hd] using h
             have hT := safeAdd_sound f a b D P T (((k/2) • U)+((k/2) • U)) U hD hU hf
             have hk : k/2+k/2+1=k := by omega
-            rw [← add_nsmul, ← succ_nsmul, Nat.succ_eq_add_one, hk] at hT
+            rw [← add_nsmul, ← succ_nsmul, hk] at hT
             exact hT
 end Reduction
 
