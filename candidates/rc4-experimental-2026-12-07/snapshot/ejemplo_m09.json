@@ -1,0 +1,28 @@
+{
+  "module": "m09",
+  "operation": "bounds_exact",
+  "problem": {
+    "semantics": "exact",
+    "target": [
+      0,
+      1
+    ],
+    "equalities": [
+      {
+        "row": [
+          1,
+          1
+        ],
+        "value": 1
+      },
+      {
+        "row": [
+          1,
+          "1.00000001"
+        ],
+        "value": "1.00000000375"
+      }
+    ],
+    "intervals": []
+  }
+}

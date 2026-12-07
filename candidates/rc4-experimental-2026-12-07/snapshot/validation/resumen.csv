@@ -1,0 +1,7 @@
+banco,peticiones,certificadas,abstenciones,mutaciones_rechazadas
+banco_entrada.jsonl,124,108,16,324
+casos_nuevos.jsonl,96,96,0,288
+regresion.jsonl,15,15,0,45
+banco_fresco.jsonl,64,64,0,192
+banco_dimensiones_4_6_8.jsonl,36,36,0,108
+nuevo_holdout,96,96,0,288

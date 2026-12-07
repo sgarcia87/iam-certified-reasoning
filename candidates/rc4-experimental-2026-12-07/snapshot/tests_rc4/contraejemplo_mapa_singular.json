@@ -1,0 +1,98 @@
+{
+  "raw": {
+    "semantics": "exact",
+    "target": [
+      0,
+      1
+    ],
+    "equalities": [
+      {
+        "row": [
+          0,
+          1
+        ],
+        "value": "1/2"
+      }
+    ],
+    "intervals": []
+  },
+  "normalized": {
+    "target": [
+      "0",
+      "1"
+    ],
+    "equalities": [
+      {
+        "row": [
+          "0",
+          "0"
+        ],
+        "value": "0"
+      }
+    ],
+    "intervals": []
+  },
+  "T": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "S": [
+    "1",
+    "1"
+  ],
+  "original_reference": [
+    "identified",
+    [
+      "1/2",
+      "1/2"
+    ]
+  ],
+  "normalized_reference": [
+    "interval",
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "dot_map_ok": true,
+  "strict_map_ok": false,
+  "original_verifier_transported": false,
+  "independent_verifier_transported": false,
+  "transported_certificate": {
+    "status": "interval",
+    "lo": "0",
+    "hi": "1",
+    "minimum": {
+      "status": "optimal",
+      "digest": "91232ec3b88d2bfeca32af9b6cb4068197f27118d34508539eeadd379e26e4a8",
+      "primal": [
+        "1",
+        "0"
+      ],
+      "dual": [
+        "0",
+        "0"
+      ],
+      "value": "0"
+    },
+    "maximum": {
+      "status": "optimal",
+      "digest": "cbb85fef6c004e5afb400c614aaef62b2da8a1d76b28d66b74eb300ec554c20a",
+      "primal": [
+        "0",
+        "1"
+      ],
+      "dual": [
+        "-1",
+        "0"
+      ],
+      "value": "-1"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": "0.3.0-rc4-experimental",
+  "rc3_zip_sha256": "b9c55f6b2943a95335fb87bf0fdd1782045d005d60dd4fc4b37e13a47aaffc1f",
+  "rc3_files_equal": 426,
+  "rc3_files_different": 0,
+  "m01_historical": {
+    "distinct_batches": 36,
+    "executions": 144,
+    "claims_distinct_by_batch": 1152,
+    "claim_evaluations": 4608,
+    "matches_all_four_routes_and_dot": 36
+  },
+  "m09_prior_banks": {
+    "requests": 335,
+    "correct_certified": 319,
+    "expected_abstentions": 16,
+    "distinct_requests": 288,
+    "distinct_certified": 287,
+    "distinct_abstentions": 1,
+    "wrong_accepted": 0,
+    "mutations_rejected": 957,
+    "routes": {
+      "rational": 301,
+      "abstain": 16,
+      "rescaled_numeric": 18
+    }
+  },
+  "new_holdout": {
+    "requests": 96,
+    "distinct_requests": 96,
+    "seed": 274091,
+    "sha256": "e7ca26d56d2c25f80ad4f095d32864808faa506351e5c7f7644877243208d6ad",
+    "m01": 48,
+    "m01_claims": 384,
+    "m09": 48,
+    "certified_correct": 96,
+    "mutations_rejected": 288,
+    "threads": 8,
+    "replay_producer_starts": 0
+  },
+  "targeted_controls": {
+    "passed": 20,
+    "details": [
+      {
+        "attack": "original float falsification",
+        "pass": true
+      },
+      {
+        "attack": "single linear protected",
+        "pass": true
+      },
+      {
+        "attack": "undeclared",
+        "pass": true
+      },
+      {
+        "attack": "float",
+        "pass": true
+      },
+      {
+        "attack": "bool",
+        "pass": true
+      },
+      {
+        "attack": "missing precision",
+        "pass": true
+      },
+      {
+        "attack": "interval exact",
+        "pass": true
+      },
+      {
+        "attack": "singular map",
+        "pass": true
+      },
+      {
+        "attack": "negative scale",
+        "pass": true
+      },
+      {
+        "attack": "changed objective",
+        "pass": true
+      },
+      {
+        "attack": "changed interval",
+        "pass": true
+      },
+      {
+        "attack": "detached original",
+        "pass": true
+      },
+      {
+        "attack": "audit singular counterexample",
+        "pass": true
+      },
+      {
+        "pass": true,
+        "transport": "python/produce timeout recovery"
+      },
+      {
+        "pass": true,
+        "transport": "python/verify timeout recovery"
+      },
+      {
+        "pass": true,
+        "transport": "m09/produce timeout recovery"
+      },
+      {
+        "pass": true,
+        "transport": "m09/verify timeout recovery"
+      },
+      {
+        "pass": true,
+        "transport": "cancelled before submission"
+      },
+      {
+        "pass": true,
+        "transport": "close reaps children"
+      },
+      {
+        "pass": true,
+        "transport": "CLI exact lexical decimal"
+      }
+    ]
+  },
+  "total_mutations_rejected_banks_and_holdout": 1245,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "os": "linux"
+  },
+  "scope": [
+    "m01/linear",
+    "m01/linear_batch",
+    "m09/bounds_exact"
+  ],
+  "limitations": [
+    "M01 strict scope: p prime <=100000, n<=64, 128 rows/claims; other M01 operations are unchanged in archived rc3 and not protected here.",
+    "M09 probability simplex only, 1..8 states, up to 12 equalities and 12 bounded rows; exact fallback basis/bit/time budget.",
+    "Not a full security sandbox; process limits are per-worker lifetime; local trusted installation and caller.",
+    "M09 and new integration are not formalized in Lean. Prior Lean sources and results preserved but not rerun.",
+    "Fresh bank internally designed, not external blind; previous banks overlap.",
+    "No performance threshold optimization; exact first n<=3 is a provisional heuristic.",
+    "Legacy rc3 remains available separately with known vulnerabilities; do not expose its original M01 checker as protected.",
+    "No full heterogeneous rc3 benchmark replay or audit of other legacy modules in this integration."
+  ]
+}

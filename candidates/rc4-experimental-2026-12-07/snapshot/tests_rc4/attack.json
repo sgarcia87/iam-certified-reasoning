@@ -1,0 +1,43 @@
+{
+  "request": {
+    "module": "m01",
+    "operation": "linear_batch",
+    "problem": {
+      "A": [
+        [
+          1,
+          18014398509481985
+        ]
+      ],
+      "b": [
+        0
+      ],
+      "p": 2,
+      "n": 2,
+      "claims": [
+        {
+          "c": [
+            1,
+            0
+          ],
+          "value": 0
+        }
+      ]
+    }
+  },
+  "certificate": {
+    "certificates": [
+      {
+        "status": "valido",
+        "lambda_": [
+          1.0
+        ],
+        "value": 0,
+        "model": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}
