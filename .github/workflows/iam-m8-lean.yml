@@ -34,7 +34,9 @@ jobs:
           set -euo pipefail
           export PATH="$RUNNER_TEMP/lean/bin:$PATH"
           cp formal/m8/*.lean "$RUNNER_TEMP/mathlib/"
+          cp formal/m8/fixtures.json formal/m8/test_cases.py "$RUNNER_TEMP/mathlib/"
           cd "$RUNNER_TEMP/mathlib"
-          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o Portable.olean Portable.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
+          python3 test_cases.py > cases.json
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o Portable.olean Portable.lean && lean TestPortable.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
           if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/m8-check.log"; then exit 1; fi
-          sha256sum Gap.lean Pocklington.lean ECPPBound.lean Portable.lean
+          sha256sum Gap.lean Pocklington.lean ECPPBound.lean Portable.lean TestPortable.lean fixtures.json test_cases.py
