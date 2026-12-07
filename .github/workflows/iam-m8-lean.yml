@@ -1,0 +1,40 @@
+name: IAM M8 formal checker
+on:
+  push:
+    branches: [research/lean-m8]
+    paths: ['formal/m8/**', '.github/workflows/iam-m8-lean.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean and mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl --fail --location --retry 2 -o "$RUNNER_TEMP/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          lean --version
+          git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib"
+          cd "$RUNNER_TEMP/mathlib"
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          git rev-parse HEAD
+          lake exe cache get Mathlib/Algebra/Field/ZMod.lean Mathlib/FieldTheory/Finite/Basic.lean Mathlib/Data/Nat/Prime/Basic.lean Mathlib/Data/Nat/Factorization/Basic.lean Mathlib/Tactic/Ring.lean Mathlib/Tactic/NormNum.lean Mathlib/Tactic/Linarith.lean
+      - name: Check proofs and axiom dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          cp formal/m8/*.lean "$RUNNER_TEMP/mathlib/"
+          cd "$RUNNER_TEMP/mathlib"
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
+          if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/m8-check.log"; then exit 1; fi
+          sha256sum Gap.lean
