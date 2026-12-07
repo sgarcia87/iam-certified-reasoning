@@ -184,7 +184,9 @@ theorem safeMul_sound (a : R) (b : K) (k : Nat) (P T : Raw R)
           have hD := safeAdd_sound f a b H H D ((k/2) • U) ((k/2) • U) hH hH hd
           simp only [hh,hd,Option.bind_some] at h
           by_cases he : k%2=0
-          · simp [he] at h
+          · have heq : T = D := by
+              have h' : some D = some T := by simpa [he,hd] using h
+              exact Option.some.inj h'.symm
             subst T
             have hk : k/2+k/2=k := by omega
             rw [← add_nsmul, hk] at hD
