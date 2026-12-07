@@ -84,19 +84,22 @@ theorem pointCode_injective {K : Type*} [Field K] [DecidableEq K] (a b : K) :
           apply of_decide_eq_true
           simpa [h1] using hcode.symm
         have he : y=w := h1.trans h2.symm
-        subst w
-        rfl
+        apply coords_injective a b
+        change some (x,y)=some (x,w)
+        rw [he]
       · by_cases h2 : w=chosenRoot a b x
         · have h3 : y=chosenRoot a b x := by
             apply of_decide_eq_true
             simpa [h2] using hcode
           have he : y=w := h3.trans h2.symm
-          subst w
-          rfl
+          apply coords_injective a b
+          change some (x,y)=some (x,w)
+          rw [he]
         · have h3 := (two_roots w (chosenRoot a b x) (hw.trans hc.symm)).resolve_left h2
           have he : y=w := h1.trans h3.symm
-          subst w
-          rfl
+          apply coords_injective a b
+          change some (x,y)=some (x,w)
+          rw [he]
 
 /-- Elementary affine point count, valid even without a Hasse estimate. -/
 theorem point_bound {K : Type*} [Field K] [DecidableEq K] [Fintype K]
