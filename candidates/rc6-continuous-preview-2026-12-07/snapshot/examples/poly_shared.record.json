@@ -1,0 +1,85 @@
+{
+  "request_hash": "c97d148ae9e06d93aee54679cd3f0c864dcb104c70c476021394297c7c57a25a",
+  "result": {
+    "certificate": {
+      "cheaper": [
+        {
+          "collision": [
+            "2/5",
+            "0",
+            "3/5",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1/5",
+            "1/5"
+          ],
+          "plan": [
+            0
+          ]
+        },
+        {
+          "collision": [
+            "7/10",
+            "0",
+            "3/10",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "1/5",
+            "1/5"
+          ],
+          "plan": [
+            1
+          ]
+        }
+      ],
+      "cost": 5,
+      "dual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "2",
+        "0",
+        "2",
+        "3",
+        "0"
+      ],
+      "primal": [
+        "4/5",
+        "1/5",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "1/5",
+        "1/5"
+      ],
+      "request_hash": "7a6e73053071312df73e656a8977d27fee8ae279d200c5dc9dc8b11dfea235e4",
+      "selected": [
+        0,
+        1
+      ],
+      "status": "optimal",
+      "version": "continuous-fixed-polytope-v1",
+      "width": "1/5"
+    },
+    "family": "continuous"
+  },
+  "status": "certificate_checked",
+  "version": "0.3.0-rc6-continuous-preview"
+}

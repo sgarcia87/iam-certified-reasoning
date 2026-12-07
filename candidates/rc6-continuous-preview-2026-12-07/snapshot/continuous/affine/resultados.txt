@@ -1,0 +1,2 @@
+Example: checked minimax cost 3; 4 cheaper starts covered; defeated continuations 6
+Synthetic certificates {'zero': 24, 'optimal': 32, 'impossible': 16} ; 84 mutations rejected.

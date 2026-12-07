@@ -1,0 +1,218 @@
+{
+  "frontier": [
+    {
+      "eta": "0",
+      "width": "1/5",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/200",
+      "width": "11/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/100",
+      "width": "6/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "3/200",
+      "width": "13/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/50",
+      "width": "7/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/40",
+      "width": "3/10",
+      "status": "optimal"
+    },
+    {
+      "eta": "3/100",
+      "width": "8/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "7/200",
+      "width": "17/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/25",
+      "width": "9/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "9/200",
+      "width": "19/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "1/20",
+      "width": "2/5",
+      "status": "optimal"
+    },
+    {
+      "eta": "11/200",
+      "width": "21/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "3/50",
+      "width": "11/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "13/200",
+      "width": "23/50",
+      "status": "optimal"
+    },
+    {
+      "eta": "7/100",
+      "width": "12/25",
+      "status": "optimal"
+    },
+    {
+      "eta": "3/40",
+      "width": "1/2",
+      "status": "optimal"
+    },
+    {
+      "eta": "2/25",
+      "width": "13/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "17/200",
+      "width": "27/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "9/100",
+      "width": "14/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "19/200",
+      "width": "29/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "1/10",
+      "width": "3/5",
+      "status": "infeasible"
+    },
+    {
+      "eta": "21/200",
+      "width": "31/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "11/100",
+      "width": "16/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "23/200",
+      "width": "33/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "3/25",
+      "width": "17/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "1/8",
+      "width": "7/10",
+      "status": "infeasible"
+    },
+    {
+      "eta": "13/100",
+      "width": "18/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "27/200",
+      "width": "37/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "7/50",
+      "width": "19/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "29/200",
+      "width": "39/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "3/20",
+      "width": "4/5",
+      "status": "infeasible"
+    },
+    {
+      "eta": "31/200",
+      "width": "41/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "4/25",
+      "width": "21/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "33/200",
+      "width": "43/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "17/100",
+      "width": "22/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "7/40",
+      "width": "9/10",
+      "status": "infeasible"
+    },
+    {
+      "eta": "9/50",
+      "width": "23/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "37/200",
+      "width": "47/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "19/100",
+      "width": "24/25",
+      "status": "infeasible"
+    },
+    {
+      "eta": "39/200",
+      "width": "49/50",
+      "status": "infeasible"
+    },
+    {
+      "eta": "1/5",
+      "width": "1",
+      "status": "infeasible"
+    }
+  ],
+  "geometry_width_comparisons": 400,
+  "geometric_plan_comparisons": 100,
+  "rejected_certificate_mutations": 393,
+  "hexagon_comparisons": 500,
+  "edge_controls": 6,
+  "five_probe_menu_comparisons": 30,
+  "five_probe_reference_plans": 960,
+  "all_cheaper_subsets": 92,
+  "maximal_cheaper_witnesses": 58
+}

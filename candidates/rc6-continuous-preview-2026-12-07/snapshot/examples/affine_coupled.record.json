@@ -1,0 +1,41 @@
+{
+  "request_hash": "ed1cca5c2666ccfd7fcc4170c318856b7fbd38d5519c8984c09c26860a4c167f",
+  "result": {
+    "certificate": {
+      "bound": "7/3",
+      "first": 0,
+      "lower": [],
+      "model": "b3af50b3277e39092a89346e48675ba9ec189bf036bc23e3fbf4a1db9afd230e",
+      "policy": [
+        [
+          "-1/20",
+          "-1/20",
+          null
+        ],
+        [
+          "-1/20",
+          "21/20",
+          null
+        ],
+        [
+          "21/20",
+          "21/20",
+          null
+        ]
+      ],
+      "root": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ]
+    },
+    "family": "continuous"
+  },
+  "status": "certificate_checked",
+  "version": "0.3.0-rc6-continuous-preview"
+}

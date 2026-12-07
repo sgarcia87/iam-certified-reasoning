@@ -1,0 +1,25 @@
+{
+  "request_hash": "c34d32bd0473345385bacc316e49427c248a00fd656df9d1ef8cb34e32480402",
+  "result": {
+    "certificate": {
+      "collision": [
+        "23/25",
+        "0",
+        "2/25",
+        "2/25",
+        "0",
+        "22/25",
+        "3/25",
+        "0",
+        "3/25",
+        "1/5"
+      ],
+      "request_hash": "73b51af3399a9ff4b34d4e5dde5d7a8a637a7356779fab01d86560bafdce60aa",
+      "status": "infeasible",
+      "version": "continuous-fixed-polytope-v1"
+    },
+    "family": "continuous"
+  },
+  "status": "certificate_checked",
+  "version": "0.3.0-rc6-continuous-preview"
+}

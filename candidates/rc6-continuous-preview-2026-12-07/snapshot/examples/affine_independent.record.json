@@ -1,0 +1,44 @@
+{
+  "request_hash": "23631b1044403d1307fc4f40df14aea8fd7db9a431f376fa5a0413e4a721617a",
+  "result": {
+    "certificate": {
+      "bound": null,
+      "first": null,
+      "lower": [
+        {
+          "failures": [
+            [
+              null,
+              [
+                0,
+                "0"
+              ],
+              [
+                0,
+                "1"
+              ],
+              null
+            ]
+          ],
+          "first": 0,
+          "y": "-1/20"
+        }
+      ],
+      "model": "eb4de3a05ddda8681162fd9689b68099f4ffa879f66ef9ece97934e734a97d40",
+      "policy": [],
+      "root": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ]
+    },
+    "family": "continuous"
+  },
+  "status": "certificate_checked",
+  "version": "0.3.0-rc6-continuous-preview"
+}

@@ -1,0 +1,108 @@
+{
+  "complete": false,
+  "reason": "Both historical CLI runs hit enclosing execution timeout; second recorded these successes before termination. The archived RC5 full regression remains unchanged.",
+  "verified_examples": 11,
+  "verified_operations": 8,
+  "operations": [
+    [
+      "m01",
+      "adaptive_partial_sources"
+    ],
+    [
+      "m01",
+      "adaptive_repeats"
+    ],
+    [
+      "m01",
+      "lift"
+    ],
+    [
+      "m01",
+      "linear"
+    ],
+    [
+      "m01",
+      "linear_batch"
+    ],
+    [
+      "m01",
+      "robust_decode"
+    ],
+    [
+      "m01",
+      "robust_plan"
+    ],
+    [
+      "m01",
+      "scalable_plan"
+    ]
+  ],
+  "rows": [
+    {
+      "example": "m01-adaptive-repeats",
+      "module": "m01",
+      "operation": "adaptive_repeats",
+      "ok": true
+    },
+    {
+      "example": "m01-adaptive-partial-report",
+      "module": "m01",
+      "operation": "adaptive_partial_sources",
+      "ok": true
+    },
+    {
+      "example": "m01-adaptive-partial",
+      "module": "m01",
+      "operation": "adaptive_partial_sources",
+      "ok": true
+    },
+    {
+      "example": "m01-lift",
+      "module": "m01",
+      "operation": "lift",
+      "ok": true
+    },
+    {
+      "example": "m01-adaptive-repeats-report",
+      "module": "m01",
+      "operation": "adaptive_repeats",
+      "ok": true
+    },
+    {
+      "example": "m01-adaptive-partial-impossible",
+      "module": "m01",
+      "operation": "adaptive_partial_sources",
+      "ok": true
+    },
+    {
+      "example": "m01-linear-batch",
+      "module": "m01",
+      "operation": "linear_batch",
+      "ok": true
+    },
+    {
+      "example": "m01-robust-plan",
+      "module": "m01",
+      "operation": "robust_plan",
+      "ok": true
+    },
+    {
+      "example": "m01-linear",
+      "module": "m01",
+      "operation": "linear",
+      "ok": true
+    },
+    {
+      "example": "m01-scalable-plan",
+      "module": "m01",
+      "operation": "scalable_plan",
+      "ok": true
+    },
+    {
+      "example": "m01-robust-decode",
+      "module": "m01",
+      "operation": "robust_decode",
+      "ok": true
+    }
+  ]
+}

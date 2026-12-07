@@ -1,0 +1,28 @@
+{
+  "version": "0.3.0-rc6-continuous-preview",
+  "predecessor": {
+    "file": "IA_m_v0.3.0-rc5-observation-preview.zip",
+    "sha256": "f326514dd77b34514db35b415617b448cda832ae02df2fb1a8597112f2f1f051",
+    "files_byte_identical": 719
+  },
+  "original_sources": {
+    "IAMath_certificado_coste_adaptativo.zip": "af70e9a0041f447b808ea11908bc0cef3dfd56e90cbce584a807f8d6da884942",
+    "IAMath_rc5_adaptativo_continuo_2_sondas.zip": "4b93d67a281aab70bacafef987ed7a7feeeb62fb32e38bd7b0efc9be2937a6b8",
+    "IAMath_selector_continuo_politopos_certificados.zip": "d26ffdf132cc13415fff5ca4ba2197d1e51d5c4d70a4798b899ceda05d32b486"
+  },
+  "github_modified": false,
+  "zenodo_modified": false,
+  "new_routes": [
+    "m09/affine_probe_adaptive2",
+    "m09/polytope_probe_fixed"
+  ],
+  "old_regression_current": {
+    "joint": 82,
+    "phase": 12,
+    "moment_source": 51,
+    "frozen_records": 13,
+    "fresh_examples": 15,
+    "legacy_partial_examples": 11,
+    "legacy_partial_operations": 8
+  }
+}

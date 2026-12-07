@@ -1,0 +1,17 @@
+{
+  "version": "continuous-fixed-polytope-v1",
+  "request_hash": "bcbee3550cbbc0ce8ff5a388fc024d5fa70c17c8a1bfbb821d6f7c3b587a701d",
+  "status": "infeasible",
+  "collision": [
+    "4/5",
+    "0",
+    "1/5",
+    "1/5",
+    "0",
+    "2/5",
+    "3/5",
+    "0",
+    "0",
+    "1/5"
+  ]
+}

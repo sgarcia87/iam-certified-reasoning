@@ -1,0 +1,19 @@
+{
+  "models": 80,
+  "directed_boundary": 30,
+  "random": 48,
+  "cost_cases": {
+    "impossible": 27,
+    "optimal": 35,
+    "zero": 18
+  },
+  "posterior_checks": 1816,
+  "cheaper_first_probes": 64,
+  "cheaper_continuations": 96,
+  "mutations_rejected": 471,
+  "policy_prefixes": 203,
+  "unit_fixed": 3,
+  "unit_adaptive": 2,
+  "weighted_fixed": 5,
+  "weighted_adaptive": 3
+}

@@ -1,0 +1,25 @@
+{
+  "module": "m09",
+  "operation": "affine_probe_adaptive2",
+  "problem": {
+    "costs": [
+      "7/3"
+    ],
+    "radii": [
+      "1/20"
+    ],
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "tolerance": "1/10"
+  }
+}

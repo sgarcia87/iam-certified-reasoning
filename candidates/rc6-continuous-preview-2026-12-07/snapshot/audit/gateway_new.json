@@ -1,0 +1,12 @@
+{
+  "bad_requests": 7,
+  "follow_prefixes": 36,
+  "new_examples": 10,
+  "new_mutations": 35,
+  "old_fresh": 0,
+  "old_joint": 0,
+  "old_moment_source": 0,
+  "old_phase": 0,
+  "old_records": 0,
+  "supervisor_controls": 3
+}

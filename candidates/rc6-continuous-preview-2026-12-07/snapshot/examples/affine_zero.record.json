@@ -1,0 +1,16 @@
+{
+  "request_hash": "0944df4e7d8a58b4b6b7879e6e365706557e0c11d1ef12c75debe8b231f65967",
+  "result": {
+    "certificate": {
+      "bound": "0",
+      "first": null,
+      "lower": [],
+      "model": "b9f846a07ffc4dbdad0c822193208388b9f15d8f8a0a60f803b2b7dd1e3d0116",
+      "policy": [],
+      "root": null
+    },
+    "family": "continuous"
+  },
+  "status": "certificate_checked",
+  "version": "0.3.0-rc6-continuous-preview"
+}
