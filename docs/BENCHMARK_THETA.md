@@ -1,6 +1,6 @@
 # IA_m — piloto de auditoría de enunciados theta
 
-6 de diciembre de 2026. Dirección de investigación: Sergi Garcia Mecinas. Experimento de Dot, reproducción y revisión de resultados por ChatGPT. Evaluación controlada, no comparación general de asistentes.
+6 de diciembre de 2026. Dirección de investigación: Sergi Garcia Mecinas. Experimento realizado con asistencia de IA, reproducción y revisión de resultados por ChatGPT. Evaluación controlada, no comparación general de asistentes.
 
 ## Diseño
 

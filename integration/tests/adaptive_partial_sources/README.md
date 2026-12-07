@@ -1,6 +1,6 @@
 # Optimal adaptation with partial replica-source coverage; mixed-catalogue witness (v0.2.5)
 
-6 December 2026. Research direction: Sergi Garcia Mecinas. The complete-source theorem in Dot's newly received note independently agrees with the extension in v0.2.4. This note and implementation extend that result to partial coverage and supply a finite mixed-probe example checked by the existing M6 engine. AI-assisted research and checks; no claim of bibliographic priority or human peer review.
+6 December 2026. Research direction: Sergi Garcia Mecinas. The complete-source theorem in the original AI-assisted note independently agrees with the extension in v0.2.4. This note and implementation extend that result to partial coverage and supply a finite mixed-probe example checked by the existing M6 engine. AI-assisted research and checks; no claim of bibliographic priority or human peer review.
 
 ## 1. Partial source coverage: exact criterion and costs
 
