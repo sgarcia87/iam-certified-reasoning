@@ -35,6 +35,6 @@ jobs:
           export PATH="$RUNNER_TEMP/lean/bin:$PATH"
           cp formal/m8/*.lean "$RUNNER_TEMP/mathlib/"
           cd "$RUNNER_TEMP/mathlib"
-          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o Gap.olean Gap.lean && lean -o Pocklington.olean Pocklington.lean && lean -o ECPPBound.olean ECPPBound.lean && lean -o Portable.olean Portable.lean' 2>&1 | tee "$RUNNER_TEMP/m8-check.log"
           if grep -E 'sorryAx|uses .sorry.|ofReduceBool|native_decide' "$RUNNER_TEMP/m8-check.log"; then exit 1; fi
-          sha256sum Gap.lean Pocklington.lean
+          sha256sum Gap.lean Pocklington.lean ECPPBound.lean Portable.lean
