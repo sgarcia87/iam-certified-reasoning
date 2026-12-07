@@ -485,37 +485,55 @@
                                           }
                                         ]
                                       }
-                                    }
-                                  ]
-                                }
-                              },
-                              {
-                                "e": 1,
-                                "a": "2",
-                                "proof": {
-                                  "kind": "prime",
-                                  "n": "7963",
-                                  "factors": [
+                                    },
                                     {
                                       "e": 1,
                                       "a": "2",
                                       "proof": {
                                         "kind": "prime",
-                                        "n": "1327",
+                                        "n": "7963",
                                         "factors": [
                                           {
                                             "e": 1,
                                             "a": "2",
                                             "proof": {
                                               "kind": "prime",
-                                              "n": "13",
+                                              "n": "1327",
                                               "factors": [
                                                 {
-                                                  "e": 2,
+                                                  "e": 1,
                                                   "a": "2",
                                                   "proof": {
                                                     "kind": "prime",
-                                                    "n": "2"
+                                                    "n": "13",
+                                                    "factors": [
+                                                      {
+                                                        "e": 2,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "2"
+                                                        }
+                                                      },
+                                                      {
+                                                        "e": 1,
+                                                        "a": "2",
+                                                        "proof": {
+                                                          "kind": "prime",
+                                                          "n": "3",
+                                                          "factors": [
+                                                            {
+                                                              "e": 1,
+                                                              "a": "2",
+                                                              "proof": {
+                                                                "kind": "prime",
+                                                                "n": "2"
+                                                              }
+                                                            }
+                                                          ]
+                                                        }
+                                                      }
+                                                    ]
                                                   }
                                                 },
                                                 {
@@ -523,35 +541,17 @@
                                                   "a": "2",
                                                   "proof": {
                                                     "kind": "prime",
-                                                    "n": "3",
+                                                    "n": "17",
                                                     "factors": [
                                                       {
-                                                        "e": 1,
-                                                        "a": "2",
+                                                        "e": 4,
+                                                        "a": "3",
                                                         "proof": {
                                                           "kind": "prime",
                                                           "n": "2"
                                                         }
                                                       }
                                                     ]
-                                                  }
-                                                }
-                                              ]
-                                            }
-                                          },
-                                          {
-                                            "e": 1,
-                                            "a": "2",
-                                            "proof": {
-                                              "kind": "prime",
-                                              "n": "17",
-                                              "factors": [
-                                                {
-                                                  "e": 4,
-                                                  "a": "3",
-                                                  "proof": {
-                                                    "kind": "prime",
-                                                    "n": "2"
                                                   }
                                                 }
                                               ]
