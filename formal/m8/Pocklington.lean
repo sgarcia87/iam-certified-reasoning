@@ -137,7 +137,7 @@ theorem prime_dvd_knownProduct (q : Nat) (hq : q.Prime)
   | cons row fs ih =>
     simp only [knownProduct] at hd
     rcases hq.dvd_mul.mp hd with h1 | h2
-    · exact ⟨row,List.mem_cons_self _ _,hq.dvd_of_dvd_pow h1⟩
+    · exact ⟨row,List.mem_cons_self,hq.dvd_of_dvd_pow h1⟩
     · obtain ⟨r,hr,hq'⟩ := ih h2
       exact ⟨r,List.mem_cons_of_mem _ hr,hq'⟩
 
