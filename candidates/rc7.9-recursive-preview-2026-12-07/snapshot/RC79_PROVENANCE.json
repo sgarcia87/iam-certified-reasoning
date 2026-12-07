@@ -1,0 +1,7 @@
+{
+  "predecessor_files": 1266,
+  "predecessor_manifest_sha256": "ae484cea36049f1c47027ef2334a62625317be110d85961d64f4f6a3f298dacd",
+  "predecessor_archive_sha256": "64ff5dc5aee1ec683e2186b077ac3e01ba1394f62726fa563fd8bc3f0b0ca011",
+  "pilot_archive_sha256": "72c828a2b3b9af112c96a90dc77439813a6406676a9b0d89df18d9629c4c932a",
+  "predecessor_manifest": "archive_rc78_root/RC78_SHA256SUMS"
+}
