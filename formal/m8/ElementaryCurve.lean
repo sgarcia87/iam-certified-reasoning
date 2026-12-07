@@ -71,8 +71,9 @@ theorem pointCode_injective {K : Type*} [Field K] [DecidableEq K] (a b : K) :
     cases Q with
     | zero => simp [pointCode,coords] at h
     | @some z w hQ =>
-      simp only [pointCode,coords,Option.map_some,Option.some.injEq,Prod.mk.injEq] at h
-      obtain ⟨heq,hcode⟩ := h
+      have he : (x,decide (y=chosenRoot a b x)) = (z,decide (w=chosenRoot a b z)) := Option.some.inj h
+      have heq : x=z := congrArg Prod.fst he
+      have hcode := congrArg Prod.snd he
       subst z
       change decide (y=chosenRoot a b x)=decide (w=chosenRoot a b x) at hcode
       have hy := short_eq hP
