@@ -71,7 +71,7 @@ theorem stepOK_sound (n q s a x y : Nat) (hq : q.Prime)
     have he : f D=(shortCurve (f A) (f B)).Δ := by
       change f ((shortCurve A B).Δ) = _
       rw [delta_formula,delta_formula]
-      simp
+      simp [map_ofNat]
     rw [← he]
     exact hu
   have hp : (shortCurve (f A) (f B)).toAffine.Nonsingular (f X) (f Y) := by
