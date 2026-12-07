@@ -1,0 +1,410 @@
+{
+  "constructed": [
+    {
+      "j": 3554,
+      "screened": 351,
+      "a": "2",
+      "seconds": 31.7637,
+      "bits": 8192,
+      "digits": 2467
+    },
+    {
+      "j": 304,
+      "screened": 29,
+      "a": "2",
+      "seconds": 17.9284,
+      "bits": 16384,
+      "digits": 4933
+    }
+  ],
+  "full_batch": {
+    "status": "valid",
+    "reason": "all reachable local obligations and dependency bindings checked",
+    "bundle_hash": "80a05b95127a72fa588ec98dc52e883a71ee5863f69fa785137a0173012d753d",
+    "claims": [
+      {
+        "kind": "next_prime",
+        "claim_hash": "f49fa0b368a8c9a5fe8aec071ab20a168e138556fe27947f36ebe5edaa54886f",
+        "prime_node": "febf6158774559c21516b4571e4baf76e59c4e3219cb8cb358a3923b09ae127a",
+        "bits": 3072,
+        "digits": 925,
+        "gap_node": "4acad6c6c4d29a2e1900dfab7f6f4685346c72289abd9544ea80469f13fbc8fa",
+        "excluded": 16
+      },
+      {
+        "kind": "next_prime",
+        "claim_hash": "2a1befc567efdd6914a3642943c8e5b789baf4ad1ef74d8c048937cd5cd66582",
+        "prime_node": "7cd354c6391bc292923d4180d94e46f2274e2fdd56b950d5cbf635dd8d7b1c6b",
+        "bits": 3322,
+        "digits": 1001,
+        "gap_node": "570dccef8dd8eff73ab17ae2aa4dccf041e0e094bbb131903c79385169c777f7",
+        "excluded": 452
+      },
+      {
+        "kind": "next_prime",
+        "claim_hash": "cbbdb3245ecd93753a2fcbe0d3836c32406ee9e88e7a6aafbb764229ccd8e8c0",
+        "prime_node": "bf2a70442d9e0da2e3635514c2f33499150bb8e6ab4211592da8ce0824de9e83",
+        "bits": 3655,
+        "digits": 1101,
+        "gap_node": "88a8bb5f9c6915061e22799f75f9ff7a222d517c9d6b6d07023de7a6a6bbd47e",
+        "excluded": 106
+      },
+      {
+        "kind": "next_prime",
+        "claim_hash": "06cdb1cc5b23e2ed50d85836870fc4e93a52d8512ae6fd7a366ed6b6fb240422",
+        "prime_node": "0b25d58ca5fdadb21715c11260232a99376ad8c0b38a26137c7455947f0cfd49",
+        "bits": 4096,
+        "digits": 1234,
+        "gap_node": "7afe47e5ab21b6d7f0f41712332095ccb7c4a629e68288a0fec4851a1d8fcfb9",
+        "excluded": 450
+      },
+      {
+        "kind": "largest_below",
+        "claim_hash": "cff47a1074bb1399e5d52f58334d6d382e12929a0aa02edc533b24794b7acd3a",
+        "prime_node": "0b25d58ca5fdadb21715c11260232a99376ad8c0b38a26137c7455947f0cfd49",
+        "bits": 4096,
+        "digits": 1234,
+        "gap_node": "b25830c8f7c4f92f688fe6fd26dc055436760f1e238abfea7c5ad9f431c8a856",
+        "excluded": 2548
+      },
+      {
+        "kind": "prime",
+        "claim_hash": "d59dd8eb3489364c7474a9f64d90fcbf6757a9ef65976f3b33c0d07c6e20e86c",
+        "prime_node": "56e70c4a99dc14fb3394160a211ef16652bfbe9efefa36ddac3e53bf205fe78c",
+        "bits": 8192,
+        "digits": 2467
+      },
+      {
+        "kind": "prime",
+        "claim_hash": "2140234e8b90b9804989765e5726443bcd97acd99212f7669f2be92883d30123",
+        "prime_node": "8d323c54c59ab4a37084ae58d0facc1d0385a3324ae55d57c5a87127fdef2127",
+        "bits": 8192,
+        "digits": 2467
+      },
+      {
+        "kind": "prime",
+        "claim_hash": "0c9d0cc2461a5cab4539c2f816da673ac79211370999a0d1d7a4e837ca64352f",
+        "prime_node": "4d3a4da94ec61e9ed2d7decd72d81628d5104c85c98f013f1a006420634a2a94",
+        "bits": 16384,
+        "digits": 4933
+      }
+    ],
+    "stats": {
+      "unique_nodes": 584,
+      "prime_nodes": 579,
+      "gap_nodes": 5,
+      "dependency_edges": 587,
+      "nodes_if_claims_separate": 1238,
+      "reused_node_visits": 654,
+      "local_checks": {
+        "curve": 545,
+        "pock_factor": 42,
+        "gap": 3572
+      },
+      "workers": 4,
+      "native_calls": 12,
+      "structure_s": 0.024628,
+      "arithmetic_wall_s": 11.280071,
+      "arithmetic_task_s": 43.500072,
+      "tasks": [
+        {
+          "mode": "curve",
+          "rows": 136,
+          "seconds": 9.498531
+        },
+        {
+          "mode": "curve",
+          "rows": 136,
+          "seconds": 9.063973
+        },
+        {
+          "mode": "curve",
+          "rows": 136,
+          "seconds": 9.378797
+        },
+        {
+          "mode": "curve",
+          "rows": 137,
+          "seconds": 9.153389
+        },
+        {
+          "mode": "pock_factor",
+          "rows": 1,
+          "seconds": 0.968234
+        },
+        {
+          "mode": "pock_factor",
+          "rows": 1,
+          "seconds": 0.138878
+        },
+        {
+          "mode": "pock_factor",
+          "rows": 1,
+          "seconds": 0.133825
+        },
+        {
+          "mode": "pock_factor",
+          "rows": 39,
+          "seconds": 0.002226
+        },
+        {
+          "mode": "gap",
+          "rows": 72,
+          "seconds": 1.306281
+        },
+        {
+          "mode": "gap",
+          "rows": 3356,
+          "seconds": 1.298638
+        },
+        {
+          "mode": "gap",
+          "rows": 72,
+          "seconds": 1.324015
+        },
+        {
+          "mode": "gap",
+          "rows": 72,
+          "seconds": 1.233285
+        }
+      ],
+      "verify_s": 11.307458
+    },
+    "backend_sha256": "02fbcc366cc7c5dd138f35fd565c0d84d35bbfa5e41c446846d57fb7024b552b",
+    "input_sha256": "f096efb2f05fb4f624ef5177719dfee2a6abc92fbbd8025745fc43ff89302452",
+    "version": "iamath-prime-dag-v1",
+    "wall_s": 12.049253
+  },
+  "benchmark": {
+    "separate_s": 69.607336,
+    "batch_serial_s": 18.771518,
+    "batch_parallel_s": 6.461268,
+    "serial_gain_pct": 73.03227062159081,
+    "parallel_gain_pct": 65.57940599156659,
+    "separate_curve_rows": 760,
+    "batch_curve_rows": 152,
+    "separate_node_visits": 811,
+    "batch_nodes": 166
+  },
+  "independent": [
+    {
+      "base": "valid",
+      "bits": 4096,
+      "seconds": 18.684795,
+      "record_hash": "e6f03b2f2a1e5fd9a4d6312429bbc04f9626f084f6c62a4e45e46289b8c40799"
+    },
+    {
+      "link": 1,
+      "bits": 8192,
+      "digits": 2467,
+      "status": "valid",
+      "seconds": 1.401515
+    },
+    {
+      "link": 2,
+      "bits": 8192,
+      "digits": 2467,
+      "status": "valid",
+      "seconds": 1.447644
+    },
+    {
+      "link": 3,
+      "bits": 16384,
+      "digits": 4933,
+      "status": "valid",
+      "seconds": 10.665599
+    }
+  ],
+  "small_graph": {
+    "primes_through_701": 126,
+    "odd_composites_through_501_rejected": 156,
+    "small_batch_local_checks": {
+      "curve": 0,
+      "pock_factor": 320,
+      "gap": 0
+    },
+    "separation_merge_extend_controls": 6,
+    "attacks": [
+      {
+        "name": "hash mismatch",
+        "reason": "node hash mismatch"
+      },
+      {
+        "name": "false root",
+        "reason": "Pocklington factorization"
+      },
+      {
+        "name": "wrong factor witness",
+        "reason": "Pocklington factor contract"
+      },
+      {
+        "name": "boolean exponent",
+        "reason": "Pocklington factor contract"
+      },
+      {
+        "name": "duplicate factor",
+        "reason": "Pocklington factor contract"
+      },
+      {
+        "name": "unknown dependency",
+        "reason": "missing or nonprime dependency"
+      },
+      {
+        "name": "insufficient factors",
+        "reason": "Pocklington insufficient known factors"
+      },
+      {
+        "name": "arithmetically false witness",
+        "reason": "pock_factor: factor witness"
+      },
+      {
+        "name": "gap missing row",
+        "reason": "gap coverage"
+      },
+      {
+        "name": "gap false divisor",
+        "reason": "gap: invalid gap witness"
+      },
+      {
+        "name": "gap shifted",
+        "reason": "next-prime interval mismatch"
+      },
+      {
+        "name": "gap float",
+        "reason": "natural syntax"
+      },
+      {
+        "name": "wrong start",
+        "reason": "next-prime interval mismatch"
+      },
+      {
+        "name": "missing gap reference",
+        "reason": "schema: kind prime start gap"
+      },
+      {
+        "name": "scope substitution",
+        "reason": "schema: kind prime bound gap"
+      },
+      {
+        "name": "unused node",
+        "reason": "unreferenced node(s)"
+      },
+      {
+        "name": "bit cap",
+        "reason": "bit cap"
+      },
+      {
+        "name": "format",
+        "reason": "format"
+      },
+      {
+        "name": "wrong root",
+        "reason": "missing or nonprime dependency"
+      },
+      {
+        "name": "missing terminal",
+        "reason": "missing or nonprime dependency"
+      }
+    ],
+    "cli": [
+      {
+        "name": "valid",
+        "exit": 0,
+        "status": "valid",
+        "reason": "all reachable local obligations and dependency bindings checked"
+      },
+      {
+        "name": "invalid",
+        "exit": 1,
+        "status": "invalid",
+        "reason": "missing or nonprime dependency"
+      },
+      {
+        "name": "duplicate JSON key",
+        "exit": 1,
+        "status": "invalid",
+        "reason": "duplicate key"
+      },
+      {
+        "name": "float JSON",
+        "exit": 1,
+        "status": "invalid",
+        "reason": "noninteger JSON token"
+      },
+      {
+        "name": "timeout",
+        "exit": 3,
+        "status": "inconclusive",
+        "reason": "timeout"
+      },
+      {
+        "name": "missing native binary",
+        "exit": 3,
+        "status": "inconclusive",
+        "reason": "native verifier not built"
+      },
+      {
+        "name": "list with input",
+        "exit": 2
+      },
+      {
+        "name": "recovery after interruption",
+        "exit": 0,
+        "status": "valid",
+        "reason": "all reachable local obligations and dependency bindings checked"
+      }
+    ]
+  },
+  "elliptic_controls": {
+    "scalar_reference_cases": 31568,
+    "composite_order_controls": 70342,
+    "singular_composite_prechecks": 1704,
+    "exceptional_controls": 3
+  },
+  "large_controls": [
+    {
+      "name": "large witness altered and rehashed",
+      "status": "invalid",
+      "exit": 1,
+      "wall_s": 6.442477,
+      "reason": "pock_factor: factor witness"
+    },
+    {
+      "name": "upper interval alone",
+      "status": "valid",
+      "exit": 0,
+      "wall_s": 2.159709,
+      "reason": "all reachable local obligations and dependency bindings checked"
+    },
+    {
+      "name": "4096-bit prime alone",
+      "status": "valid",
+      "exit": 0,
+      "wall_s": 5.134404,
+      "reason": "all reachable local obligations and dependency bindings checked"
+    },
+    {
+      "name": "upper interval incomplete and rehashed",
+      "status": "invalid",
+      "exit": 1,
+      "wall_s": 0.725032,
+      "reason": "gap coverage"
+    },
+    {
+      "name": "large real deadline",
+      "status": "inconclusive",
+      "exit": 3,
+      "wall_s": 0.153495,
+      "reason": "timeout"
+    },
+    {
+      "name": "full batch after deadline",
+      "status": "valid",
+      "exit": 0,
+      "wall_s": 12.049253,
+      "reason": "all reachable local obligations and dependency bindings checked"
+    }
+  ],
+  "initial_large_controls_exit": 1,
+  "initial_failure": "mutation of subset aliased base graph in Python; checker correctly rejected the altered hash; fixed independent copies and replayed all six controls"
+}

@@ -1,0 +1,23 @@
+# M08 DAG — regresión ejecutada
+
+## Identidad y alcance
+
+RC7.8: 1.265/1.265 hashes internos; piloto anterior: 45/45. Código proyectivo del piloto conservado salvo la nueva rama local `pock_factor`. No se altera el verificador elíptico. Se introduce una capa de esquema, referencias, Pocklington multifactor, intervalos separados, supervisor de plazo global y paralelización. Se guardan fuentes y salidas; no binarios.
+
+## Resultados de ejecución
+
+- Lote real de 8 afirmaciones: 584 nodos únicos, 579 de primalidad y 5 intervalos, 587 aristas; 545 enlaces elípticos, 42 testigos Pocklington y 3.572 testigos de intervalo. Pasó inicialmente en 15,745597 s bajo carga concurrente; tras corrección del arnés de manipulación, el lote exacto volvió a pasar en 12,049253 s (4 trabajadores). Los 2.548 compuestos superiores pertenecen exclusivamente a la prueba de maximalidad del primo de 4.096 bits. El nuevo de 16.384 bits es solo primalidad.
+- Contraste independiente: comprobación del primo base de 4.096 bits mediante el GMP afín original y su verificador estricto, 18,684795 s; tres nuevos enlaces mediante Python exacto, 1,401515 / 1,447644 / 10,665599 s. No importa el nuevo verificador DAG. Los tres enlaces usan a=2. La cadena elíptica anterior se valida otra vez, no se confía en un hash.
+- 126 primos pequeños hasta 701 (enumeración de referencia por división de prueba), 156 compuestos impares hasta 501 rechazados aunque se proporcionen factorizaciones completas de n-1 y pruebas genuinas de los factores. 320 comprobaciones locales de testigos en el lote de primos. 6 controles de separación, composición, mezcla y copia independiente. 20 ataques de esquema o matemática rechazados y 8 controles CLI, incluido hash de bytes, fallo del backend, timeout y recuperación.
+- Banco elíptico original recompilado sobre el nuevo backend: 31.568 multiplicaciones contrastadas, 70.342 falsos testigos elípticos sobre compuestos rechazados, 1.704 precontroles de discriminante no invertible, 3 casos excepcionales. El banco no sustituye la demostración de las fórmulas.
+- 6 controles grandes: mutación modular rehasheada rechazada; intervalo superior aislado con 2.548 testigos válido; primo base aislado válido sin comprobar intervalos; intervalo incompleto con hash recalculado rechazado; timeout real de 0,15 s inconcluso; lote íntegro posterior válido. Identificadores vinculados a los datos que entran al verificador.
+
+## Rendimiento sobre las cinco afirmaciones que comparten q
+
+Misma implementación GMP y mismas afirmaciones (siguiente primo histórico de 4.096 bits, máximo debajo de 2^4096, dos primos de 8.192 bits y uno de 16.384 bits). Las cinco llamadas individuales tienen 811 visitas de nodos y 760 enlaces elípticos; el lote conjunto tiene 166 nodos y 152 enlaces. Una ejecución por estrategia: 69,607336 s en cinco llamadas seriales; 18,771518 s con un lote/1 trabajador; 6,461268 s con un lote/4 trabajadores. Reducciones observadas de 73,03% por agrupación y 65,58% adicional por paralelización sobre el lote. No son medianas ni garantía de rendimiento; se ejecutaron controles pequeños concurrentemente al inicio. Los tiempos incluyen supervisión y arranque, no la compilación. Todos los resultados aceptados corresponden a los mismos hashes de afirmación. No se extrapola a lotes disjuntos o a otras máquinas.
+
+## Incidencias y límites
+
+El primer arnés de importación intentó leer estadísticas de generación (segundos de tipo float) como prueba exacta y fue rechazado correctamente. Se extrajeron únicamente n,q,a a propuestas separadas, preservando los registros brutos. La primera prueba de mutación grande alteró accidentalmente la referencia del lote base debido a una copia superficial de Python, lo que produjo un rechazo por hash al reintentar el lote. Se conserva `results/large_controls_initial.*`. Se corrigió el aislamiento de copias en selección, fusión y extensión; el banco de seis controles se repitió completo y pasó. La importación reconstruye byte a byte `examples/large_batch.json`. No se ejecutó el nuevo arnés agregado de principio a fin; se ejecutaron sus componentes.
+
+No se repite Lean, PARI, FLINT ni la regresión histórica M01–M12. No se han regenerado los certificados elípticos de RC7.8. No se pretende una nueva prueba de ECPP general, búsqueda general de siguiente primo por encima de 4.096 bits ni una mejora universal frente a otras bibliotecas. El generador de progresión es experimental y acotado. No hay auditoría externa de esta nueva arquitectura ni evaluación con entradas hostiles. No se guarda confianza entre procesos ni se aceptan lotes parcialmente verificados. El techo de 16.384 bits es contractual, no un límite del teorema.
