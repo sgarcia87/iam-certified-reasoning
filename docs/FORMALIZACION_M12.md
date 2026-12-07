@@ -1,6 +1,6 @@
 # IA_m M12 — Formalización controlada
 
-6 de diciembre de 2026. Dirección de investigación: Sergi Garcia Mecinas; prototipo original de Dot y extensión por ChatGPT. Nota de resultados de desarrollo. No constituye un intérprete general de manuscritos ni certifica automáticamente la equivalencia de un texto libre con una fórmula.
+6 de diciembre de 2026. Dirección de investigación: Sergi Garcia Mecinas; prototipo original desarrollado con asistencia de IA y extensión por ChatGPT. Nota de resultados de desarrollo. No constituye un intérprete general de manuscritos ni certifica automáticamente la equivalencia de un texto libre con una fórmula.
 
 ## Piloto con traducción de Qwen3
 

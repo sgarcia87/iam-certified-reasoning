@@ -1,6 +1,6 @@
 # Matched-output SymPy comparison and shared-premise certificates — v0.2.2
 
-6 December 2026. Research direction: Sergi Garcia Mecinas; original benchmark by Dot, reproduction and extensions by ChatGPT. This is a local synthetic benchmark of specific mathematical tasks, not a general comparison of symbolic systems or language models.
+6 December 2026. Research direction: Sergi Garcia Mecinas; original benchmark developed with AI assistance, reproduction and extensions by ChatGPT. This is a local synthetic benchmark of specific mathematical tasks, not a general comparison of symbolic systems or language models.
 
 ## Reproduction of the original studies
 
