@@ -1,0 +1,50 @@
+name: IAMath frozen candidate integrity
+on:
+  push:
+    branches: [research/rc4-experimental-2026-12-07]
+    paths: ['candidates/rc4-experimental-2026-12-07/**', '.github/workflows/check-rc4-candidate.yml']
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check frozen bytes and review sources without executing candidate code
+        working-directory: candidates/rc4-experimental-2026-12-07
+        run: |
+          set -euo pipefail
+          sha256sum -c ARCHIVE_SHA256SUMS
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, zipfile
+          def load(stem, count):
+              with zipfile.ZipFile(stem+'.zip') as z:
+                  assert len(z.namelist()) == count and z.testzip() is None
+                  assert len(set(z.namelist())) == count
+                  prefix=stem+'/'
+                  assert all(n.startswith(prefix) for n in z.namelist())
+                  data={n[len(prefix):]:z.read(n) for n in z.namelist()}
+              seen=set()
+              for line in data['SHA256SUMS'].decode().splitlines():
+                  digest, name=line.split('  ',1)
+                  name=name.removeprefix('./')
+                  assert name not in seen and hashlib.sha256(data[name]).hexdigest()==digest, name
+                  seen.add(name)
+              assert seen == set(data)-{'SHA256SUMS'}
+              print(stem, count, 'files;', len(seen), 'manifest hashes OK')
+              return data
+          a=load('IA_m_v0.3.0-rc3',426)
+          b=load('IA_m_v0.3.0-rc4-experimental',487)
+          for n,v in a.items():
+              assert b['IA_m_v0.3.0-rc3/'+n]==v,n
+          print('426/426 frozen RC3 files unchanged in RC4')
+          root=Path('snapshot')
+          review=[p for p in root.rglob('*') if p.is_file()]
+          for p in review:
+              assert p.read_bytes()==b[str(p.relative_to(root))],str(p)
+          print(len(review),'review files identical to the exact RC4 archive')
+          PY

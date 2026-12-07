@@ -35,3 +35,7 @@ Prior benchmarks: M8 is slower than PARI with equivalent interval witnesses;
 the value is portable checking and a formal Lean verifier, not faster prime
 search. The algebra worker avoids startup overhead, not a new arithmetic
 algorithm. No claim of superiority or production readiness.
+
+## Archive integrity
+
+[RC3 frozen archive](IA_m_v0.3.0-rc3.zip) (426 files, SHA-256 `b9c55f6b2943a95335fb87bf0fdd1782045d005d60dd4fc4b37e13a47aaffc1f`) and [RC4 experimental archive](IA_m_v0.3.0-rc4-experimental.zip) (487 files). Both were reconstructed without changes and verified in [run 47836551287](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47836551287). The browseable subset is not a standalone distribution. The frozen original manifests are retained inside the archives. The assembly workflow with temporary write permission has been removed. The read-only integrity workflow checks archive hashes, manifests, the unchanged RC3 tree and the browseable source subset; it does not rerun the mathematical experiments.
