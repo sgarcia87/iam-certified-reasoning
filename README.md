@@ -105,3 +105,7 @@ Research hub: [IA_m](https://github.com/sgarcia87/IA_m).
 ### Archive continuity supplement (7 December 2026)
 
 [Independent RC7 audit and historical archive inventory](https://github.com/sgarcia87/iam-certified-reasoning/tree/4fc0a82936b33edfa336fcfe96e9ac25401c48db/research/archive-continuity-2026-12-07): exact original audit ZIP, missing RC7.4 root snapshot files and hashes of the intentionally detached historical containers. The original operational RC7.9 ZIP is unchanged. The detached historical ZIP containers are retained separately in the researcher's library, not claimed to be standalone GitHub deposits. No new mathematical regression is implied.
+
+## External arithmetic observability preview — 8 December 2026
+
+[Separate research branch and exact regression controls](https://github.com/sgarcia87/iam-certified-reasoning/tree/1fddee1cd2495aec78b36cd4d0c210378dfaacd2/research/observability-arithmetic-2026-12-08). The standalone Python controls replay 1,000 finite integer identities (945 in the stated support), reject three sign/cutoff mutations and check two signed rational-frequency grouping examples. They are a candidate bank for future Observability work, not an extension of RC7.9, a proof of an analytic estimate, or a new engine release. The original private audit and research notes remain separate. Stable integration and RC7.9 are unchanged.
