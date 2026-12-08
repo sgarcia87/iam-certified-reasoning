@@ -1,0 +1,2 @@
+1000 identities; 945 on support; 3 mutations rejected; 2 rational grouping controls
+Finite external controls only; no analytic proof or IAMath integration certified.
